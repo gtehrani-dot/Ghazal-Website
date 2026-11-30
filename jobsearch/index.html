@@ -522,6 +522,7 @@ function renderTracking(){
   renderTableHeader('table-tracking', cols);
   let rows = TRACKING.slice();
   const st = sortState.tracking;
+  if(!st.key){ rows.sort((a,b)=> cmp(dateSortKey(trkVal(b,'dateApplied')), dateSortKey(trkVal(a,'dateApplied')))); }
   if(st.key){ rows.sort((a,b)=> (TRK_DATE_KEYS.includes(st.key) ? cmp(dateSortKey(trkVal(a,st.key)), dateSortKey(trkVal(b,st.key))) : cmp(a[st.key], b[st.key])) * st.dir); }
   // Two sections (2026-11-12): verified jobs on top; "scam potential" inbounds at the bottom until promoted.
   const real = rows.filter(t=>trkVal(t,'section')!=='scam');
