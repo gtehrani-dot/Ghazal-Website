@@ -259,7 +259,7 @@ function ulist(a){ a=(a||[]).filter(Boolean); return a.length?'<ul class="pc">'+
 function renderTop3(){ const el=document.getElementById('top3'); if(!el) return;
   const held=[...(DATA.workingOn||[]),...(DATA.tracking||[])].filter(x=>x.top3).sort((a,b)=>(a.top3Rank||9)-(b.top3Rank||9)).slice(0,3);
   const heldIds=new Set(held.map(x=>x.id));
-  const pinned=visJobs().filter(j=>j.top3&&!heldIds.has(j.id));
+  const pinned=visJobs().filter(j=>j.top3&&!heldIds.has(j.id)).sort((a,b)=>(a.top3Rank||9)-(b.top3Rank||9));
   const fill=(pinned.length?pinned:visJobs().filter(j=>j.tier==='Primary'&&!j.techFlag&&!heldIds.has(j.id)).sort(byScore)).slice(0,Math.max(0,3-held.length));
   const items=[...held,...fill];
   if(!items.length){ el.innerHTML='<div class="notes-box">No role clears the Primary bar right now.</div>'; return; }
