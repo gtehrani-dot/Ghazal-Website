@@ -2676,5 +2676,6 @@ document.querySelectorAll('.tab-btn').forEach(btn=>{
 })();
 </script>
 
+<script id="fh-hash-tabs">(function(){function go(){var h=location.hash.slice(1);var b=h&&document.querySelector('.tab-btn[data-tab="'+h+'"]');if(b)b.click();}go();window.addEventListener("hashchange",go);})();</script>
 </body>
 </html>
