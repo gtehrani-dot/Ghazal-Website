@@ -1,0 +1,502 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="UTF-8">
+<title>Retirement account timeline — Ghazal Moore (V2 · separation = April 2024)</title>
+<style>
+  :root { color-scheme: light; }
+  *, *::before, *::after { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; background: #fbfaf6; color: #1a1a1a; line-height: 1.5; -webkit-font-smoothing: antialiased; }
+  .page { max-width: 1480px; margin: 20px auto; background: #ffffff; border-radius: 16px; box-shadow: 0 1px 2px rgba(0,0,0,0.04), 0 6px 18px rgba(0,0,0,0.04); padding: 32px 40px 40px; }
+  .eyebrow { font-size: 11px; font-weight: 600; letter-spacing: 1.3px; text-transform: uppercase; color: #7a786f; margin: 0 0 10px; }
+  h1 { font-size: 26px; font-weight: 700; letter-spacing: -0.4px; margin: 0 0 4px; color: #1a1a1a; }
+  .subtitle { font-size: 13px; color: #5f5e5a; margin: 0 0 8px; }
+  .rule { border: 0; border-top: 1px solid #e8e6df; margin: 16px 0 28px; }
+  .section-label { font-size: 10.5px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; color: #7a786f; margin: 0 0 12px; }
+
+  .inputs { display: grid; grid-template-columns: repeat(7, 1fr); gap: 12px; margin-bottom: 32px; }
+  .input-slot { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; min-height: 100px; }
+  .input-pill { background: #e6f4ee; border: 1px solid #5dcaa5; border-radius: 10px; padding: 8px 14px 10px; text-align: center; width: 100%; max-width: 200px; }
+  .input-pill .name { font-size: 12px; font-weight: 700; color: #0f6e56; line-height: 1.3; margin-bottom: 2px; }
+  .input-pill .when { font-size: 10.5px; color: #0f6e56; }
+  .input-arrow { width: 1px; height: 40px; border-left: 1.5px dashed #1d9e75; margin-top: 4px; }
+  .input-arrow::after { content: ""; position: relative; display: block; left: -4px; top: 36px; width: 0; height: 0; border-left: 4px solid transparent; border-right: 4px solid transparent; border-top: 6px solid #1d9e75; }
+  .input-amount { margin-top: 8px; background: #eeedfe; border: 1px solid #afa9ec; color: #3c3489; font-size: 11px; font-weight: 700; padding: 3px 10px; border-radius: 10px; white-space: nowrap; }
+  .input-amount-note { margin-top: 3px; font-size: 9px; color: #7a786f; text-align: center; line-height: 1.3; }
+  .input-amount.premarital { background: #e6f4ee; border-color: #5dcaa5; color: #0f6e56; }
+  .input-amount.marital { background: #eeedfe; border-color: #afa9ec; color: #3c3489; }
+  .input-amount.separate { background: #fdecef; border-color: #e78fa2; color: #9b2846; }
+
+  .timeline-wrap { position: relative; padding-top: 30px; }
+  .timeline { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0; position: relative; }
+  .amounts-overlay { position: absolute; top: 0; left: 0; right: 0; height: 30px; pointer-events: none; z-index: 5; }
+  .amount-badge { position: absolute; top: 0; transform: translate(-50%, 0); background: #eeedfe; border: 1px solid #afa9ec; color: #3c3489; font-size: 11px; font-weight: 700; padding: 4px 10px; border-radius: 12px; white-space: nowrap; pointer-events: auto; box-shadow: 0 1px 3px rgba(83,74,183,0.10); }
+  .amount-badge::after { content: ""; position: absolute; left: 50%; top: 100%; width: 1px; height: 14px; background: #afa9ec; transform: translateX(-50%); }
+  .card { background: #ffffff; border: 1px solid #d8d6cd; border-radius: 12px; padding: 16px 14px 12px; text-align: center; text-decoration: none; color: inherit; display: flex; flex-direction: column; min-height: 220px; position: relative; margin: 0 22px; transition: box-shadow .15s ease, border-color .15s ease, transform .15s ease; }
+  .card:hover { border-color: #7f77dd; box-shadow: 0 2px 4px rgba(83,74,183,0.06), 0 8px 20px rgba(83,74,183,0.08); transform: translateY(-1px); cursor: pointer; }
+  .card .date { font-size: 10.5px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: #a09e93; margin-bottom: 8px; padding-bottom: 8px; border-bottom: 1px solid #e8e6df; }
+  .card .name { font-size: 22px; font-weight: 700; color: #1a1a1a; margin: 4px 0 10px; letter-spacing: -0.3px; }
+  .card .detail { font-size: 12px; color: #3d3d3d; line-height: 1.5; flex-grow: 1; }
+  .card .cta { font-size: 11.5px; font-weight: 700; color: #3c3489; padding-top: 12px; margin-top: 12px; border-top: 1px solid #e8e6df; }
+
+  .footer { display: flex; justify-content: space-between; align-items: center; margin-top: 32px; padding-top: 20px; border-top: 1px solid #e8e6df; font-size: 11.5px; color: #7a786f; }
+  .footer .prep { font-style: italic; }
+
+  #pdf-download-btn { position: fixed; top: 20px; right: 24px; z-index: 100; background: #3c3489; color: #ffffff; border: none; font-size: 13px; font-weight: 700; padding: 10px 18px; border-radius: 999px; cursor: pointer; box-shadow: 0 2px 6px rgba(60,52,137,0.25); font-family: inherit; }
+  #pdf-download-btn:hover { background: #2d276b; }
+
+  .page { page-break-after: always; break-after: page; }
+  .page:last-of-type { page-break-after: auto; break-after: auto; }
+  @page { size: letter portrait; margin: 0.4in; }
+  @media print { #pdf-download-btn { display: none !important; } .page { width: 985px; max-width: 985px; zoom: 0.75; margin: 0 auto; box-shadow: none; } body { background: #ffffff; } .page { box-shadow: none; border-radius: 0; margin: 0 auto; } .card:hover { transform: none; box-shadow: none; } }
+
+  a.input-amount, a.amount-badge, a.src-link { text-decoration: none; cursor: pointer; }
+  .src-link { color: #3c3489; font-weight: 600; text-decoration: underline; }
+
+  .v2-badge { display: inline-block; background: #fdecef; border: 1px solid #e78fa2; color: #9b2846; font-size: 10.5px; font-weight: 700; padding: 2px 10px; border-radius: 999px; margin-left: 10px; vertical-align: middle; letter-spacing: 0.4px; text-transform: uppercase; }
+
+  .doc-table { width: 100%; border-collapse: collapse; margin: 16px 0 8px; font-size: 12.5px; }
+  .doc-table th { background: #1f3864; color: #ffffff; text-align: left; padding: 8px 12px; font-size: 11.5px; letter-spacing: 0.2px; }
+  .doc-table th.num, .doc-table td.num { text-align: right; }
+  .doc-table td { padding: 8px 12px; border-bottom: 1px solid #e8e6df; vertical-align: top; color: #1a1a1a; }
+  .doc-table tr:nth-child(even) td { background: #f7f6f2; }
+  .doc-table tr.total-row td { font-weight: 700; border-top: 2px solid #1f3864; }
+  .doc-table td.sep { color: #9b2846; }
+  .doc-table td.sep-row, .doc-table tr.sep-row td { background: #fdecef !important; }
+  .doc-note { font-size: 11.5px; color: #7a786f; font-style: italic; line-height: 1.5; margin: 4px 0 20px; }
+  .doc-body { font-size: 13px; color: #3d3d3d; line-height: 1.65; margin: 0 0 16px; }
+  h2.doc-h2 { font-size: 16px; font-weight: 700; color: #1f3864; margin: 28px 0 10px; letter-spacing: -0.2px; }
+  ul.doc-list { margin: 0 0 16px; padding-left: 20px; font-size: 13px; color: #3d3d3d; line-height: 1.7; }
+  ul.doc-list li { margin-bottom: 10px; }
+  .section-tag { display: inline-block; background: #eeedfe; border: 1px solid #afa9ec; color: #3c3489; font-size: 10.5px; font-weight: 700; padding: 2px 10px; border-radius: 999px; margin-bottom: 10px; }
+  .section-tag.v2 { background: #fdecef; border-color: #e78fa2; color: #9b2846; }
+
+  .change-tag { display: inline-block; font-size: 9.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.4px; color: #9b2846; background: #fdecef; border: 1px solid #e78fa2; border-radius: 8px; padding: 2px 8px; margin-left: 8px; vertical-align: middle; }
+
+  .legend-row { display: flex; gap: 20px; font-size: 11.5px; color: #5f5e5a; margin: 10px 0 20px; align-items: center; }
+  .legend-chip { display: inline-flex; align-items: center; gap: 6px; }
+  .legend-dot { width: 10px; height: 10px; border-radius: 2px; border: 1px solid; }
+  .legend-dot.pre { background: #e6f4ee; border-color: #5dcaa5; }
+  .legend-dot.mar { background: #eeedfe; border-color: #afa9ec; }
+  .legend-dot.sep { background: #fdecef; border-color: #e78fa2; }
+</style>
+</head>
+<body>
+<button id="pdf-download-btn" onclick="window.print()">↓ Download PDF</button>
+
+<div class="page">
+
+  <p class="eyebrow">Executive summary · Version 2</p>
+  <h1>Retirement account timeline <span class="v2-badge">V2 — Separation anchor: April 2024</span></h1>
+  <p class="subtitle">Ghazal Moore &nbsp;·&nbsp; IRA custodian history with 401(k) rollover inputs</p>
+  <hr class="rule">
+
+  <div class="legend-row">
+    <span class="legend-chip"><span class="legend-dot pre"></span> Premarital (Ghazal)</span>
+    <span class="legend-chip"><span class="legend-dot mar"></span> Marital (through 3/31/2024)</span>
+    <span class="legend-chip"><span class="legend-dot sep"></span> Post-separation / Separate (Ghazal, April 2024 onward)</span>
+  </div>
+
+  <p class="section-label">401(k) rollover inputs</p>
+  <div class="inputs">
+    <div class="input-slot">
+      <div class="input-pill">
+        <div class="name">BAH 401(k)</div>
+        <div class="when">Rolled 6/2/2008</div>
+      </div>
+      <div class="input-arrow"></div>
+      <a class="input-amount premarital" href="https://drive.google.com/file/d/1qsAn_TAhyC9jqxcNmGHTRauR0o1EdebL/view?usp=drive_link" target="_blank" rel="noopener">$61,103.74 @ 2008</a>
+      <a class="input-amount premarital" href="https://drive.google.com/file/d/1siso6mjnRxljROEfwyDS_GhYm_7G24JK/view?usp=drive_link" target="_blank" rel="noopener">$48,537.40 @ 2011</a>
+      <div class="input-amount-note">Verified — ING/Pershing Rollover IRA stmts (linked).<br>100% premarital. Step 1 basis = $69,007.64 @ 4/30/2014.</div>
+    </div>
+    <div class="input-slot"></div>
+    <div class="input-slot">
+      <div class="input-pill">
+        <div class="name">Decision Lens 401(k)</div>
+        <div class="when">Rolled 5/14/2014</div>
+      </div>
+      <div class="input-arrow"></div>
+      <a class="input-amount premarital" href="https://drive.google.com/file/d/1C_ZcHB11iTJZHEQhSN7NMHkqhz4GbPYy/view?usp=drive_link" target="_blank" rel="noopener">$69,007.64 @ 4/2014 (BAH pre-merge)</a>
+      <a class="input-amount premarital" href="https://drive.google.com/file/d/1YvvqRL3-Gug0QEa4HvQOBOIRCwHyRDpo/view?usp=drive_link" target="_blank" rel="noopener">$23,967.13 @ 5/2014 (DL pre)</a>
+      <a class="input-amount marital" href="https://drive.google.com/file/d/1YvvqRL3-Gug0QEa4HvQOBOIRCwHyRDpo/view?usp=drive_link" target="_blank" rel="noopener">$40,559.07 @ 5/2014 (DL marital)</a>
+      <div class="input-amount-note">Verified — Fidelity DL 401(k) stmt (linked).<br>Rollover 5/14/2014 ($64,526.20 total).</div>
+    </div>
+    <div class="input-slot"></div>
+    <div class="input-slot">
+      <div class="input-pill">
+        <div class="name">FranConnect 401(k)</div>
+        <div class="when">Rolled 11/13/2024</div>
+      </div>
+      <div class="input-arrow"></div>
+      <a class="input-amount marital" href="https://drive.google.com/drive/folders/1FEnKx9-q33DFrGBNUPZj7tH3St7FFgiS?usp=drive_link" target="_blank" rel="noopener">$43,538.83 @ 3/31/2024 (marital)</a>
+      <span class="input-amount separate">$12,367.54 (post-April, Ghazal)</span>
+      <a class="input-amount marital" href="https://drive.google.com/drive/folders/1FEnKx9-q33DFrGBNUPZj7tH3St7FFgiS?usp=drive_link" target="_blank" rel="noopener">$55,906.37 total @ 11/13/2024</a>
+      <div class="input-amount-note">Rolled over by <b>PCS Retirement (Professional Capital Services)</b> → Fidelity IRA.<br><b>V2 split (separation = April 2024):</b> 3/31/2024 PCS ending balance = $43,538.83 (marital); 4/1 → 11/13/2024 contributions + growth = $12,367.54 (Ghazal's separate).<br>Source: PCS FC 2024 Q1 statement, pg 1 ("Your retirement account value as of 03/31/2024 $43,538.83").</div>
+    </div>
+    <div class="input-slot"></div>
+    <div class="input-slot">
+      <div class="input-pill" style="background:#fdecef; border-color:#e78fa2;">
+        <div class="name" style="color:#9b2846;">ADA 401(k) <span class="change-tag" style="margin:0;">NEW</span></div>
+        <div class="when" style="color:#9b2846;">Rolling 2026</div>
+      </div>
+      <div class="input-arrow" style="border-color:#e78fa2;"></div>
+      <span class="input-amount separate">$3,377.00 (post-separation, Ghazal)</span>
+      <div class="input-amount-note">Held at <b>The Standard</b> (ADA 401(k) recordkeeper). Rolling into the same Fidelity Traditional IRA. <b>100% post-separation — Ghazal's separate property.</b></div>
+    </div>
+  </div>
+
+  <div class="timeline-wrap">
+  <div class="timeline" id="tl">
+    <a class="card" href="https://drive.google.com/drive/folders/1Nr5T5OCNnYku7xy408_9lhW51uC8Exkn?usp=drive_link" target="_blank" rel="noopener">
+      <div class="date">2008 – 2013</div>
+      <div class="name">ING ShareBuilder</div>
+      <div class="detail">Traditional IRA<br>Self-directed</div>
+      <div class="cta">View statements →</div>
+    </a>
+    <a class="card" href="https://drive.google.com/drive/folders/1KdAVdjqXU4R-6qkuNzap4QSWCeD490Zb?usp=drive_link" target="_blank" rel="noopener">
+      <div class="date">2013 – 2014</div>
+      <div class="name">UBS</div>
+      <div class="detail">Hartman Group<br>Svetlana Freeland</div>
+      <div class="cta">View statements →</div>
+    </a>
+    <a class="card" href="https://drive.google.com/drive/folders/1dA4YSvsxR9uU3Qql61iQiKkKqsDkrRGG?usp=drive_link" target="_blank" rel="noopener">
+      <div class="date">2014 – 2015</div>
+      <div class="name">Fidelity</div>
+      <div class="detail">IFAM Capital advisor</div>
+      <div class="cta">View statements →</div>
+    </a>
+    <a class="card" href="https://drive.google.com/drive/folders/1Y2oociv9nVJCqxEp3QIJ4maH1Id1L5Pl?usp=drive_link" target="_blank" rel="noopener">
+      <div class="date">2015 – 7/27/2020</div>
+      <div class="name">PENSCO</div>
+      <div class="detail">Self-directed real estate 2015–17<br>Cash, no growth 2017–Jul 2020</div>
+      <div class="cta">View statements →</div>
+    </a>
+    <a class="card" href="https://drive.google.com/drive/folders/1FEnKx9-q33DFrGBNUPZj7tH3St7FFgiS?usp=drive_link" target="_blank" rel="noopener">
+      <div class="date">7/27/2020 – Today</div>
+      <div class="name">Fidelity</div>
+      <div class="detail">IFAM advisor → self-managed (2026)<br>FC rolled in 11/13/2024; ADA rolling in 2026</div>
+      <div class="cta">View statements →</div>
+    </a>
+  </div>
+  <div class="amounts-overlay">
+    <span class="amount-badge" style="left: 60%;" title="Compiled from Gmail records — no statement on file for the exact day">$125,000 · Oct 2015</span>
+    <a class="amount-badge" href="https://drive.google.com/file/d/1ckCHhiUXftJ5TZPDfbc942h8FTEY5A1O/view?usp=drive_link" target="_blank" rel="noopener" style="left: 80%;">$120,925.57 · 7/27/2020</a>
+  </div>
+  </div>
+
+  <div class="footer">
+    <div>Compiled from Gmail records + statements. <b>V2 change:</b> the agreed separation anchor is <b>April 2024</b> — everything added or grown on or after 4/1/2024 is Ghazal's separate property. FC marital = $43,538.83 (3/31/2024 PCS ending balance); FC separate = $12,367.54 (post-April contributions + growth through the 11/13/2024 rollover). ADA 401(k) at The Standard ($3,377.00) rolling into Fidelity in 2026 = 100% Ghazal's separate.</div>
+    <div class="prep">Prepared for Ghazal Moore</div>
+  </div>
+
+</div>
+
+<div class="page">
+
+  <span class="section-tag v2">IRA Division Proposal · Section 1 · V2</span>
+  <p class="eyebrow">Methodology</p>
+  <h1>The Four Funding Sources <span class="change-tag">+ ADA added</span></h1>
+  <p class="subtitle">Every dollar traces to one of four 401(k) rollovers — no direct contributions were ever made to the IRA itself</p>
+  <hr class="rule">
+
+  <table class="doc-table">
+    <tbody><tr><th style="width:16%">Source</th><th style="width:22%">Rolled into Fidelity IRA</th><th>Amount / Character (V2)</th></tr>
+    <tr>
+      <td><b>BAH 401(k)</b></td>
+      <td>6/2/2008 (ING → UBS → Fidelity)</td>
+      <td>$61,103.74 initial (2008); $48,537.40 as of 12/31/2011 (marriage); $69,007.64 as of 4/30/2014. <b>100% premarital.</b></td>
+    </tr>
+    <tr>
+      <td><b>Decision Lens (DL) 401(k)</b></td>
+      <td>5/14/2014</td>
+      <td>$64,526.20 total. Split: $23,967.13 premarital ($19,960.30 principal + growth) and $40,559.07 marital ($33,778.39 contributions + growth).</td>
+    </tr>
+    <tr>
+      <td><b>FranConnect (FC) 401(k)</b> <span class="change-tag">V2 recut</span></td>
+      <td>11/13/2024 (recordkeeper: PCS Retirement → Fidelity)</td>
+      <td>$55,906.37 total rollover. <b>Marital = $43,538.83</b> (PCS ending balance on 3/31/2024 — the last pre-separation marker, per PCS Q1 2024 statement pg 1). <b>Post-April (Ghazal separate) = $12,367.54</b> (contributions + growth 4/1 → 11/13/2024 = $55,906.37 − $43,538.83).</td>
+    </tr>
+    <tr class="sep-row">
+      <td><b>ADA 401(k)</b> <span class="change-tag">NEW</span></td>
+      <td>2026 (recordkeeper: <b>The Standard</b> → Fidelity)</td>
+      <td>$3,377.00 total. <b>100% post-separation — Ghazal's separate property.</b> ADA employment is entirely post-separation; the account was opened, funded, and grew after the April 2024 separation anchor.</td>
+    </tr>
+  </tbody></table>
+
+  <h2 class="doc-h2">The separation anchor</h2>
+  <p class="doc-body">V2 treats <b>April 2024</b> as the operative separation date for retirement-asset characterization — using the 3/31/2024 PCS statement ending balance ($43,538.83) as the clean marker (the last pre-separation statement date on file). Under the agreement reflected here, post-separation contributions and growth are treated like premarital: separate property of the earner. For Ghazal, that means every FC contribution and all FC growth from April 2024 onward — plus the entire ADA 401(k), which exists only post-separation — is her separate property, not subject to equitable division.</p>
+
+  <h2 class="doc-h2">Virginia's rule on growth</h2>
+  <p class="doc-body">Under Va. Code § 20-107.3, Virginia applies the source-of-funds rule — value earned before marriage is separate, and passive (market-driven) appreciation on that separate share stays separate even when it occurs during the marriage. V2 applies the same treatment to post-separation value: contributions and growth after 3/31/2024 are Ghazal's separate property. Va. Code § 20-107.3(G) caps what a non-owning spouse may be awarded from the marital share at 50% of that share.</p>
+  <p class="doc-body">Because BAH, DL, FC and (soon) ADA dollars are pooled into the same investment lineup once inside the Fidelity IRA, every dollar earns the identical percentage gain or loss. A pro-rata ("coverture fraction") tracing is therefore mathematically sound: once the premarital / marital / separate ownership percentages are fixed at each rollover, they carry forward automatically as the account rises or falls.</p>
+
+  <div class="footer">
+    <div>See Section 3 for the bottom-line split, and Section 4 for open items to confirm with counsel.</div>
+    <div class="prep">Prepared for Ghazal Moore</div>
+  </div>
+
+</div>
+
+<div class="page">
+
+  <span class="section-tag v2">IRA Division Proposal · Section 2 · V2</span>
+  <p class="eyebrow">Methodology</p>
+  <h1>Step-by-Step Calculation</h1>
+  <p class="subtitle">BAH and DL steps are unchanged from V1. FC gets a marital / separate split at 3/31/2024. ADA added as 100% separate.</p>
+  <hr class="rule">
+
+  <h2 class="doc-h2">Step 1 — DL's own growth and the BAH+DL merge basis (May 2014) <span class="change-tag">Unchanged</span></h2>
+  <p class="doc-body">DL's 2011–2014 activity: $19,960.30 premarital principal, $33,778.39 marital contributions, $10,787.51 net growth. Growth split 37.14% / 62.86% by basis share. Combined basis at BAH+DL merge: $133,533.84 (69.63% premarital / 30.37% marital).</p>
+  <table class="doc-table">
+    <tbody><tr><th>Component</th><th class="num">Basis</th><th class="num">% of Combined Basis</th><th>Character</th></tr>
+    <tr><td>BAH (100% premarital)</td><td class="num">$69,007.64</td><td class="num">51.68%</td><td>Premarital</td></tr>
+    <tr><td>DL — premarital</td><td class="num">$23,967.13</td><td class="num">17.95%</td><td>Premarital</td></tr>
+    <tr><td>DL — marital</td><td class="num">$40,559.07</td><td class="num">30.37%</td><td>Marital</td></tr>
+    <tr class="total-row"><td>Premarital total</td><td class="num">$92,974.77</td><td class="num">69.63%</td><td>Premarital</td></tr>
+    <tr class="total-row"><td>Marital total</td><td class="num">$40,559.07</td><td class="num">30.37%</td><td>Marital</td></tr>
+    <tr class="total-row"><td>Combined basis</td><td class="num">$133,533.84</td><td class="num">100.0%</td><td>—</td></tr>
+  </tbody></table>
+
+  <h2 class="doc-h2">Step 2 — Combined account performance, 2014–2023 <span class="change-tag">Unchanged</span></h2>
+  <p class="doc-body">No new contributions between May 2014 and November 2024, so the 69.63% / 30.37% split carries forward.</p>
+  <table class="doc-table">
+    <tbody><tr><th>Date</th><th class="num">Total Account Value</th><th class="num">Premarital (69.63%)</th><th class="num">Marital – DL (30.37%)</th></tr>
+    <tr><td>5/31/2014 (BAH+DL merge)</td><td class="num">$134,788.77</td><td class="num">$93,848.53</td><td class="num">$40,940.24</td></tr>
+    <tr><td>12/31/2020</td><td class="num">$127,155.82</td><td class="num">$88,533.99</td><td class="num">$38,621.83</td></tr>
+    <tr><td>12/31/2021</td><td class="num">$137,124.60</td><td class="num">$95,474.89</td><td class="num">$41,649.71</td></tr>
+    <tr><td>12/31/2022</td><td class="num">$121,195.61</td><td class="num">$84,384.11</td><td class="num">$36,811.50</td></tr>
+    <tr><td>12/31/2023</td><td class="num">$132,297.25</td><td class="num">$92,113.78</td><td class="num">$40,183.47</td></tr>
+  </tbody></table>
+  <div class="doc-note">FC lived at PCS Retirement during this entire window — traced separately in Step 3. ADA did not yet exist.</div>
+
+  <div class="footer">
+    <div>Continued on the next page — Steps 3 and 4 (V2 FC split + ADA add).</div>
+    <div class="prep">Prepared for Ghazal Moore</div>
+  </div>
+
+</div>
+
+<div class="page">
+
+  <span class="section-tag v2">IRA Division Proposal · Section 2 (cont.) · V2</span>
+  <p class="eyebrow">Methodology</p>
+  <h1>Step-by-Step Calculation, continued <span class="v2-badge">FC split + ADA</span></h1>
+  <hr class="rule">
+
+  <h2 class="doc-h2">Step 3 — FranConnect rolls in (November 2024), split marital vs. post-April separate</h2>
+  <p class="doc-body">On 11/13/2024, $55,906.37 from the FC 401(k) at PCS Retirement rolled into the Fidelity IRA. The <b>PCS Q1 2024 statement</b> shows the FC account's value on <b>3/31/2024</b> was <b>$43,538.83</b> (page 1, "Your retirement account value as of 03/31/2024"). That figure anchors the marital share (everything earned through the April 2024 separation). The remaining <b>$12,367.54</b> reflects post-April contributions plus growth through the 11/13 rollover, all of which is Ghazal's separate property.</p>
+  <p class="doc-body">Split ratio at rollover: <b>marital 77.88%</b> ($43,538.83 / $55,906.37) and <b>separate 22.12%</b>. Both pieces then grow at the Fidelity IRA's commingled rate of return from 11/13/2024 onward. Fidelity's Nov 2024 statement documents the combined totals (Beginning $140,762.95 on 11/1; $55,906.37 check received 11/13; Ending $199,481.78 on 11/30; $2,812.46 total investment growth for the month, prorated 12 pre / 17 post rollover).</p>
+  <table class="doc-table">
+    <tbody><tr><th>Date</th><th class="num">Premarital (69.63%)</th><th class="num">Marital – DL (30.37%)</th><th class="num">Marital – FC (77.88%)</th><th class="num sep">Separate – FC (Ghazal, 22.12%)</th><th class="num">Total</th></tr>
+    <tr><td>11/13/2024 (pre-FC, statement-based)</td><td class="num">$98,818.43</td><td class="num">$43,108.30</td><td class="num">—</td><td class="num sep">—</td><td class="num">$141,926.73</td></tr>
+    <tr><td>11/30/2024 (statement)</td><td class="num">$99,641.95</td><td class="num">$43,467.55</td><td class="num">$43,902.04</td><td class="num sep">$12,470.24</td><td class="num">$199,481.78</td></tr>
+    <tr><td>12/31/2024 (statement)</td><td class="num">$98,015.46</td><td class="num">$42,758.01</td><td class="num">$43,185.47</td><td class="num sep">$12,266.62</td><td class="num">$196,225.56</td></tr>
+    <tr><td>12/31/2025 (statement)</td><td class="num">$107,870.87</td><td class="num">$47,057.31</td><td class="num">$47,527.66</td><td class="num sep">$13,500.11</td><td class="num">$215,955.95</td></tr>
+    <tr><td>6/30/2026 (statement)</td><td class="num">$117,570.77</td><td class="num">$51,288.76</td><td class="num">$51,802.08</td><td class="num sep">$14,713.40</td><td class="num">$235,375.01</td></tr>
+    <tr><td>8/31/2026 (latest statement)</td><td class="num">$119,081.78</td><td class="num">$51,947.92</td><td class="num">$52,466.71</td><td class="num sep">$14,903.59</td><td class="num">$238,400.00</td></tr>
+  </tbody></table>
+  <div class="doc-note">V1 published the full FC column as $56,372.28 → $67,370.30. V2 splits those same totals 77.88% / 22.12% into the Marital–FC and Separate–FC columns above, carried forward at the commingled Fidelity rate.</div>
+
+  <h2 class="doc-h2">Step 3b — ADA 401(k) rollover (2026) <span class="change-tag">NEW</span></h2>
+  <p class="doc-body">ADA's 401(k), held at <b>The Standard</b>, is rolling into the same Fidelity Traditional IRA in 2026. Total: <b>$3,377.00</b>. ADA employment is entirely post-separation (post-April 2024), so this amount is <b>100% Ghazal's separate property</b>. Growth from the rollover-in date forward is also Ghazal's separate property; we show the as-received figure in the 8/31/2026 snapshot.</p>
+
+  <h2 class="doc-h2">Step 4 — Fidelity IRA: premarital / marital / separate allocation (V2 + ADA)</h2>
+  <table class="doc-table">
+    <tbody><tr><th>Bucket</th><th class="num">Amount</th><th class="num">% of Total</th><th>Character</th></tr>
+    <tr><td>BAH (100% premarital)</td><td class="num">$88,384.76</td><td class="num">36.56%</td><td>Premarital (Ghazal)</td></tr>
+    <tr><td>DL — premarital</td><td class="num">$30,697.02</td><td class="num">12.70%</td><td>Premarital (Ghazal)</td></tr>
+    <tr class="total-row"><td>Premarital total (Ghazal)</td><td class="num">$119,081.78</td><td class="num">49.25%</td><td>Premarital</td></tr>
+    <tr><td>DL — marital</td><td class="num">$51,947.92</td><td class="num">21.49%</td><td>Marital</td></tr>
+    <tr><td>FC — marital (3/31/2024 balance, grown to 8/31/2026) <span class="change-tag">V2</span></td><td class="num">$52,466.71</td><td class="num">21.70%</td><td>Marital</td></tr>
+    <tr class="total-row"><td>Marital total</td><td class="num">$104,414.63</td><td class="num">43.19%</td><td>Marital</td></tr>
+    <tr class="sep-row"><td>FC — separate (post-April contrib + growth, grown to 8/31/2026) <span class="change-tag">V2</span></td><td class="num sep">$14,903.59</td><td class="num sep">6.16%</td><td class="sep">Separate (Ghazal, post-April)</td></tr>
+    <tr class="sep-row"><td>ADA (The Standard → Fidelity, 2026) <span class="change-tag">NEW</span></td><td class="num sep">$3,377.00</td><td class="num sep">1.40%</td><td class="sep">Separate (Ghazal, post-April)</td></tr>
+    <tr class="total-row"><td>Separate total (Ghazal, post-April)</td><td class="num sep">$18,280.59</td><td class="num sep">7.56%</td><td class="sep">Separate</td></tr>
+    <tr class="total-row"><td>Grand total (Fidelity IRA, incl. ADA rollover)</td><td class="num">$241,777.00</td><td class="num">100.0%</td><td>—</td></tr>
+  </tbody></table>
+  <div class="doc-note">Check: $119,081.78 + $104,414.63 + $18,280.59 = $241,777.00. Sub-check: Fidelity IRA at 8/31/2026 = $238,400.00; + ADA rollover $3,377.00 = $241,777.00.</div>
+
+  <div class="footer">
+    <div>Continued on the next page — Ben's SEP-IRA, combined totals, final split.</div>
+    <div class="prep">Prepared for Ghazal Moore</div>
+  </div>
+
+</div>
+
+<div class="page">
+
+  <span class="section-tag v2">IRA Division Proposal · Section 3 · V2</span>
+  <p class="eyebrow">Combining both accounts</p>
+  <h1>Ben's SEP-IRA &amp; Final Allocation <span class="v2-badge">V2 — resolved</span></h1>
+  <p class="subtitle">Premarital / marital / separate split of each account, then the combined bottom line</p>
+  <hr class="rule">
+
+  <h2 class="doc-h2">Step 5 — Ben's SEP-IRA: establish the premarital/marital split <span class="change-tag">Unchanged</span></h2>
+  <p class="doc-body">Ben's SEP-IRA (account 657-538060) is a separate account from the Fidelity IRA divided in Steps 1–4 — different account number, different IRA type, never merged in. Per Ben's 7/30/2026 email, the account holds a $5,000 premarital contribution plus a $6,591.77 401(k) rollover from EventQuest (invested 10/7/2013), with no contributions during the marriage — on that basis he characterizes the entire account as premarital. <b>Ghazal's 7/30/2026 reply did not agree with that characterization</b>, pending mediator review. Most recent balance: $21,610.00 (Fidelity statement, June 2026).</p>
+  <table class="doc-table">
+    <tbody><tr><th>Component</th><th class="num">Amount</th><th class="num">% of Total</th><th>Character</th></tr>
+    <tr><td>Premarital principal + growth (per Ben's assertion)</td><td class="num">$21,610.00</td><td class="num">100.0%</td><td>Premarital (Ben's asserted — not agreed by Ghazal)</td></tr>
+    <tr><td>Marital contributions + growth</td><td class="num">$0.00</td><td class="num">0.0%</td><td>Marital</td></tr>
+    <tr class="total-row"><td>Total (as of 6/30/2026)</td><td class="num">$21,610.00</td><td class="num">100.0%</td><td>—</td></tr>
+  </tbody></table>
+
+  <h2 class="doc-h2">Step 6 — Combine both accounts (V2)</h2>
+  <table class="doc-table">
+    <tbody><tr><th>Account</th><th class="num">Premarital (Ghazal)</th><th class="num sep">Separate — Ghazal (post-April 2024)</th><th class="num">Marital</th><th class="num">Premarital (Ben)</th><th class="num">Total</th></tr>
+    <tr><td>Fidelity IRA (Steps 1–4, incl. ADA)</td><td class="num">$119,081.78</td><td class="num sep">$18,280.59</td><td class="num">$104,414.63</td><td class="num">$0.00</td><td class="num">$241,777.00</td></tr>
+    <tr><td>Ben's SEP-IRA (Step 5)</td><td class="num">$0.00</td><td class="num sep">$0.00</td><td class="num">$0.00</td><td class="num">$21,610.00</td><td class="num">$21,610.00</td></tr>
+    <tr class="total-row"><td>Combined total</td><td class="num">$119,081.78</td><td class="num sep">$18,280.59</td><td class="num">$104,414.63</td><td class="num">$21,610.00</td><td class="num">$263,387.00</td></tr>
+  </tbody></table>
+
+  <h2 class="doc-h2">Step 7 — Final split between the spouses (V2)</h2>
+  <p class="doc-body">Premarital and post-separation ("separate") shares stay with the owner. Marital pool is split 50/50 as a starting point.</p>
+  <table class="doc-table">
+    <tbody><tr><th>Who</th><th class="num">From premarital</th><th class="num sep">From separate (Ghazal, post-April 2024)</th><th class="num">From marital (50/50)</th><th class="num">Total</th><th class="num">% of Total</th></tr>
+    <tr><td>Ghazal</td><td class="num">$119,081.78</td><td class="num sep">$18,280.59</td><td class="num">$52,207.32</td><td class="num">$189,569.69</td><td class="num">71.97%</td></tr>
+    <tr><td>Ben</td><td class="num">$21,610.00</td><td class="num sep">$0.00</td><td class="num">$52,207.32</td><td class="num">$73,817.32</td><td class="num">28.03%</td></tr>
+    <tr class="total-row"><td>Grand total</td><td class="num">$140,691.78</td><td class="num sep">$18,280.59</td><td class="num">$104,414.63</td><td class="num">$263,387.00</td><td class="num">100.0%</td></tr>
+  </tbody></table>
+  <div class="doc-note"><b>Change vs. V1:</b> V1 had Ghazal 68.74% / Ben 31.26% (treating all FC as marital, no ADA). V2 reclassifies the post-April FC slice ($14,903.59 at 8/31/2026) and adds the ADA rollover ($3,377.00) to Ghazal's separate column — raising Ghazal to <b>71.97%</b> and lowering Ben to <b>28.03%</b>. In absolute dollars, Ghazal +$10,828.80 and Ben −$7,451.79; net total grows by $3,377.00 (the ADA add).</div>
+
+  <h2 class="doc-h2">Per-account spousal split (reference)</h2>
+  <table class="doc-table">
+    <tbody><tr><th>Account</th><th class="num">Ghazal %</th><th class="num">Ben %</th></tr>
+    <tr><td>Fidelity IRA + ADA (Steps 1–4 + Step 3b)</td><td class="num">78.41%</td><td class="num">21.59%</td></tr>
+    <tr><td>Ben's SEP-IRA (Step 5)</td><td class="num">0.0%</td><td class="num">100.0%</td></tr>
+  </tbody></table>
+  <div class="doc-note">Ghazal's share of Fidelity IRA + ADA = ($119,081.78 + $18,280.59 + $52,207.32) / $241,777.00 = 78.41%.</div>
+
+  <div class="footer">
+    <div>Continued on the next page — Assumptions &amp; Source Documents (V2).</div>
+    <div class="prep">Prepared for Ghazal Moore</div>
+  </div>
+
+</div>
+
+<div class="page">
+
+  <span class="section-tag v2">IRA Division Proposal · Section 4 · V2</span>
+  <p class="eyebrow">Open items</p>
+  <h1>Assumptions to Confirm with Counsel / Mediator Before Finalizing</h1>
+  <hr class="rule">
+
+  <ul class="doc-list">
+    <li><b>Separation-date anchor (V2):</b> April 2024. Everything added or grown on or after 4/1/2024 is treated as Ghazal's separate property. V2 uses the 3/31/2024 PCS ending balance ($43,538.83) as the practical marker (nearest pre-separation statement date). Confirm this anchor with counsel; a different operative day would change the FC marital/separate split proportionally.</li>
+    <li><b>FC marital vs. separate split:</b> marital = $43,538.83 (PCS ending balance on 3/31/2024, per PCS Q1 2024 statement pg 1 "Your retirement account value as of 03/31/2024"); separate = $12,367.54 (the residual to the $55,906.37 11/13/2024 rollover). Both are then carried at the commingled Fidelity rate from 11/13/2024 forward.</li>
+    <li><b>ADA 401(k) (NEW in V2) — shown pro forma:</b> $3,377.00 held at <b>The Standard</b>, rolling into Fidelity in 2026. Entirely post-separation → 100% Ghazal's separate. <b>Note:</b> the 8/31/2026 Fidelity statement does not yet include this rollover; V2 adds it to the Fidelity IRA totals as if it had already landed. Update this line to the as-settled dollar figure when the transfer completes.</li>
+    <li><b>Post-April PCS growth on the marital $43,538.83 (simplification worth flagging):</b> V2 freezes the FC marital share at $43,538.83 (the 3/31/2024 PCS ending balance) and attributes <i>all</i> residual value at the 11/13/2024 rollover ($12,367.54) — both post-April contributions and the PCS growth on everything in the account during April–November — to Ghazal's separate. The stricter Virginia source-of-funds reading would separate out passive growth on the $43,538.83 marital piece during that ~7-month PCS window and keep it marital. This V2 treatment follows Ghazal's framing ("contributions and growth from April onward are mine") and is a defensible interpretation, but counsel should confirm it will hold with the mediator; if challenged, the fallback is to rebuild Step 3 using PCS's own return for 4/1 → 11/13/2024 (not currently in hand) to split that growth proportionally.</li>
+    <li><b>Valuation date:</b> V2 uses 8/31/2026 for the Fidelity IRA snapshot and treats the ADA rollover as an add at that same point. Updates cleanly to whichever date ends up controlling.</li>
+    <li><b>DL 401(k) growth, 2011–2014:</b> unchanged from V1 — DL's $10,787.51 of growth is traced 37.14% / 62.86% between its premarital principal and marital contributions.</li>
+    <li><b>Treatment of passive appreciation on separate property:</b> Virginia follows the source-of-funds rule (Va. Code § 20-107.3). V2 applies this to BAH's premarital growth and, newly, to Ghazal's post-April 2024 FC and ADA contributions and their growth.</li>
+    <li><b>Ben's SEP-IRA:</b> unchanged from V1. Ben characterizes the entire $21,610.00 as premarital; <b>Ghazal's 7/30/2026 reply disputed this</b> — pending mediator review.</li>
+    <li><b>Fidelity→PENSCO (2015) and PENSCO→Fidelity (2020) transfers:</b> unchanged — in-kind/cash movements of the same IRA assets.</li>
+  </ul>
+
+  <h2 class="doc-h2">401(k) recordkeepers &amp; custodian trail (reference)</h2>
+  <table class="doc-table">
+    <tbody><tr><th>Employer / Account</th><th>401(k) Recordkeeper</th><th>Rollover Destination</th><th>Rollover Date</th></tr>
+    <tr><td>Booz Allen Hamilton (BAH)</td><td>(pre-2008 plan trustee)</td><td>ING ShareBuilder (Traditional IRA)</td><td>6/2/2008</td></tr>
+    <tr><td>Decision Lens (DL)</td><td>Fidelity Management Trust Co.</td><td>Fidelity Traditional IRA (via NFS, IFAM advisor)</td><td>5/14/2014</td></tr>
+    <tr><td>FranConnect (FC)</td><td><b>PCS Retirement</b> (Professional Capital Services)</td><td>Fidelity Traditional IRA (via NFS)</td><td>11/13/2024</td></tr>
+    <tr class="sep-row"><td><b>ADA</b> <span class="change-tag">NEW</span></td><td><b>The Standard</b></td><td>Fidelity Traditional IRA</td><td>2026 (in progress)</td></tr>
+  </tbody></table>
+
+  <h2 class="doc-h2">Source Documents</h2>
+  <ul class="doc-list">
+    <li>2008 ING Rollover Statement (BAH 401(k) rollover, 6/2/2008)</li>
+    <li>ING/Pershing Rollover IRA Statement, Q3 2012 ($48,537.40 YE 12/31/2011)</li>
+    <li>UBS Statement, February 2013</li>
+    <li>Fidelity DL 401(k) Retirement Savings Statement, 5/1/2011–7/31/2015</li>
+    <li>Fidelity monthly statements, April–August &amp; October 2014, + 2014 annual</li>
+    <li>Fidelity monthly statement, November 2024 (FC deposit: $55,906.37 on 11/13/2024)</li>
+    <li>Fidelity annual statements, 12/31/2020 through 12/31/2025, + 6/30/2026 and 8/31/2026</li>
+    <li><b>PCS Retirement — FC 401(k) Statement of Account, Period 1/01/24–3/31/24</b> (Dropbox: /PERSONAL/G FILES/Legal/Divorce Related/IRA/PCS Retirement (Franconnect)/PCS FC 2024 401K.pdf — pg 1 "Your retirement account value as of 03/31/2024 $43,538.83")</li>
+    <li><b>The Standard — ADA 401(k) rollover paperwork, 2026</b> (rollover in progress; $3,377.00 to Fidelity)</li>
+    <li>Ben Moore emails re: SEP-IRA (7/19/2023, 7/23/2026, 7/30/2026), with Ghazal's 7/30/2026 reply disputing characterization</li>
+    <li>Retirement Account Timeline (Ghazal Moore's compiled rollover history)</li>
+    <li>Va. Code § 20-107.3 (source-of-funds rule and 50%-of-marital-share cap)</li>
+  </ul>
+
+  <div class="footer">
+    <div style="font-style:italic;">Prepared by Ghazal Moore. V2 reflects: FC marital anchored at the 3/31/2024 PCS ending balance ($43,538.83), all post-April 2024 FC activity and the ADA rollover treated as Ghazal's post-separation separate property. This is a proposed framework for discussion — not legal or financial advice. Please review with counsel before presenting to the mediator.</div>
+    <div class="prep">Prepared for Ghazal Moore</div>
+  </div>
+
+</div>
+
+<div class="page">
+
+  <span class="section-tag v2">Retirement Account Timeline Details · V2</span>
+  <p class="eyebrow">Narrative</p>
+  <h1>Retirement Account Timeline Details</h1>
+  <p class="subtitle">Ghazal Moore — 401(k) and IRA movement history</p>
+  <hr class="rule">
+
+  <h2 class="doc-h2">2008 — Two parallel accounts begin</h2>
+  <ul class="doc-list">
+    <li>January 2008: You left Booz Allen Hamilton and joined Decision Lens.</li>
+    <li>BAH 401(k) rolled into a Traditional IRA at ING ShareBuilder.</li>
+    <li>DL 401(k) started at Fidelity Management Trust Co. (the recordkeeper the whole time).</li>
+  </ul>
+
+  <h2 class="doc-h2">January 2013 — First contact with Svetlana Freeland (UBS)</h2>
+
+  <h2 class="doc-h2">April – May 2014 — Left Decision Lens, rolled the DL 401(k)</h2>
+  <ul class="doc-list">
+    <li>DL 401(k) → Fidelity Traditional IRA (via NFS), IFAM Capital advisor. Both legs now consolidated at Fidelity.</li>
+  </ul>
+
+  <h2 class="doc-h2">October 2015 — Fidelity → PENSCO ($125,000 out)</h2>
+
+  <h2 class="doc-h2">July 27, 2020 — PENSCO → Fidelity ($120,925.57 back)</h2>
+
+  <h2 class="doc-h2">2021 — Started at FranConnect</h2>
+  <ul class="doc-list">
+    <li>Began FC 401(k) contributions in 2021. Plan recordkeeper: <b>PCS Retirement</b> (401kaccountservices.com).</li>
+  </ul>
+
+  <h2 class="doc-h2">April 2024 — Separation-date anchor (V2) <span class="change-tag">V2</span></h2>
+  <ul class="doc-list">
+    <li><b>FC 401(k) balance at 3/31/2024 = $43,538.83</b> (PCS Q1 2024 statement, pg 1).</li>
+    <li>From this date forward, FC contributions and growth are Ghazal's separate property.</li>
+  </ul>
+
+  <h2 class="doc-h2">April – November 2024 — Last FC contributions (post-separation)</h2>
+  <ul class="doc-list">
+    <li>Combined post-April 2024 contributions + growth through 11/13/2024 = $12,367.54 (residual to the $55,906.37 rollover).</li>
+  </ul>
+
+  <h2 class="doc-h2">November 7–13, 2024 — FC 401(k) rollover</h2>
+  <ul class="doc-list">
+    <li>PCS Retirement → Fidelity Traditional IRA; check received 11/13/2024.</li>
+    <li>Amount: $55,906.37 → commingled with BAH+DL from that date.</li>
+    <li><b>V2 character:</b> $43,538.83 marital + $12,367.54 Ghazal's separate.</li>
+  </ul>
+
+  <h2 class="doc-h2">2026 — Moved out of IFAM management</h2>
+  <ul class="doc-list">
+    <li>Traditional IRA moved off IFAM Capital's management. Remains at Fidelity, self-managed.</li>
+  </ul>
+
+  <h2 class="doc-h2">2026 — ADA 401(k) rolling in from The Standard <span class="change-tag">NEW</span></h2>
+  <ul class="doc-list">
+    <li>ADA (post-separation employment) 401(k), held at <b>The Standard</b>, rolling into the same Fidelity Traditional IRA.</li>
+    <li>Amount: $3,377.00. 100% post-separation → 100% Ghazal's separate.</li>
+  </ul>
+
+  <div class="footer">
+    <div>Compiled from Gmail records, Fidelity/UBS/ING/PENSCO statements, and the PCS Retirement FC 401(k) Q1 2024 statement.</div>
+    <div class="prep">Prepared for Ghazal Moore</div>
+  </div>
+
+</div>
+
+<script>
+(function () {
+  var originalTitle = document.title;
+  window.addEventListener('beforeprint', function () { document.title = 'Ghazal-Moore-Retirement-Timeline-V2'; });
+  window.addEventListener('afterprint', function () { document.title = originalTitle; });
+})();
+</script>
+
+</body></html>
