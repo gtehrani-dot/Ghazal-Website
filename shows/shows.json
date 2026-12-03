@@ -292,8 +292,8 @@
  "sections": [
   {
    "id": "spirit",
-   "title": "Spiritual, Wellness & Docs",
-   "sub": "Healing, energy, consciousness, and the science, nature and history documentaries you love",
+   "title": "Spiritual & Wellness",
+   "sub": "Healing, energy and consciousness, plus the science, history and food docs you love",
    "groups": [
     {
      "id": "spirit",
@@ -301,9 +301,15 @@
     },
     {
      "id": "docs",
-     "title": "Science, nature & history"
+     "title": "Science, history & food"
     }
    ]
+  },
+  {
+   "id": "nature",
+   "title": "Nature & Animals",
+   "sub": "Wildlife and nature series, many easy to watch with the kids",
+   "groups": []
   },
   {
    "id": "family",
@@ -643,8 +649,8 @@
   },
   {
    "title": "Nature: Wild London with David Attenborough",
-   "section": "spirit",
-   "group": "docs",
+   "section": "nature",
+   "group": "",
    "kind": "PBS special",
    "source": "rec",
    "note": "Attenborough guides you through the wildlife of the city he's lived in for 75 years. Easy to watch with the kids too.",
@@ -659,6 +665,82 @@
    "rt_url": "",
    "tomatometer": "",
    "audience": ""
+  },
+  {
+   "title": "Planet Earth III",
+   "section": "nature",
+   "group": "",
+   "kind": "Docuseries · 8 parts",
+   "source": "rec",
+   "note": "Attenborough's latest landmark series, with new behaviors and new filming tech. Stunning on a big TV with the kids.",
+   "watch": "https://www.justwatch.com/us/search?q=Planet+Earth+III",
+   "trailer": "https://www.youtube.com/results?search_query=Planet+Earth+III+2023+official+trailer",
+   "service": "Where to watch",
+   "rating": "TV-PG",
+   "year": "2023",
+   "when": "",
+   "added": "2026-12-03",
+   "watched": false,
+   "rt_url": "https://www.rottentomatoes.com/tv/planet_earth_iii",
+   "tomatometer": "100",
+   "audience": ""
+  },
+  {
+   "title": "Our Planet II",
+   "section": "nature",
+   "group": "",
+   "kind": "Docuseries · 4 parts",
+   "source": "rec",
+   "note": "The great animal migrations, narrated by Attenborough.",
+   "watch": "https://www.justwatch.com/us/search?q=Our+Planet+II",
+   "trailer": "https://www.youtube.com/results?search_query=Our+Planet+II+2023+official+trailer",
+   "service": "Netflix",
+   "rating": "TV-PG",
+   "year": "2023",
+   "when": "",
+   "added": "2026-12-03",
+   "watched": false,
+   "rt_url": "",
+   "tomatometer": "",
+   "audience": ""
+  },
+  {
+   "title": "Secrets of the Elephants",
+   "section": "nature",
+   "group": "",
+   "kind": "Docuseries · 4 parts",
+   "source": "rec",
+   "note": "Nat Geo and James Cameron's follow-up to Secrets of the Whales, on elephant families and language.",
+   "watch": "https://www.justwatch.com/us/search?q=Secrets+of+the+Elephants",
+   "trailer": "https://www.youtube.com/results?search_query=Secrets+of+the+Elephants+2023+official+trailer",
+   "service": "Disney+",
+   "rating": "TV-PG",
+   "year": "2023",
+   "when": "",
+   "added": "2026-12-03",
+   "watched": false,
+   "rt_url": "",
+   "tomatometer": "",
+   "audience": ""
+  },
+  {
+   "title": "My Octopus Teacher",
+   "section": "nature",
+   "group": "",
+   "kind": "Documentary",
+   "source": "rec",
+   "note": "A filmmaker's year-long friendship with an octopus in a South African kelp forest. Nature and introspection in one.",
+   "watch": "https://www.justwatch.com/us/search?q=My+Octopus+Teacher",
+   "trailer": "https://www.youtube.com/results?search_query=My+Octopus+Teacher+2020+official+trailer",
+   "service": "Netflix",
+   "rating": "TV-G",
+   "year": "2020",
+   "when": "",
+   "added": "2026-12-03",
+   "watched": false,
+   "rt_url": "https://www.rottentomatoes.com/m/my_octopus_teacher",
+   "tomatometer": "93",
+   "audience": "91"
   },
   {
    "title": "Wicked: For Good",
@@ -1498,8 +1580,8 @@
   },
   {
    "title": "Secrets of the Whales",
-   "section": "spirit",
-   "group": "docs",
+   "section": "nature",
+   "group": "",
    "kind": "Docuseries · 4 parts",
    "source": "rec",
    "note": "James Cameron produces this Nat Geo series on whale cultures and language. It fits right in with the Wild Nordic, Savage Kingdom and Wild Hawaii episodes in your Disney+ queue.",
