@@ -336,6 +336,12 @@
    ]
   },
   {
+   "id": "reference",
+   "title": "Saved for reference",
+   "sub": "Things you've watched and want to keep handy: replays, talks and favorites to come back to.",
+   "groups": []
+  },
+  {
    "id": "review",
    "title": "Found in your email: review together",
    "sub": "Saved, starred or filed emails about films and series you haven't added yet. Keep them or drop them.",
@@ -1179,6 +1185,25 @@
    "rt_url": "https://www.rottentomatoes.com/m/while_were_young",
    "tomatometer": "84",
    "audience": "51"
+  },
+  {
+   "title": "Sleep as Medicine — Webinar Replay",
+   "section": "reference",
+   "group": "",
+   "kind": "Webinar replay",
+   "source": "reference",
+   "note": "Dr. Afrouz Demeri, ND, presented by The Sacred Science. Covers circadian rhythm, nutrition, hormones, the bedroom environment and dreams, and introduces her 7-week program. The replay is still up.",
+   "watch": "https://sleep.thesacredscience.com/webinar-replay/",
+   "trailer": "https://www.youtube.com/results?search_query=Sleep+as+Medicine+%E2%80%94+Webinar+Replay+official+trailer",
+   "service": "The Sacred Science",
+   "rating": "",
+   "year": "",
+   "when": "",
+   "added": "2026-12-03",
+   "watched": false,
+   "rt_url": "",
+   "tomatometer": "",
+   "audience": ""
   }
  ]
 }
