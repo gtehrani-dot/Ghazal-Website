@@ -50,6 +50,7 @@
   .card.email{border-left:4px solid var(--plum)}
   .tags{display:flex;flex-wrap:wrap;gap:.3rem}
   .tag{font-size:.66rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;padding:.15rem .5rem;border-radius:5px;background:var(--mist);color:var(--ink-soft)}
+  .tag.promoted{background:#f6ecd2;color:var(--gold-text)}
   .tag.yours{background:#f6ecd2;color:var(--gold-text)}
   .tag.rec{background:#e5efe7;color:var(--sage)}
   .tag.email{background:#f1e6ee;color:var(--plum)}
@@ -83,6 +84,7 @@
   .mini.promote{background:#e5efe7;border-color:#cfe0d3;color:var(--sage)}
   .mini.promote.done{background:var(--mist);color:var(--muted)}
   .already{font-size:.68rem;color:var(--gold-text);font-weight:600}
+  .viewhint{font-size:.82rem;color:var(--muted);margin:.2rem 0 .4rem}
   footer{border-top:1px solid var(--rule);margin-top:2.5rem;padding:1.4rem 0 2.4rem;font-size:.75rem;color:var(--muted)}
   @media (max-width:600px){h1{font-size:2rem}.grid{grid-template-columns:1fr}}
 </style>
@@ -101,17 +103,17 @@
   <div class="hero">
     <div class="eyebrow">Personal Fun</div>
     <h1>Shows to Watch</h1>
-    <p class="lede">One list for when there's finally time: your picks (gold edge), my recommendations, and things I found saved in your email (plum edge) for us to review together. Every title has a trailer button and Rotten Tomatoes scores where they exist. Browse the lists at the bottom and promote anything that looks good.</p>
+    <p class="lede">Your approved list for when there's finally time. My recommendations and the lists you share live in their own tabs; nothing joins Shows to Watch until you promote it.</p>
     <p class="meta" id="meta"></p>
   </div>
-  <div class="controls" role="group" aria-label="Filter">
-    <button class="chip" data-f="all" aria-pressed="true">All</button>
-    <button class="chip" data-f="yours" aria-pressed="false">Your picks</button>
-    <button class="chip" data-f="rec" aria-pressed="false">Recommended</button>
-    <button class="chip" data-f="email" aria-pressed="false">From your email</button>
+  <div class="controls" role="tablist" aria-label="Views">
+    <button class="chip" data-v="list" aria-pressed="true">Shows to Watch <span id="c-list"></span></button>
+    <button class="chip" data-v="recs" aria-pressed="false">Recommendations to review <span id="c-recs"></span></button>
+    <button class="chip" data-v="lists" aria-pressed="false">Lists to browse <span id="c-lists"></span></button>
     <input class="search" id="q" type="search" placeholder="Search titles, services, notes…" aria-label="Search">
     <label class="toggle"><input type="checkbox" id="hideSeen"> Hide watched</label>
   </div>
+  <p class="viewhint" id="viewhint"></p>
   <div id="list"></div>
 </main>
 <footer class="wrap" id="foot"></footer>
@@ -123,18 +125,19 @@
     get(){ try{ return JSON.parse(localStorage.getItem('shows-watched')||'{}'); }catch(e){ return {}; } },
     set(v){ try{ localStorage.setItem('shows-watched', JSON.stringify(v)); }catch(e){} }
   };
-  let seen = store.get(), filt = 'all', q = '';
+  let seen = store.get(), view = 'list', q = '';
+  const approved = it => it.source==='yours' || it.source==='promoted';
   const esc = s => String(s||'').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
   const key = it => it.title.toLowerCase().replace(/[^a-z0-9]+/g,'-');
   const mature = r => /MA|^R\b|NC-17/.test(r||'');
-  const label = {yours:'Your pick', rec:'Recommended', email:'From your email'};
-  document.getElementById('meta').textContent = 'Updated ' + new Date(D.updated+'T12:00:00').toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'}) + ' · ' + D.items.length + ' titles';
+  const label = {yours:'Your pick', promoted:'Promoted', rec:'Recommended', email:'From your email'};
+  document.getElementById('meta').textContent = 'Updated ' + new Date(D.updated+'T12:00:00').toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'}) + ' · ' + D.items.filter(i=>i.source==='yours'||i.source==='promoted').length + ' approved · ' + D.items.filter(i=>!(i.source==='yours'||i.source==='promoted')).length + ' to review';
   document.getElementById('foot').textContent = D.history_note;
   document.getElementById('secnav').innerHTML = D.sections.map(s => `<a href="#${s.id}">${esc(s.title)}</a>`).join('') + (D.lists&&D.lists.length?'<a href="#lists">Lists to browse</a>':'');
 
   function card(it){
     const k = key(it), w = !!seen[k] || it.watched;
-    const cls = ['card', it.source==='yours'?'mine':'', it.source==='email'?'email':'', w?'watched':''].join(' ');
+    const cls = ['card', approved(it)?'mine':'', it.source==='email'?'email':'', w?'watched':''].join(' ');
     return `<article class="${cls}">
       <div class="tags"><span class="tag ${it.source}">${label[it.source]}</span>${it.rating?`<span class="tag rating ${mature(it.rating)?'mature':''}">${esc(it.rating)}</span>`:''}</div>
       <h4>${esc(it.title)}</h4>
@@ -145,33 +148,40 @@
       <div class="actions">
         <a class="btn trailer" href="${esc(it.trailer)}" target="_blank" rel="noopener">▶ Trailer</a>
         <a class="btn watch" href="${esc(it.watch)}" target="_blank" rel="noopener">Watch ↗</a>
-        <label class="seen"><input type="checkbox" data-k="${k}" ${w?'checked':''}> Watched</label>
+        ${approved(it)?`<label class="seen"><input type="checkbox" data-k="${k}" ${w?'checked':''}> Watched</label>`:`<a class="mini promote ${promoted[it.title]?'done':''}" data-p="${esc(it.title)}" href="${promoteHref(it,{name:'Recommendations',site:'Shows to Watch page',url:'https://ghazal-tehrani.me/shows/'})}">${promoted[it.title]?'Requested ✓':'＋ Promote'}</a>`}
       </div>
     </article>`;
   }
   function match(it){
-    if (filt!=='all' && it.source!==filt) return false;
+    if (view==='list' && !approved(it)) return false;
+    if (view==='recs' && approved(it)) return false;
     if (document.getElementById('hideSeen').checked && (seen[key(it)]||it.watched)) return false;
     if (!q) return true;
     return [it.title,it.note,it.service,it.kind,it.rating].join(' ').toLowerCase().includes(q);
   }
+  const hints = {list:'Only titles you picked or promoted.', recs:'My picks for you plus things found in your email. ＋ Promote opens a pre-filled email to you, and the next update moves the title into Shows to Watch.', lists:'Lists you shared and similar ones I found. Promote any title to add it.'};
   function render(){
-    document.getElementById('list').innerHTML = D.sections.map(s => {
+    document.getElementById('viewhint').textContent = hints[view];
+    document.getElementById('c-list').textContent = '(' + D.items.filter(approved).length + ')';
+    document.getElementById('c-recs').textContent = '(' + D.items.filter(i=>!approved(i)).length + ')';
+    document.getElementById('c-lists').textContent = '(' + (D.lists||[]).length + ')';
+    if (view==='lists'){ document.getElementById('list').innerHTML = renderLists(); return; }
+    document.getElementById('list').innerHTML = D.sections.filter(s => view==='recs' ? true : s.id!=='review').map(s => {
       const its = D.items.filter(i => i.section===s.id && match(i));
       let body;
       if (s.groups && s.groups.length){
         body = s.groups.map(g => {
           const gi = its.filter(i => i.group===g.id);
           return `<div class="group-h"><h3>${esc(g.title)}</h3>${g.hint?`<span>${esc(g.hint)}</span>`:''}</div>` +
-                 (gi.length?`<div class="grid">${gi.map(card).join('')}</div>`:`<p class="empty">Nothing here with these filters.</p>`);
+                 (gi.length?`<div class="grid">${gi.map(card).join('')}</div>`:(view==='list'?`<p class="empty">Nothing approved here yet. Promote something from Recommendations.</p>`:`<p class="empty">Nothing here with these filters.</p>`));
         }).join('');
       } else {
-        body = its.length?`<div class="grid">${its.map(card).join('')}</div>`:`<p class="empty">Nothing here with these filters.</p>`;
+        body = its.length?`<div class="grid">${its.map(card).join('')}</div>`:(view==='list'?`<p class="empty">Nothing approved here yet. Promote something from Recommendations.</p>`:`<p class="empty">Nothing here with these filters.</p>`);
       }
       return `<section class="sec" id="${s.id}"><h2>${esc(s.title)}</h2><p class="sub">${esc(s.sub)}</p>${body}</section>`;
-    }).join('') + renderLists();
+    }).join('');
   }
-  const have = new Set(D.items.map(i => i.title.toLowerCase()));
+  const have = new Set(D.items.filter(approved).map(i => i.title.toLowerCase()));
   const promoted = (()=>{ try{ return JSON.parse(localStorage.getItem('shows-promoted')||'{}'); }catch(e){ return {}; } })();
   function promoteHref(t, l){
     const sub = 'Shows to Watch: promote ' + t.title + (t.year?` (${t.year})`:'');
@@ -180,7 +190,7 @@
   }
   function renderLists(){
     if (!D.lists || !D.lists.length) return '';
-    return `<section class="sec lists-sec" id="lists"><h2>Lists to browse</h2>
+    return `<section class="sec" id="lists"><h2>Lists to browse</h2>
       <p class="sub">Lists you've shared and similar ones I found. ＋ Promote opens a pre-filled email to you, and the next update moves that title into Shows to Watch with ratings and links.</p>` +
       D.lists.map(l => `<div class="lcard ${l.source==='yours'?'mine':''}">
         <div class="lhead"><h4>${esc(l.name)}</h4><span class="site">${esc(l.site)} · ${esc(l.kind)} · ${l.source==='yours'?'You shared':'Found for you'}</span></div>
@@ -200,9 +210,9 @@
     promoted[a.dataset.p] = 1; try{ localStorage.setItem('shows-promoted', JSON.stringify(promoted)); }catch(err){}
     setTimeout(() => { a.classList.add('done'); a.textContent = 'Requested ✓'; }, 50);
   });
-  document.querySelectorAll('.chip').forEach(b => b.addEventListener('click', () => {
-    filt = b.dataset.f; document.querySelectorAll('.chip').forEach(x => x.setAttribute('aria-pressed', x===b)); render();
-  }));
+  function setView(v){ view=v; document.querySelectorAll('.chip').forEach(x => x.setAttribute('aria-pressed', x.dataset.v===v)); render(); }
+  document.querySelectorAll('.chip').forEach(b => b.addEventListener('click', () => setView(b.dataset.v)));
+  document.getElementById('secnav').addEventListener('click', e => { const a=e.target.closest('a'); if(!a) return; const id=a.getAttribute('href').slice(1); if(id==='lists') setView('lists'); else if(id==='review') setView('recs'); else if(view==='lists') setView('list'); });
   document.getElementById('q').addEventListener('input', e => { q = e.target.value.trim().toLowerCase(); render(); });
   document.getElementById('hideSeen').addEventListener('change', render);
   document.getElementById('list').addEventListener('change', e => {
