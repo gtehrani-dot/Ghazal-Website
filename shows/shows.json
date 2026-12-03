@@ -6,6 +6,7 @@
    "site": "Inspiring Mom Life",
    "url": "https://www.inspiringmomlife.com/mommy-daughter-date-ideas/",
    "kind": "Date ideas",
+   "section": "family",
    "source": "yours",
    "note": "About 100 outings and at-home ideas, including movie marathons, outdoor movie nights and the drive-in.",
    "titles": []
@@ -15,6 +16,7 @@
    "site": "Good Housekeeping",
    "url": "https://www.goodhousekeeping.com/entertainment/g34838622/best-kids-movies-2021/",
    "kind": "Movie list",
+   "section": "family",
    "source": "yours",
    "note": "These are the titles shown on the page. Add any of them straight to Shows to Watch.",
    "titles": [
@@ -145,6 +147,7 @@
    "site": "Simplify Create Inspire",
    "url": "https://www.simplifycreateinspire.com/mother-son-day-ideas",
    "kind": "Date ideas",
+   "section": "family",
    "source": "found",
    "note": "The boys and teens counterpart to your mother-daughter list, sorted from 15-minute activities to bigger outings.",
    "titles": []
@@ -154,6 +157,7 @@
    "site": "Common Sense Media",
    "url": "https://www.commonsensemedia.org/52-best-family-movie-night-picks",
    "kind": "Movie list",
+   "section": "family",
    "source": "found",
    "note": "Built for exactly your problem: picks that work for everyone from an adventure-loving 8-year-old to an eye-rolling teen.",
    "titles": []
@@ -163,6 +167,7 @@
    "site": "Common Sense Media",
    "url": "https://www.commonsensemedia.org/lists/best-tween-movies",
    "kind": "Movie list",
+   "section": "family",
    "source": "found",
    "note": "Five-star films for tweens that grown-ups enjoy too.",
    "titles": [
@@ -389,12 +394,6 @@
    "id": "reference",
    "title": "Saved for reference",
    "sub": "Things you've watched and want to keep handy: replays, talks and favorites to come back to.",
-   "groups": []
-  },
-  {
-   "id": "review",
-   "title": "Found in your email: review together",
-   "sub": "Saved, starred or filed emails about films and series you haven't added yet. Keep them or drop them.",
    "groups": []
   }
  ],
@@ -1732,8 +1731,8 @@
   },
   {
    "title": "Proven: Healing Breakthroughs Backed By Science",
-   "section": "review",
-   "group": "",
+   "section": "spirit",
+   "group": "spirit",
    "kind": "Docuseries · 9 parts",
    "source": "email",
    "note": "A Sacred Science series you filed under Health and Sacred Science. Nick Polizzi hosts nine episodes, one condition each (gut, brain, sleep, pain, trauma, hormones and more). The free holiday screening has ended, but the full series is for sale.",
@@ -1751,8 +1750,8 @@
   },
   {
    "title": "Remedy",
-   "section": "review",
-   "group": "",
+   "section": "spirit",
+   "group": "spirit",
    "kind": "Docuseries",
    "source": "email",
    "note": "Another Sacred Science docuseries from June 2026, filed in your Sacred Science folder. One episode covers Lyme disease and hidden infections.",
@@ -1789,7 +1788,7 @@
   },
   {
    "title": "Racing Extinction",
-   "section": "review",
+   "section": "nature",
    "group": "",
    "kind": "Documentary",
    "source": "email",
@@ -1808,7 +1807,7 @@
   },
   {
    "title": "Kurt Cobain: Montage of Heck",
-   "section": "review",
+   "section": "adult",
    "group": "",
    "kind": "Documentary",
    "source": "email",
@@ -1827,8 +1826,8 @@
   },
   {
    "title": "While We're Young",
-   "section": "review",
-   "group": "",
+   "section": "comedy",
+   "group": "solo",
    "kind": "Film",
    "source": "email",
    "note": "The last pick from your 2015 note: Noah Baumbach's comedy with Ben Stiller and Naomi Watts about a Gen-X couple and their hipster friends. The note also listed D Train, Zipper and Girlhood.",
