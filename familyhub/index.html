@@ -110,8 +110,10 @@ body.fh-show li.fh-hidden{display:list-item;}
 #fh-bar{font-size:14px;color:var(--muted);margin:0 0 10px;display:none;}
 #fh-bar button{font:inherit;font-size:14px;border:none;background:none;color:var(--blue-accent);cursor:pointer;text-decoration:underline;padding:0 0 0 6px;}
 
-  .fh-collap{position:relative;overflow:hidden;max-height:480px}
+  .fh-collap{position:relative;overflow:hidden;max-height:420px}
   .fh-collap::after{content:"";position:absolute;left:0;right:0;bottom:48px;height:70px;background:linear-gradient(to bottom,rgba(255,255,255,0),var(--card));pointer-events:none}
+  .priority-box.fh-collap::after{background:linear-gradient(to bottom,rgba(255,255,255,0),var(--blue-bg))}
+  .priority-box .fh-more{background:var(--blue-bg);border-top-color:var(--blue-border)}
   .fh-more{position:absolute;left:0;right:0;bottom:0;height:48px;display:flex;align-items:center;justify-content:center;background:var(--card);border-top:1px solid var(--border-light)}
   .fh-more button,.fh-less button{font:inherit;font-weight:600;font-size:15px;padding:8px 18px;border-radius:20px;border:1px solid var(--border-light);background:#fff;cursor:pointer}
   .fh-less{text-align:center;padding-top:12px}
@@ -188,6 +190,11 @@ body.fh-show li.fh-hidden{display:list-item;}
   .hw-score{font-weight:700;}
 .fh-approve{margin-left:8px;padding:5px 12px;border:0;border-radius:14px;background:#1e7a3c;color:#fff;font-weight:700;font-size:15px;cursor:pointer;}.fh-approve:disabled{background:#6b8f77;cursor:default;}
   .fh-sublist{margin:6px 0 6px 18px;padding:0}.fh-sublist li{margin:6px 0}
+  .subtabs{display:flex;gap:8px;margin:4px 0 16px;flex-wrap:wrap;position:sticky;top:0;z-index:5;background:var(--bg);padding:6px 0}
+  .subtab-btn{flex:1;min-width:140px;text-align:center;padding:9px 12px;border-radius:999px;border:1px solid var(--border-light);background:var(--card);cursor:pointer;font-size:16px;font-weight:600;color:var(--text)}
+  .subtab-btn.active{background:var(--text);color:var(--card);border-color:var(--text)}
+  .kids-sub{display:none}.kids-sub.active{display:block}
+  .kid-col .event-row:last-child{border-bottom:none}
 </style>
 </head>
 <body>
@@ -209,6 +216,13 @@ body.fh-show li.fh-hidden{display:list-item;}
 <div id="kids" class="tab-panel active">
 <div class="event-meta" style="text-align:right;margin-bottom:6px;">Last updated: Wed Dec 2, 8:08 PM ET</div>
 
+<div class="subtabs" role="tablist">
+  <div class="subtab-btn active" data-sub="kids-week">🗓 This week</div>
+  <div class="subtab-btn" data-sub="kids-upcoming">📆 Upcoming</div>
+  <div class="subtab-btn" data-sub="kids-grades">🎓 Grades &amp; Report Cards</div>
+</div>
+
+<div id="kids-week" class="kids-sub active">
 <div class="card">
   <h2>📋 Today — Thursday, Dec 3</h2>
 <div class="event-row"><div class="event-dot liam"></div><div>
@@ -329,40 +343,26 @@ body.fh-show li.fh-hidden{display:list-item;}
   </ul>
 </div>
 
+</div>
+
+<div id="kids-upcoming" class="kids-sub">
 <div class="card">
   <h2>📆 Upcoming — activities &amp; appointments</h2>
-  <div class="event-meta" style="margin-bottom:8px;">Both kids in one list, soonest first. Game times are from GameChanger; the Family calendar entries start about 10 minutes earlier (arrival).</div>
-<div class="event-row"><div class="event-dot liam"></div><div>
-        <div class="event-title"><a href="https://www.google.com/calendar/event?eid=XzcwcDRhaGhqOGQyamliYTE2NTBrNmI5azc1MmpnYjlvOHAyMzJiOWg4b3BqZWNobDZncmoyZTFsNmtfMjAyNjEyMDQgZmFtaWx5MTAxMjgyMjU5MTAxODIwMzgwMTRAZw&amp;ctz=America/New_York" target="_blank">🎻 Liam — bring violin to school</a></div>
-        <div class="event-meta">Liam · Fri, Dec 4 · Friday is violin day</div>
-      </div></div>
+  <div class="event-meta" style="margin-bottom:8px;">Each kid soonest first. Game times are from GameChanger; the Family calendar entries start about 10 minutes earlier (arrival).</div>
+  <div class="kids-grid">
+    <div class="kid-col ella-col">
+      <div class="kid-banner"><div class="kid-avatar">E</div><div><div class="kid-name">Ella</div></div></div>
 <div class="event-row"><div class="event-dot ella"></div><div>
         <div class="event-title"><a href="https://web.gc.com/teams/wLYg0zAHyU07/2026-winter-mighty-pickles/schedule" target="_blank">🏀 Ella — first basketball game (Mighty Pickles)</a></div>
         <div class="event-meta">Ella · Sat, Dec 5 · arrive 4:30 · tip-off 4:40 PM vs. Kyliavas · McLean High School, Upper Gym, 1633 Davidson Rd · green jerseys · Ben's client party is the same afternoon (see Focus)</div>
-      </div></div>
-<div class="event-row"><div class="event-dot liam"></div><div>
-        <div class="event-title"><a href="https://mail.google.com/mail/?authuser=tehrani.ghazal@gmail.com#all/thread-f:1883342133900641988|msg-f:1883403148084332642" target="_blank">♟️ Liam — Silver Knights Mid-Atlantic K–12 Chess Championship</a></div>
-        <div class="event-meta">Liam · Sun, Dec 6 · 9:30 AM–about 4:00 PM (arrive ~9:15) · Hammond High School, 8800 Guilford Rd, Columbia, MD · Grades 4–5 (U400) section · pack food</div>
-      </div></div>
-<div class="event-row"><div class="event-dot liam"></div><div>
-        <div class="event-title"><a href="https://web.gc.com/teams/NiaHsVKnubrR/schedule" target="_blank">🏀 Liam — first basketball game</a></div>
-        <div class="event-meta">Liam · Sun, Dec 6 · arrive 12:45 · tip-off 12:55 PM vs. Loewenberg · Cooper Middle School, 977 Balls Hill Rd · purple jerseys · <b>Liam will be at the chess championship instead</b>, so mark him out in GameChanger · Ben confirmed Dec 1 that the league app (Otto) shows this game wrong; GameChanger is right</div>
       </div></div>
 <div class="event-row"><div class="event-dot ella"></div><div>
         <div class="event-title"><a href="https://www.google.com/calendar/event?eid=XzY4c2syZGE0NmtyajhiYTY2OHJqYWI5azY0cTM0YjlvOGNyMzBiYTI4aDJqNGUyMjYxMzNlZzlwOGcgZmFtaWx5MTAxMjgyMjU5MTAxODIwMzgwMTRAZw&amp;ctz=America/New_York" target="_blank">🧠 Dr. Sethi (Ella's psychiatrist)</a></div>
         <div class="event-meta">Ella · Tue, Dec 8 · 8:15–9:15 AM</div>
       </div></div>
-<div class="event-row"><div class="event-dot liam"></div><div>
-        <div class="event-title"><a href="https://mail.google.com/mail/?authuser=tehrani.ghazal@gmail.com#all/thread-f:1883497902382113229|msg-f:1883497902382113229" target="_blank">🔬 Liam — Science Olympiad (Division A)</a></div>
-        <div class="event-meta">Liam · Tue, Dec 8 · 4:05–5:05 PM · Franklin Sherman, pod space — front-door pickup · bring his event supplies and school computer (see Focus)</div>
-      </div></div>
 <div class="event-row"><div class="event-dot ella"></div><div>
         <div class="event-title"><a href="https://www.google.com/calendar/event?eid=XzZnczRjZ3EzODhvamFiYTM2Z3E0OGI5azhrc2tjYmExOGgxazZiYTQ2a3BrNGQxajYwcjMyaDloODggZmFtaWx5MTAxMjgyMjU5MTAxODIwMzgwMTRAZw&amp;ctz=America/New_York" target="_blank">🦷 Orthodontist</a></div>
         <div class="event-meta">Ella · Tue, Dec 8 · 4:30–5:30 PM · same hour as Liam's Science Olympiad pickup and Dr. Ellie 4:45</div>
-      </div></div>
-<div class="event-row"><div class="event-dot liam"></div><div>
-        <div class="event-title"><a href="https://www.google.com/calendar/event?eid=XzhncmplZTI2NjRyNDZiOWw3MHMzMmI5azhjbzMyYmExOHAxazhiYTM4a280MmNxMTg0cGo4Z3BrNjRfMjAyNjEyMDhUMjE0NTAwWiBmYW1pbHkxMDEyODIyNTkxMDE4MjAzODAxNEBn&amp;ctz=America/New_York" target="_blank">🧠 Dr. Ellie (Liam's therapist)</a></div>
-        <div class="event-meta">Liam · Tue, Dec 8 · 4:45–5:30 PM · right after Science Olympiad pickup</div>
       </div></div>
 <div class="event-row"><div class="event-dot ella"></div><div>
         <div class="event-title"><a href="https://www.google.com/calendar/event?eid=MWo2cjcwcGMxMzlrMWdiMTVybHFwbDgxcjUgZmFtaWx5MTAxMjgyMjU5MTAxODIwMzgwMTRAZw&amp;ctz=America/New_York" target="_blank">🎭 Theatre field trip — Tropical Secrets at Theater J</a></div>
@@ -376,10 +376,6 @@ body.fh-show li.fh-hidden{display:list-item;}
         <div class="event-title"><a href="https://mail.google.com/mail/?authuser=tehrani.ghazal@gmail.com#all/thread-f:1882327557371793165|msg-f:1882327557371793165" target="_blank">🩰 DAV Holiday Showcase — parent observation (Teen Jazz)</a></div>
         <div class="event-meta">Ella · Wed, Dec 9 · last 20 minutes of her 7:30–8:30 PM class (~8:10 PM) unless the <a href="https://dance-academy-va.notion.site/3c1b0c9703778049bb8ce014895581fb" target="_blank">showcase schedule</a> lists a set time · check the studio on the schedule · wear: red top, black dance pants, slicked-back ponytail</div>
       </div></div>
-<div class="event-row"><div class="event-dot liam"></div><div>
-        <div class="event-title"><a href="https://www.google.com/calendar/event?eid=M2hoYnAwZDJpZDltcWk1ajVwN3I4aDRuOTkgZmFtaWx5MTAxMjgyMjU5MTAxODIwMzgwMTRAZw&amp;ctz=America/New_York" target="_blank">☕ Family morning meeting + coffee with the principal — 4th grade</a></div>
-        <div class="event-meta">Liam · Thu, Dec 10 · 9:20–9:40 AM in the classroom, then coffee with the principal in the library until 10:30 AM · Franklin Sherman</div>
-      </div></div>
 <div class="event-row"><div class="event-dot ella"></div><div>
         <div class="event-title"><a href="https://www.google.com/calendar/event?eid=XzhsMTRjY3EzNjkyajZiOXA2bDFrOGI5azY4b2o4YmEyNmtyM2liOWg2Z3FrMmdoazZ0MGplZGhrNjggZmFtaWx5MTAxMjgyMjU5MTAxODIwMzgwMTRAZw&amp;ctz=America/New_York" target="_blank">🧠 Neha Patel — parent session</a></div>
         <div class="event-meta">Ella · Thu, Dec 10 · 1:00–2:00 PM</div>
@@ -391,6 +387,41 @@ body.fh-show li.fh-hidden{display:list-item;}
 <div class="event-row"><div class="event-dot ella"></div><div>
         <div class="event-title"><a href="https://mail.google.com/mail/?authuser=tehrani.ghazal@gmail.com#all/thread-f:1882327557371793165|msg-f:1882327557371793165" target="_blank">🩰 DAV Holiday Showcase — parent observation (Teen Contemporary)</a></div>
         <div class="event-meta">Ella · Thu, Dec 10 · last 20 minutes of her 7:30–8:30 PM class (~8:10 PM) unless the showcase schedule lists a set time · same dress code · no makeup classes through Dec 13</div>
+      </div></div>
+<div class="event-row"><div class="event-dot ella"></div><div>
+        <div class="event-title"><a href="https://web.gc.com/teams/wLYg0zAHyU07/2026-winter-mighty-pickles/schedule" target="_blank">🏀 Ella — basketball game vs. Megas</a></div>
+        <div class="event-meta">Ella · Sun, Dec 13 · arrive 2:00 · tip-off 2:10 PM · McLean High School, Upper Gym · green jerseys</div>
+      </div></div>
+<div class="event-row"><div class="event-dot ella"></div><div>
+        <div class="event-title"><a href="https://web.gc.com/teams/wLYg0zAHyU07/2026-winter-mighty-pickles/schedule" target="_blank">🏀 Ella — basketball game vs. Lowitt</a></div>
+        <div class="event-meta">Ella · Sat, Dec 19 · arrive 3:15 · tip-off 3:25 PM · McLean High School · green jerseys</div>
+      </div></div>
+    </div>
+    <div class="kid-col liam-col">
+      <div class="kid-banner"><div class="kid-avatar">L</div><div><div class="kid-name">Liam</div></div></div>
+<div class="event-row"><div class="event-dot liam"></div><div>
+        <div class="event-title"><a href="https://www.google.com/calendar/event?eid=XzcwcDRhaGhqOGQyamliYTE2NTBrNmI5azc1MmpnYjlvOHAyMzJiOWg4b3BqZWNobDZncmoyZTFsNmtfMjAyNjEyMDQgZmFtaWx5MTAxMjgyMjU5MTAxODIwMzgwMTRAZw&amp;ctz=America/New_York" target="_blank">🎻 Liam — bring violin to school</a></div>
+        <div class="event-meta">Liam · Fri, Dec 4 · Friday is violin day</div>
+      </div></div>
+<div class="event-row"><div class="event-dot liam"></div><div>
+        <div class="event-title"><a href="https://mail.google.com/mail/?authuser=tehrani.ghazal@gmail.com#all/thread-f:1883342133900641988|msg-f:1883403148084332642" target="_blank">♟️ Liam — Silver Knights Mid-Atlantic K–12 Chess Championship</a></div>
+        <div class="event-meta">Liam · Sun, Dec 6 · 9:30 AM–about 4:00 PM (arrive ~9:15) · Hammond High School, 8800 Guilford Rd, Columbia, MD · Grades 4–5 (U400) section · pack food</div>
+      </div></div>
+<div class="event-row"><div class="event-dot liam"></div><div>
+        <div class="event-title"><a href="https://web.gc.com/teams/NiaHsVKnubrR/schedule" target="_blank">🏀 Liam — first basketball game</a></div>
+        <div class="event-meta">Liam · Sun, Dec 6 · arrive 12:45 · tip-off 12:55 PM vs. Loewenberg · Cooper Middle School, 977 Balls Hill Rd · purple jerseys · <b>Liam will be at the chess championship instead</b>, so mark him out in GameChanger · Ben confirmed Dec 1 that the league app (Otto) shows this game wrong; GameChanger is right</div>
+      </div></div>
+<div class="event-row"><div class="event-dot liam"></div><div>
+        <div class="event-title"><a href="https://mail.google.com/mail/?authuser=tehrani.ghazal@gmail.com#all/thread-f:1883497902382113229|msg-f:1883497902382113229" target="_blank">🔬 Liam — Science Olympiad (Division A)</a></div>
+        <div class="event-meta">Liam · Tue, Dec 8 · 4:05–5:05 PM · Franklin Sherman, pod space — front-door pickup · bring his event supplies and school computer (see Focus)</div>
+      </div></div>
+<div class="event-row"><div class="event-dot liam"></div><div>
+        <div class="event-title"><a href="https://www.google.com/calendar/event?eid=XzhncmplZTI2NjRyNDZiOWw3MHMzMmI5azhjbzMyYmExOHAxazhiYTM4a280MmNxMTg0cGo4Z3BrNjRfMjAyNjEyMDhUMjE0NTAwWiBmYW1pbHkxMDEyODIyNTkxMDE4MjAzODAxNEBn&amp;ctz=America/New_York" target="_blank">🧠 Dr. Ellie (Liam's therapist)</a></div>
+        <div class="event-meta">Liam · Tue, Dec 8 · 4:45–5:30 PM · right after Science Olympiad pickup</div>
+      </div></div>
+<div class="event-row"><div class="event-dot liam"></div><div>
+        <div class="event-title"><a href="https://www.google.com/calendar/event?eid=M2hoYnAwZDJpZDltcWk1ajVwN3I4aDRuOTkgZmFtaWx5MTAxMjgyMjU5MTAxODIwMzgwMTRAZw&amp;ctz=America/New_York" target="_blank">☕ Family morning meeting + coffee with the principal — 4th grade</a></div>
+        <div class="event-meta">Liam · Thu, Dec 10 · 9:20–9:40 AM in the classroom, then coffee with the principal in the library until 10:30 AM · Franklin Sherman</div>
       </div></div>
 <div class="event-row"><div class="event-dot liam"></div><div>
         <div class="event-title"><a href="https://www.google.com/calendar/event?eid=NDRvc3BwZGIxcTE0NDBodTE0ZjNxMDZqZmcgZmFtaWx5MTAxMjgyMjU5MTAxODIwMzgwMTRAZw&amp;ctz=America/New_York" target="_blank">🚌 4th grade field trip — Jamestown</a></div>
@@ -404,10 +435,6 @@ body.fh-show li.fh-hidden{display:list-item;}
 <div class="event-row"><div class="event-dot liam"></div><div>
         <div class="event-title"><a href="https://www.google.com/calendar/event?eid=XzZncmo4aDlnNzEyamViOW02Y3BqaWI5azc1MGoyYjlvNnNzazhiOWg2aDBqNmg5bDhrczRjaDlqOG8gZmFtaWx5MTAxMjgyMjU5MTAxODIwMzgwMTRAZw&amp;ctz=America/New_York" target="_blank">🎂 Tommy Parker's birthday party</a></div>
         <div class="event-meta">Ella or Liam (calendar doesn't say) · Sun, Dec 13 · 1:00–2:30 PM · Ultrazone, 3447 Carlin Springs Rd, Bailey's Crossroads · overlaps Ella's game arrival (see Keep until resolved)</div>
-      </div></div>
-<div class="event-row"><div class="event-dot ella"></div><div>
-        <div class="event-title"><a href="https://web.gc.com/teams/wLYg0zAHyU07/2026-winter-mighty-pickles/schedule" target="_blank">🏀 Ella — basketball game vs. Megas</a></div>
-        <div class="event-meta">Ella · Sun, Dec 13 · arrive 2:00 · tip-off 2:10 PM · McLean High School, Upper Gym · green jerseys</div>
       </div></div>
 <div class="event-row"><div class="event-dot liam"></div><div>
         <div class="event-title"><a href="https://mail.google.com/mail/?authuser=tehrani.ghazal@gmail.com#all/thread-f:1883481744134986180|msg-f:1883481744134986180" target="_blank">🎶 Franklin Sherman winter concert — school-wide morning meeting</a></div>
@@ -431,12 +458,41 @@ body.fh-show li.fh-hidden{display:list-item;}
         <div class="event-title"><a href="https://chessacademy.com/products/montgomery-county-chess-tournament-kids" target="_blank">♟️ Liam — Silver Knights tournament, Rockville (1 PM session)</a></div>
         <div class="event-meta">Liam · Sat, Dec 19 · 1:00 PM · Hilton Garden Inn Rockville-Gaithersburg, 14975 Shady Grove Rd · on the Family calendar; no registration email seen yet</div>
       </div></div>
-<div class="event-row"><div class="event-dot ella"></div><div>
-        <div class="event-title"><a href="https://web.gc.com/teams/wLYg0zAHyU07/2026-winter-mighty-pickles/schedule" target="_blank">🏀 Ella — basketball game vs. Lowitt</a></div>
-        <div class="event-meta">Ella · Sat, Dec 19 · arrive 3:15 · tip-off 3:25 PM · McLean High School · green jerseys</div>
-      </div></div>
+    </div>
+  </div>
 </div>
 
+<div class="card">
+  <h2>📋 Signups &amp; Programs to Watch</h2>
+  <div class="event-meta" style="margin-bottom:8px;">Waiting list: programs with no sign-up, dates or schedule yet. When one becomes active it moves up to 🆕 Now active.</div>
+  <div class="kids-grid">
+    <div class="kid-col ella-col">
+      <div class="kid-banner"><div class="kid-avatar">E</div><div><div class="kid-name">Ella</div></div></div>
+      <div class="watchlist-row dismissable">
+        <div class="watchlist-title">🏐 McLean Youth Volleyball (club)</div>
+        <div class="watchlist-state">Waiting for a sign-up or tryout announcement. Nothing new as of Mon Nov 30. Longfellow's school team is a separate program (see 🆕 Now active).</div>
+      </div>
+    </div>
+    <div class="kid-col liam-col">
+      <div class="kid-banner"><div class="kid-avatar">L</div><div><div class="kid-name">Liam</div></div></div>
+      <div class="event-meta">Nothing waiting. All of Liam's watched programs are active (see 🆕 Now active).</div>
+    </div>
+  </div>
+</div>
+
+<div class="card">
+  <h2>🩰 DAV Recital</h2>
+
+      <div class="event-row"><div class="event-dot ella"></div><div>
+        <div class="event-title"><a href="https://mail.google.com/mail/?authuser=tehrani.ghazal@gmail.com#all/thread-f:1881117704288751108" target="_blank">🩰 2027 spring recitals (calendar listed in the same newsletter)</a></div>
+        <div class="event-meta">Academy Spring Concert May 8 · Competition Showcase May 9 · Youth Spring Recitals June 11–13, 2027 (both locations) · Little Dancer Spring Recital June 6</div>
+        <div class="event-extra">Dates only — no handbook or ticket details yet.</div>
+      </div></div>
+
+</div>
+</div>
+
+<div id="kids-grades" class="kids-sub">
 <div class="card">
   <h2>🎓 Grades &amp; school</h2>
   <div class="kids-grid">
@@ -538,36 +594,7 @@ body.fh-show li.fh-hidden{display:list-item;}
     </div>
   </div>
 </div>
-
-<div class="card">
-  <h2>📋 Signups &amp; Programs to Watch</h2>
-  <div class="event-meta" style="margin-bottom:8px;">Waiting list: programs with no sign-up, dates or schedule yet. When one becomes active it moves up to 🆕 Now active.</div>
-  <div class="kids-grid">
-    <div class="kid-col ella-col">
-      <div class="kid-banner"><div class="kid-avatar">E</div><div><div class="kid-name">Ella</div></div></div>
-      <div class="watchlist-row dismissable">
-        <div class="watchlist-title">🏐 McLean Youth Volleyball (club)</div>
-        <div class="watchlist-state">Waiting for a sign-up or tryout announcement. Nothing new as of Mon Nov 30. Longfellow's school team is a separate program (see 🆕 Now active).</div>
-      </div>
-    </div>
-    <div class="kid-col liam-col">
-      <div class="kid-banner"><div class="kid-avatar">L</div><div><div class="kid-name">Liam</div></div></div>
-      <div class="event-meta">Nothing waiting. All of Liam's watched programs are active (see 🆕 Now active).</div>
-    </div>
-  </div>
 </div>
-
-<div class="card">
-  <h2>🩰 DAV Recital</h2>
-
-      <div class="event-row"><div class="event-dot ella"></div><div>
-        <div class="event-title"><a href="https://mail.google.com/mail/?authuser=tehrani.ghazal@gmail.com#all/thread-f:1881117704288751108" target="_blank">🩰 2027 spring recitals (calendar listed in the same newsletter)</a></div>
-        <div class="event-meta">Academy Spring Concert May 8 · Competition Showcase May 9 · Youth Spring Recitals June 11–13, 2027 (both locations) · Little Dancer Spring Recital June 6</div>
-        <div class="event-extra">Dates only — no handbook or ticket details yet.</div>
-      </div></div>
-
-</div>
-
 
 </div>
 
@@ -2537,13 +2564,16 @@ document.querySelectorAll('.tab-btn').forEach(btn=>{
 </script>
 <script>
 (function(){
-  /* Long cards collapse to a preview with Show more / Show less. Choice remembered per device. */
-  var KEY='fh-expanded-v1',open={};
+  /* Everything starts collapsed to a short preview with Show more / Show less. Choice remembered per device. Cards are measured when first visible (sub-tabs hide them at load). */
+  var KEY='fh-expanded-v2',open={};
   try{open=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
   function save(){try{localStorage.setItem(KEY,JSON.stringify(open))}catch(e){}}
-  document.querySelectorAll('#kids .card').forEach(function(card,i){
-    var h=card.querySelector('h2');var id=h?h.textContent.replace(/[^a-z]+/gi,'-').toLowerCase().slice(0,30):'c'+i;
-    if(card.scrollHeight<=760)return;
+  function setup(card,i){
+    if(card.getAttribute('data-fhc'))return;
+    if(!card.offsetParent)return;            /* hidden: try again when its tab is shown */
+    card.setAttribute('data-fhc','1');
+    var hh=card.querySelector('h2');var id=(card.id||'')+(hh?hh.textContent.replace(/[^a-z]+/gi,'-').toLowerCase().slice(0,30):'c'+i);
+    if(card.scrollHeight<=520)return;
     var more=document.createElement('div');more.className='fh-more';
     var mb=document.createElement('button');mb.textContent='Show more ▾';more.appendChild(mb);
     var less=document.createElement('div');less.className='fh-less';
@@ -2553,7 +2583,11 @@ document.querySelectorAll('.tab-btn').forEach(btn=>{
     mb.onclick=function(){open[id]=1;save();apply();};
     lb.onclick=function(){delete open[id];save();apply();card.scrollIntoView({block:'start',behavior:'smooth'});};
     apply();
-  });
+  }
+  function run(){document.querySelectorAll('#kids .card, #kids .priority-box, #homework .card').forEach(setup);}
+  window.fhCollapseRun=run;
+  run();
+  document.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('.tab-btn,.subtab-btn'))setTimeout(run,0);});
 })();
 </script>
 
@@ -2703,5 +2737,17 @@ document.querySelectorAll('.tab-btn').forEach(btn=>{
 </script>
 
 <script id="fh-hash-tabs">(function(){function go(){var h=location.hash.slice(1);var b=h&&document.querySelector('.tab-btn[data-tab="'+h+'"]');if(b)b.click();}go();window.addEventListener("hashchange",go);})();</script>
+<script id="fh-subtabs">(function(){
+  function show(id){
+    var p=document.getElementById(id);if(!p)return false;
+    document.querySelectorAll('.subtab-btn').forEach(function(b){b.classList.toggle('active',b.getAttribute('data-sub')===id);});
+    document.querySelectorAll('.kids-sub').forEach(function(s){s.classList.toggle('active',s.id===id);});
+    if(window.fhCollapseRun)window.fhCollapseRun();
+    return true;
+  }
+  document.querySelectorAll('.subtab-btn').forEach(function(b){b.addEventListener('click',function(){show(b.getAttribute('data-sub'));});});
+  function go(){var h=location.hash.slice(1);if(h&&document.getElementById(h)&&document.getElementById(h).classList.contains('kids-sub')){var k=document.querySelector('.tab-btn[data-tab="kids"]');if(k)k.click();show(h);}}
+  go();window.addEventListener('hashchange',go);
+})();</script>
 </body>
 </html>
