@@ -662,7 +662,8 @@
    "watched": false,
    "rt_url": "https://www.rottentomatoes.com/tv/planet_earth_iii",
    "tomatometer": "100",
-   "audience": ""
+   "audience": "",
+   "because": "you watched My Octopus Teacher and Life in Color"
   },
   {
    "title": "Our Planet II",
@@ -681,7 +682,8 @@
    "watched": false,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "because": "you watched My Octopus Teacher and Life in Color"
   },
   {
    "title": "Secrets of the Elephants",
@@ -700,7 +702,8 @@
    "watched": false,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "because": "your Nat Geo nature series on Disney+"
   },
   {
    "title": "My Octopus Teacher",
@@ -742,7 +745,8 @@
    "watched": false,
    "rt_url": "https://www.rottentomatoes.com/m/the_wild_robot",
    "tomatometer": "97",
-   "audience": "98"
+   "audience": "98",
+   "because": "the kids watched Free Willy and Benji"
   },
   {
    "title": "Percy Jackson and the Olympians",
@@ -780,7 +784,8 @@
    "watched": false,
    "rt_url": "https://www.rottentomatoes.com/m/freakier_friday",
    "tomatometer": "73",
-   "audience": "91"
+   "audience": "91",
+   "because": "Freaky Friday is in your Disney+ history and Ella watched Family Switch"
   },
   {
    "title": "Paddington in Peru",
@@ -799,7 +804,8 @@
    "watched": false,
    "rt_url": "https://www.rottentomatoes.com/m/paddington_in_peru",
    "tomatometer": "93",
-   "audience": "90"
+   "audience": "90",
+   "because": "Liam watched Paddington and Paddington 2"
   },
   {
    "title": "Hidden Figures",
@@ -1921,7 +1927,8 @@
    "watched": false,
    "rt_url": "https://www.rottentomatoes.com/m/the_bad_guys_2022",
    "tomatometer": "87",
-   "audience": "93"
+   "audience": "93",
+   "because": "Ella watched The Bad Guys holiday special and Liam loves heists"
   },
   {
    "title": "Wallace & Gromit: Vengeance Most Fowl",
@@ -1940,7 +1947,8 @@
    "watched": false,
    "rt_url": "https://www.rottentomatoes.com/m/wallace_and_gromit_vengeance_most_fowl",
    "tomatometer": "100",
-   "audience": "90"
+   "audience": "90",
+   "because": "Liam loved Paddington 2"
   },
   {
    "title": "Leo",
@@ -1959,7 +1967,8 @@
    "watched": false,
    "rt_url": "https://www.rottentomatoes.com/m/leo_2023",
    "tomatometer": "84",
-   "audience": "89"
+   "audience": "89",
+   "because": "Liam's age and his kid-comedy picks"
   },
   {
    "title": "The Mitchells vs. the Machines",
@@ -1978,7 +1987,8 @@
    "watched": false,
    "rt_url": "https://www.rottentomatoes.com/m/the_mitchells_vs_the_machines",
    "tomatometer": "97",
-   "audience": "90"
+   "audience": "90",
+   "because": "Liam watched The Lego Movie and Super Mario"
   },
   {
    "title": "Dog Man",
@@ -1997,7 +2007,8 @@
    "watched": false,
    "rt_url": "https://www.rottentomatoes.com/m/dog_man",
    "tomatometer": "82",
-   "audience": "81"
+   "audience": "81",
+   "because": "Liam watched Captain Underpants"
   },
   {
    "title": "Sixteen Candles",
@@ -2911,7 +2922,8 @@
    "watched": false,
    "rt_url": "https://www.rottentomatoes.com/m/hasan_minhaj_the_kings_jester",
    "tomatometer": "86",
-   "audience": "78"
+   "audience": "78",
+   "because": "you watched Homecoming King"
   },
   {
    "title": "Hasan Minhaj: Off with His Head",
@@ -2930,7 +2942,8 @@
    "watched": false,
    "rt_url": "https://www.rottentomatoes.com/m/hasan_minhaj_off_with_his_head",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "because": "you watched Homecoming King"
   },
   {
    "title": "Sebastian Maniscalco: It Ain't Right",
@@ -2949,7 +2962,8 @@
    "watched": false,
    "rt_url": "https://www.rottentomatoes.com/m/sebastian_maniscalco_it_aint_right",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "because": "you've watched all five Maniscalco specials"
   },
   {
    "title": "Jo Koy: Comin' in Hot",
@@ -4532,7 +4546,8 @@
    "watched": false,
    "rt_url": "https://www.rottentomatoes.com/m/oceans_thirteen_2007",
    "tomatometer": "70",
-   "audience": "75"
+   "audience": "75",
+   "because": "the kids are into Ocean's Eleven"
   },
   {
    "title": "Paddington 2",
@@ -4573,7 +4588,8 @@
    "watched": false,
    "rt_url": "https://www.rottentomatoes.com/m/italian_job",
    "tomatometer": "73",
-   "audience": "80"
+   "audience": "80",
+   "because": "the kids are into Ocean's Eleven"
   },
   {
    "title": "Catch Me If You Can",
@@ -4592,7 +4608,8 @@
    "watched": false,
    "rt_url": "https://www.rottentomatoes.com/m/catch_me_if_you_can",
    "tomatometer": "96",
-   "audience": "89"
+   "audience": "89",
+   "because": "the kids are into heists and cons"
   },
   {
    "title": "Spies in Disguise",
@@ -4611,7 +4628,8 @@
    "watched": false,
    "rt_url": "https://www.rottentomatoes.com/m/spies_in_disguise",
    "tomatometer": "76",
-   "audience": "92"
+   "audience": "92",
+   "because": "the kids love Spy Kids and My Spy"
   },
   {
    "title": "Logan Lucky",
@@ -4630,7 +4648,8 @@
    "watched": false,
    "rt_url": "https://www.rottentomatoes.com/m/logan_lucky",
    "tomatometer": "92",
-   "audience": "76"
+   "audience": "76",
+   "because": "the kids are into Ocean's Eleven"
   },
   {
    "title": "The Sting",
@@ -4687,7 +4706,8 @@
    "watched": false,
    "rt_url": "https://www.rottentomatoes.com/tv/heist_2021",
    "tomatometer": "88",
-   "audience": "79"
+   "audience": "79",
+   "because": "the kids are into heists"
   },
   {
    "title": "Cheaper by the Dozen",
@@ -4785,7 +4805,8 @@
    "watched": false,
    "rt_url": "https://www.rottentomatoes.com/m/food_inc_2",
    "tomatometer": "80",
-   "audience": "64"
+   "audience": "64",
+   "because": "you watched Food, Inc. and Fast Food Nation"
   },
   {
    "title": "Wicked: For Good",
@@ -4804,7 +4825,8 @@
    "watched": false,
    "rt_url": "https://www.rottentomatoes.com/m/wicked_for_good",
    "tomatometer": "66",
-   "audience": "92"
+   "audience": "92",
+   "because": "you own Wicked"
   },
   {
    "title": "The Princess Diaries",
