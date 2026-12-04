@@ -137,6 +137,21 @@
   .qt{font-family:var(--serif);font-size:1.2rem;font-weight:600}
   .qbtns{display:flex;gap:.3rem;flex-wrap:wrap;justify-content:flex-end}
   @media (max-width:600px){.qrow{flex-wrap:wrap}.qbtns{width:100%;justify-content:flex-start}}
+  .cols{display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:1.6rem;align-items:start}
+  .side{position:sticky;top:8.5rem;max-height:calc(100vh - 9.5rem);overflow:auto;background:#fff;border:1px solid var(--rule);border-radius:12px;padding:.8rem .9rem}
+  .side-h{font-size:.95rem;font-weight:600;display:flex;justify-content:space-between}
+  .side-sub{font-size:.72rem;color:var(--muted);margin:.1rem 0 .5rem}
+  .seenlist{list-style:none;display:flex;flex-direction:column}
+  .seenlist li{border-top:1px solid var(--mist)}
+  .srow summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:.5rem;padding:.45rem .1rem;font-size:.84rem}
+  .srow summary::-webkit-details-marker{display:none}
+  .srow .st{font-weight:600}
+  .srow .sm{color:var(--muted);font-size:.72rem;white-space:nowrap}
+  .srow[open] summary{color:var(--gold-text)}
+  .sbody{padding:.2rem .1rem .7rem;display:flex;flex-direction:column;gap:.4rem}
+  .sec > .seenlist, .gen-h + .seenlist{background:#fff;border:1px solid var(--rule);border-radius:12px;padding:.2rem .9rem;columns:2;column-gap:1.6rem}
+  .gen-h + .seenlist li{break-inside:avoid}
+  @media (max-width:900px){.cols{grid-template-columns:1fr}.side{position:static;max-height:none}.gen-h + .seenlist{columns:1}}
   footer{border-top:1px solid var(--rule);margin-top:2.5rem;padding:1.4rem 0 2.4rem;font-size:.75rem;color:var(--muted)}
   @media (max-width:600px){h1{font-size:2rem}.grid{grid-template-columns:1fr}}
 </style>
@@ -160,7 +175,7 @@
   <div class="hero">
     <div class="eyebrow">Personal Fun</div>
     <h1>Shows to Watch</h1>
-    <p class="lede">Your approved list for when there's finally time. On every page, switch between On your list, New recommendations and Watched. Nothing joins your list until you add it.</p>
+    <p class="lede">Your approved list for when there's finally time. On every page, switch between On your list and New recommendations; what you've already watched is listed on the side. Nothing joins your list until you add it.</p>
     <p class="meta" id="meta"></p>
   </div>
   <div class="controls">
@@ -291,6 +306,15 @@
     return [it.title,it.note,it.service,it.kind,it.rating].join(' ').toLowerCase().includes(q);
   }
   const genres = () => D.sections.filter(s => s.id!=='reference' && s.id!=='review');
+  function seenRow(it){
+    const T=esc(it.title);
+    return `<li><details class="srow"><summary><span class="st">${T}</span><span class="sm">${it.year?esc(it.year):''}${it.rating?' · '+esc(it.rating):''}</span></summary>
+      <div class="sbody">${it.note?`<p class="note">${esc(it.note)}</p>`:''}
+      ${(it.tomatometer||it.audience)?`<a class="rt" href="${esc(it.rt_url)}" target="_blank" rel="noopener">${it.tomatometer?`🍅 ${it.tomatometer}%`:''}${it.audience?` <span>🍿 ${it.audience}%</span>`:''}</a>`:''}
+      <div class="tbtns">${it.trailer?`<a class="mini" href="${esc(it.trailer)}" target="_blank" rel="noopener">▶ Trailer</a>`:''}<a class="mini" href="${esc(it.watch)}" target="_blank" rel="noopener">${isRef(it)?'Open ↗':'Watch ↗'}</a>
+      <button class="mini promote" data-act="relist" data-t="${T}">＋ Back on our list</button><button class="mini queue" data-act="qadd" data-t="${T}">＋ Queue</button></div></div></details></li>`;
+  }
+  const seenList = items => items.length ? `<ul class="seenlist">${items.map(seenRow).join('')}</ul>` : '<p class="empty">Nothing watched here yet.</p>';
   function grid(items){ return items.length ? `<div class="grid">${items.map(card).join('')}</div>` : ''; }
   function grouped(sec, items, emptyMsg){
     if (!items.length) return emptyMsg ? `<p class="empty">${emptyMsg}</p>` : '';
@@ -355,27 +379,32 @@
       recs: i => !approved(i) && !isRef(i) && !i.watched,
       seen: i => (approved(i) && i.watched) || isRef(i),
     };
-    if (view==='ref'){ pane='seen'; }
+    if (view!=='ref' && pane==='seen') pane='list';
     const scope = view==='ref' ? [...G2, D.sections.find(s=>s.id==='reference')].filter(Boolean) : secsFor(view);
     const cnt = k => D.items.filter(i => match(i) && P[k](i) && scope.some(g => inSec(i,g))).length;
     const listsHere = (D.lists||[]).filter(l => scope.some(g=>g.id===l.section));
     if (pane==='lists' && !listsHere.length) pane='list';
     const seg = (k, label, n) => `<button class="seg" data-p="${k}" aria-pressed="${pane===k}">${label}${n!=null?` <span class="cnt">${n}</span>`:''}</button>`;
-    const segbar = view==='ref' ? '' : `<div class="segbar" role="tablist">${seg('list','On your list',cnt('list'))}${seg('recs','New recommendations',cnt('recs'))}${seg('seen','Watched',cnt('seen'))}${listsHere.length?seg('lists','Curated lists',listsHere.length):''}</div>`;
+    const segbar = view==='ref' ? '' : `<div class="segbar" role="tablist">${seg('list','On your list',cnt('list'))}${seg('recs','New recommendations',cnt('recs'))}${listsHere.length?seg('lists','Curated lists',listsHere.length):''}</div>`;
     const title = view==='all' ? 'All genres' : view==='ref' ? 'All seen' : G2.find(g=>g.id===view).title;
     hint.textContent = view==='all' ? 'Pick a genre above, or browse everything here.' : view==='ref' ? 'Everything watched, plus links you keep for reference.' : (G2.find(g=>g.id===view)||{}).sub || '';
     const empties = {list:'Nothing on your list here yet.', recs:'No new recommendations here right now.', seen:'Nothing marked watched here yet. Tick "Family watched" on a card and it moves here.'};
+    if (view==='ref'){
+      out.innerHTML = `<section class="sec"><h2>All seen</h2>` + scope.map(g => { const its = D.items.filter(i => match(i) && (P.seen(i) || (approved(i) && i.seen_by_me)) && inSec(i,g)); return its.length ? `<h3 class="gen-h">${esc(g.title)} <span class="cnt">${its.length}</span></h3>${seenList(its)}` : ''; }).join('') + `</section>`;
+      return;
+    }
     let body = '';
     if (pane==='lists'){ body = listCards(listsHere); }
     else {
       body = scope.map(g => {
         const its = D.items.filter(i => match(i) && P[pane](i) && inSec(i,g));
         if (!its.length) return '';
-        const inner = (view==='all' || view==='ref') ? grid(its) : grouped(g, its);
-        return (view==='all' || view==='ref') ? `<h3 class="gen-h">${esc(g.title)}</h3>${inner}` : inner;
+        return view==='all' ? `<h3 class="gen-h">${esc(g.title)}</h3>${grid(its)}` : grouped(g, its);
       }).join('') || `<p class="empty">${empties[pane]}</p>`;
     }
-    out.innerHTML = `<section class="sec"><h2>${esc(title)}</h2>${segbar}${body}</section>`;
+    const seenHere = D.items.filter(i => match(i) && P.seen(i) && scope.some(g => inSec(i,g)));
+    const side = `<aside class="side"><h3 class="side-h">Already watched <span class="cnt">${seenHere.length}</span></h3><p class="side-sub">Tap a title to expand it.</p>${seenList(seenHere)}</aside>`;
+    out.innerHTML = `<section class="sec"><h2>${esc(title)}</h2>${segbar}<div class="cols"><div class="maincol">${body}</div>${side}</div></section>`;
   }
   async function onAct(el){
     const kind = el.dataset.act, t = el.dataset.t, l = el.dataset.l, r = el.dataset.r;
