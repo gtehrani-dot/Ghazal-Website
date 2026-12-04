@@ -1844,7 +1844,7 @@
    "year": "2008",
    "when": "",
    "added": "2026-12-03",
-   "watched": false,
+   "watched": true,
    "rt_url": "https://www.rottentomatoes.com/tv/breaking_bad",
    "tomatometer": "96",
    "audience": "97"
@@ -1863,7 +1863,7 @@
    "year": "2013",
    "when": "",
    "added": "2026-12-03",
-   "watched": false,
+   "watched": true,
    "rt_url": "https://www.rottentomatoes.com/tv/house_of_cards",
    "tomatometer": "77",
    "audience": "76"
