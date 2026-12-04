@@ -522,7 +522,10 @@
    "rt_url": "https://www.rottentomatoes.com/tv/how_to_change_your_mind",
    "tomatometer": "100",
    "audience": "76",
-   "seen_by_me": false
+   "seen_by_me": false,
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "Fantastic Fungi",
@@ -542,7 +545,10 @@
    "rt_url": "https://www.rottentomatoes.com/m/fantastic_fungi",
    "tomatometer": "100",
    "audience": "94",
-   "seen_by_me": false
+   "seen_by_me": false,
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "The Sacred Science",
@@ -702,7 +708,7 @@
    "group": "",
    "kind": "Documentary",
    "source": "yours",
-   "note": "Also in the reel you shared. A filmmaker's year-long friendship with an octopus in a South African kelp forest. Nature and introspection in one.",
+   "note": "A filmmaker's year-long friendship with an octopus in a South African kelp forest.",
    "watch": "https://www.justwatch.com/us/search?q=My+Octopus+Teacher",
    "trailer": "https://www.youtube.com/results?search_query=My+Octopus+Teacher+2020+official+trailer",
    "service": "Netflix",
@@ -714,7 +720,10 @@
    "rt_url": "https://www.rottentomatoes.com/m/my_octopus_teacher",
    "tomatometer": "93",
    "audience": "91",
-   "seen_by_me": false
+   "seen_by_me": false,
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "The Wild Robot",
@@ -1133,7 +1142,10 @@
    "rt_url": "https://www.rottentomatoes.com/m/klaus",
    "tomatometer": "95",
    "audience": "96",
-   "seen_by_me": false
+   "seen_by_me": false,
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "It's a Wonderful Life",
@@ -1308,26 +1320,6 @@
    "audience": "96"
   },
   {
-   "title": "Young Sheldon",
-   "section": "comedy",
-   "group": "kids",
-   "kind": "Series",
-   "source": "yours",
-   "note": "The Big Bang Theory prequel. You already watch Big Bang, and this one is gentler and sweeter.",
-   "watch": "https://www.justwatch.com/us/search?q=Young+Sheldon",
-   "trailer": "https://www.youtube.com/results?search_query=Young+Sheldon+2017+official+trailer",
-   "service": "Where to watch",
-   "rating": "TV-PG",
-   "year": "2017",
-   "when": "",
-   "added": "2026-12-03",
-   "watched": true,
-   "rt_url": "https://www.rottentomatoes.com/tv/young_sheldon",
-   "tomatometer": "",
-   "audience": "84",
-   "seen_by_me": false
-  },
-  {
    "title": "Abbott Elementary",
    "section": "comedy",
    "group": "kids",
@@ -1459,7 +1451,10 @@
    "rt_url": "https://www.rottentomatoes.com/m/ali_wong_single_lady",
    "tomatometer": "83",
    "audience": "37",
-   "seen_by_me": false
+   "seen_by_me": false,
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "Proven: Healing Breakthroughs Backed By Science",
@@ -1619,7 +1614,7 @@
    "group": "",
    "kind": "Series",
    "source": "yours",
-   "note": "From your Netflix My List. A chemistry teacher turned meth kingpin; widely called one of the best dramas ever made.",
+   "note": "A chemistry teacher turned meth kingpin. Often called one of the best TV dramas ever made.",
    "watch": "https://www.netflix.com/search?q=Breaking%20Bad",
    "trailer": "https://www.youtube.com/results?search_query=Breaking+Bad+2008+official+trailer",
    "service": "Netflix",
@@ -1631,7 +1626,10 @@
    "rt_url": "https://www.rottentomatoes.com/tv/breaking_bad",
    "tomatometer": "96",
    "audience": "97",
-   "seen_by_me": false
+   "seen_by_me": false,
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "House of Cards",
@@ -1639,7 +1637,7 @@
    "group": "",
    "kind": "Series",
    "source": "yours",
-   "note": "From your Netflix My List. Kevin Spacey and Robin Wright scheme their way to the White House.",
+   "note": "Frank and Claire Underwood scheme their way to the White House.",
    "watch": "https://www.netflix.com/search?q=House%20of%20Cards",
    "trailer": "https://www.youtube.com/results?search_query=House+of+Cards+2013+official+trailer",
    "service": "Netflix",
@@ -1651,7 +1649,10 @@
    "rt_url": "https://www.rottentomatoes.com/tv/house_of_cards",
    "tomatometer": "77",
    "audience": "76",
-   "seen_by_me": false
+   "seen_by_me": false,
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "Sean Combs: The Reckoning",
@@ -1659,7 +1660,7 @@
    "group": "",
    "kind": "Docuseries",
    "source": "yours",
-   "note": "From your Netflix My List. A docuseries on the rise of Sean Combs and the allegations against him.",
+   "note": "A docuseries on the rise of Sean Combs and the allegations against him.",
    "watch": "https://www.netflix.com/search?q=Sean%20Combs%3A%20The%20Reckoning",
    "trailer": "https://www.youtube.com/results?search_query=Sean+Combs%3A+The+Reckoning+2025+official+trailer",
    "service": "Netflix",
@@ -1671,7 +1672,10 @@
    "rt_url": "https://www.rottentomatoes.com/tv/sean_combs_the_reckoning",
    "tomatometer": "89",
    "audience": "86",
-   "seen_by_me": false
+   "seen_by_me": false,
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "Sebastian Maniscalco: Stay Hungry",
@@ -1690,7 +1694,10 @@
    "watched": true,
    "rt_url": "https://www.rottentomatoes.com/m/sebastian_maniscalco_stay_hungry",
    "tomatometer": "",
-   "audience": "57"
+   "audience": "57",
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "Sebastian Maniscalco: What's Wrong with People?",
@@ -1710,7 +1717,10 @@
    "rt_url": "",
    "tomatometer": "",
    "audience": "",
-   "seen_by_me": false
+   "seen_by_me": false,
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "Sebastian Maniscalco: Is It Me?",
@@ -1729,7 +1739,10 @@
    "watched": true,
    "rt_url": "https://www.rottentomatoes.com/m/sebastian_maniscalco_is_it_me",
    "tomatometer": "",
-   "audience": "34"
+   "audience": "34",
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "Sebastian Maniscalco: Why Would You Do That?",
@@ -1749,7 +1762,10 @@
    "rt_url": "",
    "tomatometer": "",
    "audience": "",
-   "seen_by_me": false
+   "seen_by_me": false,
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "Sebastian Maniscalco: Aren't You Embarrassed?",
@@ -1768,7 +1784,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "The Roast of Kevin Hart",
@@ -1776,7 +1795,7 @@
    "group": "solo",
    "kind": "Special",
    "source": "yours",
-   "note": "From your Netflix My List (in your Continue Watching).",
+   "note": "Comedians roast Kevin Hart, with no topic off-limits.",
    "watch": "https://www.netflix.com/search?q=The%20Roast%20of%20Kevin%20Hart",
    "trailer": "https://www.youtube.com/results?search_query=The+Roast+of+Kevin+Hart+trailer",
    "service": "Netflix",
@@ -1788,7 +1807,10 @@
    "rt_url": "https://www.rottentomatoes.com/m/the_roast_of_kevin_hart",
    "tomatometer": "",
    "audience": "27",
-   "seen_by_me": false
+   "seen_by_me": false,
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "Dave Chappelle: The Unstoppable...",
@@ -1796,7 +1818,7 @@
    "group": "solo",
    "kind": "Stand-up special",
    "source": "yours",
-   "note": "From your Netflix My List. Netflix shows it in Watch It Again.",
+   "note": "Chappelle's latest Netflix hour, with his trademark storytelling and provocation.",
    "watch": "https://www.netflix.com/search?q=Dave%20Chappelle%3A%20The%20Unstoppable",
    "trailer": "https://www.youtube.com/results?search_query=Dave+Chappelle%3A+The+Unstoppable+trailer",
    "service": "Netflix",
@@ -1808,7 +1830,10 @@
    "rt_url": "https://www.rottentomatoes.com/m/dave_chappelle_the_unstoppable",
    "tomatometer": "",
    "audience": "37",
-   "seen_by_me": false
+   "seen_by_me": false,
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "Dave Chappelle: Equanimity & The Bird Revelation",
@@ -1816,7 +1841,7 @@
    "group": "solo",
    "kind": "Stand-up special",
    "source": "yours",
-   "note": "From your Netflix My List.",
+   "note": "Two 2017 Chappelle specials: Equanimity, filmed in D.C., and the intimate Bird Revelation in L.A.",
    "watch": "https://www.netflix.com/search?q=Dave%20Chappelle%3A%20Equanimity%20%26%20The%20Bird%20Revelation",
    "trailer": "https://www.youtube.com/results?search_query=Dave+Chappelle%3A+Equanimity+%26+The+Bird+Revelation+2017+official+trailer",
    "service": "Netflix",
@@ -1828,7 +1853,10 @@
    "rt_url": "",
    "tomatometer": "",
    "audience": "",
-   "seen_by_me": false
+   "seen_by_me": false,
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "The Pink Panther 2",
@@ -1848,7 +1876,10 @@
    "rt_url": "https://www.rottentomatoes.com/m/pink_panther_2",
    "tomatometer": "14",
    "audience": "43",
-   "seen_by_me": false
+   "seen_by_me": false,
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "Spy Kids",
@@ -1868,7 +1899,10 @@
    "rt_url": "https://www.rottentomatoes.com/m/spy_kids",
    "tomatometer": "92",
    "audience": "47",
-   "seen_by_me": false
+   "seen_by_me": false,
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "The Bad Guys",
@@ -2230,7 +2264,10 @@
    "rt_url": "https://www.rottentomatoes.com/m/vegucated",
    "tomatometer": "",
    "audience": "73",
-   "seen_by_me": false
+   "seen_by_me": false,
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "Plastic China",
@@ -2333,7 +2370,7 @@
    "group": "feelgood",
    "kind": "Film",
    "source": "yours",
-   "note": "Watched, from your Prime Video purchases.",
+   "note": "The untold story of the witches of Oz: how green-skinned Elphaba and popular Glinda became unlikely friends.",
    "watch": "https://www.justwatch.com/us/search?q=Wicked",
    "trailer": "https://www.youtube.com/results?search_query=Wicked+2024+trailer",
    "service": "Where to watch",
@@ -2344,7 +2381,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Family"
+   ]
   },
   {
    "title": "Inside Out 2",
@@ -2352,7 +2392,7 @@
    "group": "all",
    "kind": "Film",
    "source": "yours",
-   "note": "Watched, from your Prime Video purchases.",
+   "note": "Riley turns 13 and new emotions, led by Anxiety, move into headquarters.",
    "watch": "https://www.justwatch.com/us/search?q=Inside+Out+2",
    "trailer": "https://www.youtube.com/results?search_query=Inside+Out+2+2024+trailer",
    "service": "Where to watch",
@@ -2363,7 +2403,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Family"
+   ]
   },
   {
    "title": "My Spy",
@@ -2371,7 +2414,7 @@
    "group": "heist",
    "kind": "Film",
    "source": "yours",
-   "note": "Watched, from your Prime Video history.",
+   "note": "A tough CIA agent on a stakeout is blackmailed by a clever 9-year-old into teaching her to be a spy.",
    "watch": "https://www.justwatch.com/us/search?q=My+Spy",
    "trailer": "https://www.youtube.com/results?search_query=My+Spy+2020+trailer",
    "service": "Where to watch",
@@ -2382,7 +2425,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Family"
+   ]
   },
   {
    "title": "My Spy The Eternal City",
@@ -2390,7 +2436,7 @@
    "group": "heist",
    "kind": "Film",
    "source": "yours",
-   "note": "Watched, from your Prime Video history.",
+   "note": "JJ and Sophie reunite in Italy, where a school trip turns into a mission to stop a nuclear plot.",
    "watch": "https://www.justwatch.com/us/search?q=My+Spy+The+Eternal+City",
    "trailer": "https://www.youtube.com/results?search_query=My+Spy+The+Eternal+City+2024+trailer",
    "service": "Where to watch",
@@ -2401,7 +2447,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Family"
+   ]
   },
   {
    "title": "Madagascar",
@@ -2409,7 +2458,7 @@
    "group": "all",
    "kind": "Film",
    "source": "yours",
-   "note": "Watched, from your Prime Video history.",
+   "note": "Four pampered Central Park Zoo animals end up stranded in the wilds of Madagascar.",
    "watch": "https://www.justwatch.com/us/search?q=Madagascar",
    "trailer": "https://www.youtube.com/results?search_query=Madagascar+2005+trailer",
    "service": "Where to watch",
@@ -2420,7 +2469,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Family"
+   ]
   },
   {
    "title": "Because of Winn-Dixie",
@@ -2428,7 +2480,7 @@
    "group": "all",
    "kind": "Film",
    "source": "yours",
-   "note": "Watched, from your Prime Video history.",
+   "note": "A lonely girl in a small Florida town adopts a scruffy stray dog who helps her make friends.",
    "watch": "https://www.justwatch.com/us/search?q=Because+of+Winn-Dixie",
    "trailer": "https://www.youtube.com/results?search_query=Because+of+Winn-Dixie+2005+trailer",
    "service": "Where to watch",
@@ -2439,7 +2491,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Family"
+   ]
   },
   {
    "title": "The Pink Panther",
@@ -2447,7 +2502,7 @@
    "group": "son",
    "kind": "Film",
    "source": "yours",
-   "note": "Watched, from your Prime Video purchases.",
+   "note": "Steve Martin's bumbling Inspector Clouseau investigates a murder and the theft of the famous Pink Panther diamond.",
    "watch": "https://www.justwatch.com/us/search?q=The+Pink+Panther",
    "trailer": "https://www.youtube.com/results?search_query=The+Pink+Panther+2006+trailer",
    "service": "Where to watch",
@@ -2459,7 +2514,10 @@
    "rt_url": "",
    "tomatometer": "",
    "audience": "",
-   "seen_by_me": false
+   "seen_by_me": false,
+   "watched_by": [
+    "Family"
+   ]
   },
   {
    "title": "Ferris Bueller's Day Off",
@@ -2467,7 +2525,7 @@
    "group": "brat",
    "kind": "Film",
    "source": "yours",
-   "note": "Watched, from your Prime Video purchases.",
+   "note": "A charming high-schooler fakes being sick and takes his best friend and girlfriend on a day around Chicago.",
    "watch": "https://www.justwatch.com/us/search?q=Ferris+Bueller%27s+Day+Off",
    "trailer": "https://www.youtube.com/results?search_query=Ferris+Bueller%27s+Day+Off+1986+trailer",
    "service": "Where to watch",
@@ -2478,7 +2536,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Family"
+   ]
   },
   {
    "title": "Grease",
@@ -2486,7 +2547,7 @@
    "group": "feelgood",
    "kind": "Film",
    "source": "yours",
-   "note": "Watched, from your Prime Video purchases.",
+   "note": "Danny and Sandy's summer romance hits a snag back at Rydell High. The '50s musical classic.",
    "watch": "https://www.justwatch.com/us/search?q=Grease",
    "trailer": "https://www.youtube.com/results?search_query=Grease+1978+trailer",
    "service": "Where to watch",
@@ -2497,7 +2558,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Family"
+   ]
   },
   {
    "title": "Uncle Buck",
@@ -2505,7 +2569,7 @@
    "group": "brat",
    "kind": "Film",
    "source": "yours",
-   "note": "Watched, from Netflix Watch It Again.",
+   "note": "A lovable slob of an uncle (John Candy) babysits his brother's three kids.",
    "watch": "https://www.justwatch.com/us/search?q=Uncle+Buck",
    "trailer": "https://www.youtube.com/results?search_query=Uncle+Buck+1989+trailer",
    "service": "Where to watch",
@@ -2517,26 +2581,10 @@
    "rt_url": "",
    "tomatometer": "",
    "audience": "",
-   "seen_by_me": false
-  },
-  {
-   "title": "Elle",
-   "section": "family",
-   "group": "feelgood",
-   "kind": "Series",
-   "source": "yours",
-   "note": "Watched, from your Prime Video history.",
-   "watch": "https://www.justwatch.com/us/search?q=Elle",
-   "trailer": "https://www.youtube.com/results?search_query=Elle+2026+trailer",
-   "service": "Where to watch",
-   "rating": "TV-PG",
-   "year": "2026",
-   "when": "",
-   "added": "2026-12-04",
-   "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": ""
+   "seen_by_me": false,
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "The Twilight Saga: Breaking Dawn – Part 1",
@@ -2544,7 +2592,7 @@
    "group": "feelgood",
    "kind": "Film",
    "source": "yours",
-   "note": "Watched, from your Prime Video history.",
+   "note": "Bella and Edward marry, and an unexpected pregnancy puts everyone in danger.",
    "watch": "https://www.justwatch.com/us/search?q=The+Twilight+Saga%3A+Breaking+Dawn+%E2%80%93+Part+1",
    "trailer": "https://www.youtube.com/results?search_query=The+Twilight+Saga%3A+Breaking+Dawn+%E2%80%93+Part+1+2011+trailer",
    "service": "Where to watch",
@@ -2555,7 +2603,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Family"
+   ]
   },
   {
    "title": "The Twilight Saga: Breaking Dawn – Part 2",
@@ -2563,7 +2614,7 @@
    "group": "feelgood",
    "kind": "Film",
    "source": "yours",
-   "note": "Watched, from your Prime Video history.",
+   "note": "Bella, now a vampire, and the Cullens face the Volturi to protect her daughter.",
    "watch": "https://www.justwatch.com/us/search?q=The+Twilight+Saga%3A+Breaking+Dawn+%E2%80%93+Part+2",
    "trailer": "https://www.youtube.com/results?search_query=The+Twilight+Saga%3A+Breaking+Dawn+%E2%80%93+Part+2+2012+trailer",
    "service": "Where to watch",
@@ -2574,7 +2625,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Family"
+   ]
   },
   {
    "title": "Beetlejuice",
@@ -2582,7 +2636,7 @@
    "group": "kids",
    "kind": "Film",
    "source": "yours",
-   "note": "Watched, from your Prime Video purchases.",
+   "note": "A ghostly couple hires a chaotic 'bio-exorcist' to scare off the family that moved into their house.",
    "watch": "https://www.justwatch.com/us/search?q=Beetlejuice",
    "trailer": "https://www.youtube.com/results?search_query=Beetlejuice+1988+trailer",
    "service": "Where to watch",
@@ -2593,7 +2647,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Family"
+   ]
   },
   {
    "title": "Beetlejuice Beetlejuice",
@@ -2601,7 +2658,7 @@
    "group": "kids",
    "kind": "Film",
    "source": "yours",
-   "note": "Watched, from your Prime Video purchases.",
+   "note": "Decades later, Lydia's family returns to Winter River and Beetlejuice is unleashed again.",
    "watch": "https://www.justwatch.com/us/search?q=Beetlejuice+Beetlejuice",
    "trailer": "https://www.youtube.com/results?search_query=Beetlejuice+Beetlejuice+2024+trailer",
    "service": "Where to watch",
@@ -2612,7 +2669,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Family"
+   ]
   },
   {
    "title": "Father of the Bride Part II",
@@ -2620,7 +2680,7 @@
    "group": "kids",
    "kind": "Film",
    "source": "yours",
-   "note": "Watched, from your Prime Video purchases.",
+   "note": "George Banks (Steve Martin) learns he's going to be a grandfather and a father again at the same time.",
    "watch": "https://www.justwatch.com/us/search?q=Father+of+the+Bride+Part+II",
    "trailer": "https://www.youtube.com/results?search_query=Father+of+the+Bride+Part+II+1995+trailer",
    "service": "Where to watch",
@@ -2631,7 +2691,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Family"
+   ]
   },
   {
    "title": "Bride Wars",
@@ -2639,7 +2702,7 @@
    "group": "kids",
    "kind": "Film",
    "source": "yours",
-   "note": "Watched, from your Prime Video history.",
+   "note": "Two best friends accidentally book their weddings on the same day and turn into rivals.",
    "watch": "https://www.justwatch.com/us/search?q=Bride+Wars",
    "trailer": "https://www.youtube.com/results?search_query=Bride+Wars+2009+trailer",
    "service": "Where to watch",
@@ -2650,7 +2713,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Family"
+   ]
   },
   {
    "title": "The Roast of Tom Brady",
@@ -2658,7 +2724,7 @@
    "group": "solo",
    "kind": "Special",
    "source": "yours",
-   "note": "Watched, from Netflix Watch It Again.",
+   "note": "Comedians and teammates roast Tom Brady live on Netflix.",
    "watch": "https://www.justwatch.com/us/search?q=The+Roast+of+Tom+Brady",
    "trailer": "https://www.youtube.com/results?search_query=The+Roast+of+Tom+Brady+2024+trailer",
    "service": "Where to watch",
@@ -2670,7 +2736,10 @@
    "rt_url": "",
    "tomatometer": "",
    "audience": "",
-   "seen_by_me": false
+   "seen_by_me": false,
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "Top Gun: Maverick",
@@ -2678,7 +2747,7 @@
    "group": "",
    "kind": "Film",
    "source": "yours",
-   "note": "Watched, from your Prime Video purchases.",
+   "note": "Maverick returns to train a new class of Top Gun pilots for a near-impossible mission.",
    "watch": "https://www.justwatch.com/us/search?q=Top+Gun%3A+Maverick",
    "trailer": "https://www.youtube.com/results?search_query=Top+Gun%3A+Maverick+2022+trailer",
    "service": "Where to watch",
@@ -2689,7 +2758,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Family"
+   ]
   },
   {
    "title": "Beautiful Girls",
@@ -2697,7 +2769,7 @@
    "group": "",
    "kind": "Film",
    "source": "yours",
-   "note": "Watched, from your Prime Video purchases.",
+   "note": "A pianist goes home to his snowy hometown for a reunion and takes stock of love and growing up.",
    "watch": "https://www.justwatch.com/us/search?q=Beautiful+Girls",
    "trailer": "https://www.youtube.com/results?search_query=Beautiful+Girls+1996+trailer",
    "service": "Where to watch",
@@ -2708,26 +2780,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
-  },
-  {
-   "title": "The Originals",
-   "section": "adult",
-   "group": "",
-   "kind": "Series",
-   "source": "yours",
-   "note": "Watched, from your Prime Video history.",
-   "watch": "https://www.justwatch.com/us/search?q=The+Originals",
-   "trailer": "https://www.youtube.com/results?search_query=The+Originals+2013+trailer",
-   "service": "Where to watch",
-   "rating": "TV-14",
-   "year": "2013",
-   "when": "",
-   "added": "2026-12-04",
-   "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Family"
+   ]
   },
   {
    "title": "Food, Inc.",
@@ -2735,7 +2791,7 @@
    "group": "docs",
    "kind": "Documentary",
    "source": "yours",
-   "note": "Watched, from your Prime Video history.",
+   "note": "An eye-opening look at how America's food is produced and who controls it.",
    "watch": "https://www.justwatch.com/us/search?q=Food%2C+Inc.",
    "trailer": "https://www.youtube.com/results?search_query=Food%2C+Inc.+2008+trailer",
    "service": "Where to watch",
@@ -2746,7 +2802,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Family"
+   ]
   },
   {
    "title": "Fast Food Nation",
@@ -2754,7 +2813,7 @@
    "group": "docs",
    "kind": "Film",
    "source": "yours",
-   "note": "Watched, from your Prime Video history.",
+   "note": "An ensemble drama about the fast-food industry, from meatpacking plants to the drive-thru.",
    "watch": "https://www.justwatch.com/us/search?q=Fast+Food+Nation",
    "trailer": "https://www.youtube.com/results?search_query=Fast+Food+Nation+2006+trailer",
    "service": "Where to watch",
@@ -2765,7 +2824,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Family"
+   ]
   },
   {
    "title": "Leonardo da Vinci — Ken Burns",
@@ -2773,7 +2835,7 @@
    "group": "docs",
    "kind": "Docuseries",
    "source": "yours",
-   "note": "Watched, from your Prime Video purchases and PBS history.",
+   "note": "Ken Burns' two-part portrait of Leonardo as artist, engineer and scientist.",
    "watch": "https://www.justwatch.com/us/search?q=Leonardo+da+Vinci",
    "trailer": "https://www.youtube.com/results?search_query=Leonardo+da+Vinci+2024+trailer",
    "service": "Where to watch",
@@ -2784,26 +2846,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
-  },
-  {
-   "title": "Finding Your Roots",
-   "section": "spirit",
-   "group": "docs",
-   "kind": "Series",
-   "source": "yours",
-   "note": "Watched, from your PBS history.",
-   "watch": "https://www.justwatch.com/us/search?q=Finding+Your+Roots",
-   "trailer": "https://www.youtube.com/results?search_query=Finding+Your+Roots++trailer",
-   "service": "Where to watch",
-   "rating": "TV-PG",
-   "year": "",
-   "when": "",
-   "added": "2026-12-04",
-   "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Family"
+   ]
   },
   {
    "title": "Jiro Dreams of Sushi",
@@ -2843,7 +2889,10 @@
    "rt_url": "https://www.rottentomatoes.com/m/hasan_minhaj_homecoming_king",
    "tomatometer": "78",
    "audience": "85",
-   "seen_by_me": false
+   "seen_by_me": false,
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "Hasan Minhaj: The King's Jester",
@@ -2927,7 +2976,7 @@
    "group": "solo",
    "kind": "Stand-up special",
    "source": "yours",
-   "note": "Watched, from your Netflix history.",
+   "note": "Chappelle reflects on fame, his career and the controversies around him, from Washington, D.C.",
    "watch": "https://www.netflix.com/search?q=Dave%20Chappelle%3A%20The%20Dreamer",
    "trailer": "https://www.youtube.com/results?search_query=Dave+Chappelle%3A+The+Dreamer+trailer",
    "service": "Netflix",
@@ -2938,7 +2987,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "Dave Chappelle: The Closer",
@@ -2946,7 +2998,7 @@
    "group": "solo",
    "kind": "Stand-up special",
    "source": "yours",
-   "note": "Watched, from your Netflix history.",
+   "note": "Chappelle's sixth Netflix special, which he billed as the last of that run.",
    "watch": "https://www.netflix.com/search?q=Dave%20Chappelle%3A%20The%20Closer",
    "trailer": "https://www.youtube.com/results?search_query=Dave+Chappelle%3A+The+Closer+trailer",
    "service": "Netflix",
@@ -2957,7 +3009,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "Dave Chappelle",
@@ -2965,7 +3020,7 @@
    "group": "solo",
    "kind": "Stand-up special",
    "source": "yours",
-   "note": "Watched, from your Netflix history.",
+   "note": "Netflix's 2017 Chappelle collection: The Age of Spin and Deep in the Heart of Texas.",
    "watch": "https://www.netflix.com/search?q=Dave%20Chappelle",
    "trailer": "https://www.youtube.com/results?search_query=Dave+Chappelle+trailer",
    "service": "Netflix",
@@ -2976,7 +3031,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "Louis C.K.: Hilarious",
@@ -2984,7 +3042,7 @@
    "group": "solo",
    "kind": "Stand-up special",
    "source": "yours",
-   "note": "Watched, from your Netflix history.",
+   "note": "Louis C.K.'s 2010 hour on parenting, everyday annoyances and modern life.",
    "watch": "https://www.netflix.com/search?q=Louis%20C.K.%3A%20Hilarious",
    "trailer": "https://www.youtube.com/results?search_query=Louis+C.K.%3A+Hilarious+trailer",
    "service": "Netflix",
@@ -2995,7 +3053,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "Shane Gillis: Beautiful Dogs",
@@ -3003,7 +3064,7 @@
    "group": "solo",
    "kind": "Stand-up special",
    "source": "yours",
-   "note": "Watched, from your Netflix history.",
+   "note": "Shane Gillis's first Netflix special: family, football and growing up in Pennsylvania.",
    "watch": "https://www.netflix.com/search?q=Shane%20Gillis%3A%20Beautiful%20Dogs",
    "trailer": "https://www.youtube.com/results?search_query=Shane+Gillis%3A+Beautiful+Dogs+trailer",
    "service": "Netflix",
@@ -3014,7 +3075,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "Kevin Hart: Zero F**ks Given",
@@ -3022,7 +3086,7 @@
    "group": "solo",
    "kind": "Stand-up special",
    "source": "yours",
-   "note": "Watched, from your Netflix history.",
+   "note": "Kevin Hart performs from his living room during lockdown.",
    "watch": "https://www.netflix.com/search?q=Kevin%20Hart%3A%20Zero%20F%2A%2Aks%20Given",
    "trailer": "https://www.youtube.com/results?search_query=Kevin+Hart%3A+Zero+F%2A%2Aks+Given+trailer",
    "service": "Netflix",
@@ -3033,7 +3097,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "Kevin Hart: Irresponsible",
@@ -3041,7 +3108,7 @@
    "group": "solo",
    "kind": "Stand-up special",
    "source": "yours",
-   "note": "Watched, from your Netflix history.",
+   "note": "Kevin Hart on marriage, kids and getting older, from London's O2 Arena.",
    "watch": "https://www.netflix.com/search?q=Kevin%20Hart%3A%20Irresponsible",
    "trailer": "https://www.youtube.com/results?search_query=Kevin+Hart%3A+Irresponsible+trailer",
    "service": "Netflix",
@@ -3052,7 +3119,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "Mike Birbiglia: The New One",
@@ -3060,7 +3130,7 @@
    "group": "solo",
    "kind": "Stand-up special",
    "source": "yours",
-   "note": "Watched, from your Netflix history.",
+   "note": "Birbiglia's one-man show about deciding whether to become a father.",
    "watch": "https://www.netflix.com/search?q=Mike%20Birbiglia%3A%20The%20New%20One",
    "trailer": "https://www.youtube.com/results?search_query=Mike+Birbiglia%3A+The+New+One+trailer",
    "service": "Netflix",
@@ -3071,7 +3141,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "Matt Rife: Natural Selection",
@@ -3079,7 +3152,7 @@
    "group": "solo",
    "kind": "Stand-up special",
    "source": "yours",
-   "note": "Watched, from your Netflix history.",
+   "note": "Matt Rife's crowd work and stories on dating and modern life.",
    "watch": "https://www.netflix.com/search?q=Matt%20Rife%3A%20Natural%20Selection",
    "trailer": "https://www.youtube.com/results?search_query=Matt+Rife%3A+Natural+Selection+trailer",
    "service": "Netflix",
@@ -3090,7 +3163,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "Tom Segura: Sledgehammer",
@@ -3098,7 +3174,7 @@
    "group": "solo",
    "kind": "Stand-up special",
    "source": "yours",
-   "note": "Watched, from your Netflix history.",
+   "note": "Tom Segura on parenting, getting older and saying what he thinks.",
    "watch": "https://www.netflix.com/search?q=Tom%20Segura%3A%20Sledgehammer",
    "trailer": "https://www.youtube.com/results?search_query=Tom+Segura%3A+Sledgehammer+trailer",
    "service": "Netflix",
@@ -3109,7 +3185,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "Hannah Gadsby: Nanette",
@@ -3117,7 +3196,7 @@
    "group": "solo",
    "kind": "Stand-up special",
    "source": "yours",
-   "note": "Watched, from your Netflix history.",
+   "note": "A stand-up show that turns into a powerful reckoning with comedy itself.",
    "watch": "https://www.netflix.com/search?q=Hannah%20Gadsby%3A%20Nanette",
    "trailer": "https://www.youtube.com/results?search_query=Hannah+Gadsby%3A+Nanette+trailer",
    "service": "Netflix",
@@ -3128,7 +3207,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "Ali Wong: Baby Cobra",
@@ -3136,7 +3218,7 @@
    "group": "solo",
    "kind": "Stand-up special",
    "source": "yours",
-   "note": "Watched, from your Netflix history.",
+   "note": "A very pregnant Ali Wong on marriage, sex and ambition. Her breakout special.",
    "watch": "https://www.netflix.com/search?q=Ali%20Wong%3A%20Baby%20Cobra",
    "trailer": "https://www.youtube.com/results?search_query=Ali+Wong%3A+Baby+Cobra+trailer",
    "service": "Netflix",
@@ -3147,7 +3229,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "Ali Wong: Hard Knock Wife",
@@ -3155,7 +3240,7 @@
    "group": "solo",
    "kind": "Stand-up special",
    "source": "yours",
-   "note": "Watched, from your Netflix history.",
+   "note": "A pregnant again Ali Wong on new motherhood and being a working mom.",
    "watch": "https://www.netflix.com/search?q=Ali%20Wong%3A%20Hard%20Knock%20Wife",
    "trailer": "https://www.youtube.com/results?search_query=Ali+Wong%3A+Hard+Knock+Wife+trailer",
    "service": "Netflix",
@@ -3166,7 +3251,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "Chris Rock: Tamborine",
@@ -3174,7 +3262,7 @@
    "group": "solo",
    "kind": "Stand-up special",
    "source": "yours",
-   "note": "Watched, from your Netflix history.",
+   "note": "Chris Rock on divorce, parenting and race, directed by Bo Burnham.",
    "watch": "https://www.netflix.com/search?q=Chris%20Rock%3A%20Tamborine",
    "trailer": "https://www.youtube.com/results?search_query=Chris+Rock%3A+Tamborine+trailer",
    "service": "Netflix",
@@ -3185,45 +3273,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
-  },
-  {
-   "title": "The Comedy Lineup",
-   "section": "comedy",
-   "group": "solo",
-   "kind": "Stand-up special",
-   "source": "yours",
-   "note": "Watched, from your Netflix history.",
-   "watch": "https://www.netflix.com/search?q=The%20Comedy%20Lineup",
-   "trailer": "https://www.youtube.com/results?search_query=The+Comedy+Lineup+trailer",
-   "service": "Netflix",
-   "rating": "",
-   "year": "",
-   "when": "",
-   "added": "2026-12-04",
-   "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": ""
-  },
-  {
-   "title": "The Standups",
-   "section": "comedy",
-   "group": "solo",
-   "kind": "Stand-up special",
-   "source": "yours",
-   "note": "Watched, from your Netflix history.",
-   "watch": "https://www.netflix.com/search?q=The%20Standups",
-   "trailer": "https://www.youtube.com/results?search_query=The+Standups+trailer",
-   "service": "Netflix",
-   "rating": "",
-   "year": "",
-   "when": "",
-   "added": "2026-12-04",
-   "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "Nate Bargatze: The Tennessee Kid",
@@ -3231,7 +3284,7 @@
    "group": "kids",
    "kind": "Stand-up special",
    "source": "yours",
-   "note": "Watched, from your Netflix history.",
+   "note": "Clean, deadpan storytelling about family life and growing up in Tennessee.",
    "watch": "https://www.netflix.com/search?q=Nate%20Bargatze%3A%20The%20Tennessee%20Kid",
    "trailer": "https://www.youtube.com/results?search_query=Nate+Bargatze%3A+The+Tennessee+Kid+trailer",
    "service": "Netflix",
@@ -3242,7 +3295,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "Nate Bargatze: The Greatest Average American",
@@ -3250,7 +3306,7 @@
    "group": "kids",
    "kind": "Stand-up special",
    "source": "yours",
-   "note": "Watched, from your Netflix history.",
+   "note": "Nate Bargatze's warm, clean hour on marriage, parenting and everyday mishaps.",
    "watch": "https://www.netflix.com/search?q=Nate%20Bargatze%3A%20The%20Greatest%20Average%20American",
    "trailer": "https://www.youtube.com/results?search_query=Nate+Bargatze%3A+The+Greatest+Average+American+trailer",
    "service": "Netflix",
@@ -3261,7 +3317,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "Jo Koy: Live from Brooklyn",
@@ -3269,7 +3328,7 @@
    "group": "solo",
    "kind": "Stand-up special",
    "source": "yours",
-   "note": "Watched, from your Netflix history.",
+   "note": "Jo Koy on his family, his Filipino mom and raising a son.",
    "watch": "https://www.netflix.com/search?q=Jo%20Koy%3A%20Live%20from%20Brooklyn",
    "trailer": "https://www.youtube.com/results?search_query=Jo+Koy%3A+Live+from+Brooklyn+trailer",
    "service": "Netflix",
@@ -3280,7 +3339,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "Jo Koy: Live from the Los Angeles Forum",
@@ -3288,7 +3350,7 @@
    "group": "solo",
    "kind": "Stand-up special",
    "source": "yours",
-   "note": "Watched, from your Netflix history.",
+   "note": "Jo Koy's homecoming arena show about family and Filipino culture.",
    "watch": "https://www.netflix.com/search?q=Jo%20Koy%3A%20Live%20from%20the%20Los%20Angeles%20Forum",
    "trailer": "https://www.youtube.com/results?search_query=Jo+Koy%3A+Live+from+the+Los+Angeles+Forum+trailer",
    "service": "Netflix",
@@ -3299,45 +3361,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
-  },
-  {
-   "title": "Seinfeld",
-   "section": "comedy",
-   "group": "kids",
-   "kind": "Series",
-   "source": "yours",
-   "note": "Watched, from your Netflix history.",
-   "watch": "https://www.netflix.com/search?q=Seinfeld",
-   "trailer": "https://www.youtube.com/results?search_query=Seinfeld+trailer",
-   "service": "Netflix",
-   "rating": "",
-   "year": "",
-   "when": "",
-   "added": "2026-12-04",
-   "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": ""
-  },
-  {
-   "title": "Brooklyn Nine-Nine",
-   "section": "comedy",
-   "group": "kids",
-   "kind": "Series",
-   "source": "yours",
-   "note": "Watched, from your Netflix history.",
-   "watch": "https://www.netflix.com/search?q=Brooklyn%20Nine-Nine",
-   "trailer": "https://www.youtube.com/results?search_query=Brooklyn+Nine-Nine+trailer",
-   "service": "Netflix",
-   "rating": "",
-   "year": "",
-   "when": "",
-   "added": "2026-12-04",
-   "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "The Sleepover",
@@ -3345,7 +3372,7 @@
    "group": "son",
    "kind": "Film",
    "source": "yours",
-   "note": "Watched, from your Netflix history.",
+   "note": "Two siblings discover their mom is a former thief and team up with friends to rescue their parents in one wild night.",
    "watch": "https://www.netflix.com/search?q=The%20Sleepover",
    "trailer": "https://www.youtube.com/results?search_query=The+Sleepover+trailer",
    "service": "Netflix",
@@ -3356,7 +3383,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "Spy Kids 2: The Island of Lost Dreams",
@@ -3364,7 +3394,7 @@
    "group": "heist",
    "kind": "Film",
    "source": "yours",
-   "note": "Watched, from your Netflix history.",
+   "note": "Carmen and Juni head to a mysterious island to recover a stolen device.",
    "watch": "https://www.netflix.com/search?q=Spy%20Kids%202%3A%20The%20Island%20of%20Lost%20Dreams",
    "trailer": "https://www.youtube.com/results?search_query=Spy+Kids+2%3A+The+Island+of+Lost+Dreams+trailer",
    "service": "Netflix",
@@ -3375,7 +3405,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "Spy Kids 3: Game Over",
@@ -3383,7 +3416,7 @@
    "group": "heist",
    "kind": "Film",
    "source": "yours",
-   "note": "Watched, from your Netflix history.",
+   "note": "Juni enters a virtual-reality video game to rescue his sister.",
    "watch": "https://www.netflix.com/search?q=Spy%20Kids%203%3A%20Game%20Over",
    "trailer": "https://www.youtube.com/results?search_query=Spy+Kids+3%3A+Game+Over+trailer",
    "service": "Netflix",
@@ -3394,7 +3427,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "Spy Kids: Armageddon",
@@ -3402,7 +3438,7 @@
    "group": "heist",
    "kind": "Film",
    "source": "yours",
-   "note": "Watched, from your Netflix history.",
+   "note": "Two kids of secret agents must save their parents and the world from a video-game villain.",
    "watch": "https://www.netflix.com/search?q=Spy%20Kids%3A%20Armageddon",
    "trailer": "https://www.youtube.com/results?search_query=Spy+Kids%3A+Armageddon+trailer",
    "service": "Netflix",
@@ -3413,26 +3449,11 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
-  },
-  {
-   "title": "Spy Kids: Mission Critical",
-   "section": "family",
-   "group": "heist",
-   "kind": "Film",
-   "source": "yours",
-   "note": "Watched, from your Netflix history.",
-   "watch": "https://www.netflix.com/search?q=Spy%20Kids%3A%20Mission%20Critical",
-   "trailer": "https://www.youtube.com/results?search_query=Spy+Kids%3A+Mission+Critical+trailer",
-   "service": "Netflix",
-   "rating": "",
-   "year": "",
-   "when": "",
-   "added": "2026-12-04",
-   "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Ghazal",
+    "Liam"
+   ]
   },
   {
    "title": "Captain Underpants: The First Epic Movie",
@@ -3440,7 +3461,7 @@
    "group": "son",
    "kind": "Film",
    "source": "yours",
-   "note": "Watched, from your Netflix history.",
+   "note": "Two pranksters hypnotize their principal into believing he's a superhero in his underwear.",
    "watch": "https://www.netflix.com/search?q=Captain%20Underpants%3A%20The%20First%20Epic%20Movie",
    "trailer": "https://www.youtube.com/results?search_query=Captain+Underpants%3A+The+First+Epic+Movie+trailer",
    "service": "Netflix",
@@ -3451,26 +3472,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
-  },
-  {
-   "title": "The Epic Tales of Captain Underpants",
-   "section": "family",
-   "group": "son",
-   "kind": "Film",
-   "source": "yours",
-   "note": "Watched, from your Netflix history.",
-   "watch": "https://www.netflix.com/search?q=The%20Epic%20Tales%20of%20Captain%20Underpants",
-   "trailer": "https://www.youtube.com/results?search_query=The+Epic+Tales+of+Captain+Underpants+trailer",
-   "service": "Netflix",
-   "rating": "",
-   "year": "",
-   "when": "",
-   "added": "2026-12-04",
-   "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "Puss in Boots: The Last Wish",
@@ -3478,7 +3483,7 @@
    "group": "son",
    "kind": "Film",
    "source": "yours",
-   "note": "Watched, from your Netflix history.",
+   "note": "Puss, down to his last life, sets out to find the Last Wish. A gorgeous animated adventure.",
    "watch": "https://www.netflix.com/search?q=Puss%20in%20Boots%3A%20The%20Last%20Wish",
    "trailer": "https://www.youtube.com/results?search_query=Puss+in+Boots%3A+The+Last+Wish+trailer",
    "service": "Netflix",
@@ -3489,7 +3494,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "Space Jam: A New Legacy",
@@ -3497,7 +3505,7 @@
    "group": "son",
    "kind": "Film",
    "source": "yours",
-   "note": "Watched, from your Netflix history.",
+   "note": "LeBron James teams up with the Looney Tunes to rescue his son from a rogue AI.",
    "watch": "https://www.netflix.com/search?q=Space%20Jam%3A%20A%20New%20Legacy",
    "trailer": "https://www.youtube.com/results?search_query=Space+Jam%3A+A+New+Legacy+trailer",
    "service": "Netflix",
@@ -3508,7 +3516,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "The Angry Birds Movie",
@@ -3516,7 +3527,7 @@
    "group": "son",
    "kind": "Film",
    "source": "yours",
-   "note": "Watched, from your Netflix history.",
+   "note": "An outcast bird and friends uncover why green pigs have come to their island.",
    "watch": "https://www.netflix.com/search?q=The%20Angry%20Birds%20Movie",
    "trailer": "https://www.youtube.com/results?search_query=The+Angry+Birds+Movie+trailer",
    "service": "Netflix",
@@ -3527,7 +3538,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "The Boss Baby",
@@ -3535,7 +3549,7 @@
    "group": "son",
    "kind": "Film",
    "source": "yours",
-   "note": "Watched, from your Netflix history.",
+   "note": "A suit-wearing baby recruits his big brother to stop a plot against babies everywhere.",
    "watch": "https://www.netflix.com/search?q=The%20Boss%20Baby",
    "trailer": "https://www.youtube.com/results?search_query=The+Boss+Baby+trailer",
    "service": "Netflix",
@@ -3546,7 +3560,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "Dumb and Dumber",
@@ -3554,7 +3571,7 @@
    "group": "son",
    "kind": "Film",
    "source": "yours",
-   "note": "Watched, from your Netflix history.",
+   "note": "Two clueless friends drive across the country to return a briefcase. Jim Carrey slapstick.",
    "watch": "https://www.netflix.com/search?q=Dumb%20and%20Dumber",
    "trailer": "https://www.youtube.com/results?search_query=Dumb+and+Dumber+trailer",
    "service": "Netflix",
@@ -3565,7 +3582,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "Casper",
@@ -3573,7 +3593,7 @@
    "group": "son",
    "kind": "Film",
    "source": "yours",
-   "note": "Watched, from your Netflix history.",
+   "note": "A friendly ghost befriends the daughter of a paranormal therapist who moves into his haunted mansion.",
    "watch": "https://www.netflix.com/search?q=Casper",
    "trailer": "https://www.youtube.com/results?search_query=Casper+trailer",
    "service": "Netflix",
@@ -3584,7 +3604,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "Benji",
@@ -3592,7 +3615,7 @@
    "group": "son",
    "kind": "Film",
    "source": "yours",
-   "note": "Watched, from your Netflix history.",
+   "note": "Two kids and a scrappy stray dog team up to save the day.",
    "watch": "https://www.netflix.com/search?q=Benji",
    "trailer": "https://www.youtube.com/results?search_query=Benji+trailer",
    "service": "Netflix",
@@ -3603,7 +3626,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "Matilda",
@@ -3611,7 +3637,7 @@
    "group": "all",
    "kind": "Film",
    "source": "yours",
-   "note": "Watched, from your Netflix history.",
+   "note": "A brilliant girl with telekinetic powers stands up to her awful parents and terrifying headmistress.",
    "watch": "https://www.netflix.com/search?q=Matilda",
    "trailer": "https://www.youtube.com/results?search_query=Matilda+trailer",
    "service": "Netflix",
@@ -3622,7 +3648,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "Roald Dahl's Matilda The Musical",
@@ -3630,7 +3659,7 @@
    "group": "all",
    "kind": "Film",
    "source": "yours",
-   "note": "Watched, from your Netflix history.",
+   "note": "The stage musical version of Matilda, with big songs and dance numbers.",
    "watch": "https://www.netflix.com/search?q=Roald%20Dahl%27s%20Matilda%20The%20Musical",
    "trailer": "https://www.youtube.com/results?search_query=Roald+Dahl%27s+Matilda+The+Musical+trailer",
    "service": "Netflix",
@@ -3641,7 +3670,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "The Karate Kid",
@@ -3649,7 +3681,7 @@
    "group": "all",
    "kind": "Film",
    "source": "yours",
-   "note": "Watched, from your Netflix history.",
+   "note": "A bullied teenager learns karate, and life lessons, from an unlikely mentor.",
    "watch": "https://www.netflix.com/search?q=The%20Karate%20Kid",
    "trailer": "https://www.youtube.com/results?search_query=The+Karate+Kid+trailer",
    "service": "Netflix",
@@ -3660,7 +3692,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "My Girl",
@@ -3668,7 +3703,7 @@
    "group": "all",
    "kind": "Film",
    "source": "yours",
-   "note": "Watched, from your Netflix history.",
+   "note": "A bittersweet coming-of-age story about an 11-year-old girl and her best friend in 1972.",
    "watch": "https://www.netflix.com/search?q=My%20Girl",
    "trailer": "https://www.youtube.com/results?search_query=My+Girl+trailer",
    "service": "Netflix",
@@ -3679,7 +3714,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "Free Willy",
@@ -3687,7 +3725,7 @@
    "group": "all",
    "kind": "Film",
    "source": "yours",
-   "note": "Watched, from your Netflix history.",
+   "note": "A troubled boy befriends a captive orca and helps him escape.",
    "watch": "https://www.netflix.com/search?q=Free%20Willy",
    "trailer": "https://www.youtube.com/results?search_query=Free+Willy+trailer",
    "service": "Netflix",
@@ -3698,7 +3736,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "YES DAY",
@@ -3706,7 +3747,7 @@
    "group": "all",
    "kind": "Film",
    "source": "yours",
-   "note": "Watched, from your Netflix history.",
+   "note": "Parents who always say no agree to a day of saying yes to everything their kids ask.",
    "watch": "https://www.netflix.com/search?q=YES%20DAY",
    "trailer": "https://www.youtube.com/results?search_query=YES+DAY+trailer",
    "service": "Netflix",
@@ -3717,7 +3758,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "Family Switch",
@@ -3725,7 +3769,7 @@
    "group": "all",
    "kind": "Film",
    "source": "yours",
-   "note": "Watched, from your Netflix history.",
+   "note": "A family magically swaps bodies right before a big day for each of them.",
    "watch": "https://www.netflix.com/search?q=Family%20Switch",
    "trailer": "https://www.youtube.com/results?search_query=Family+Switch+trailer",
    "service": "Netflix",
@@ -3736,7 +3780,11 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Ghazal",
+    "Ella"
+   ]
   },
   {
    "title": "You Are So Not Invited to My Bat Mitzvah",
@@ -3744,7 +3792,7 @@
    "group": "all",
    "kind": "Film",
    "source": "yours",
-   "note": "Watched, from your Netflix history.",
+   "note": "Two best friends' plans for their bat mitzvahs fall apart over a boy and middle-school drama.",
    "watch": "https://www.netflix.com/search?q=You%20Are%20So%20Not%20Invited%20to%20My%20Bat%20Mitzvah",
    "trailer": "https://www.youtube.com/results?search_query=You+Are+So+Not+Invited+to+My+Bat+Mitzvah+trailer",
    "service": "Netflix",
@@ -3755,45 +3803,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
-  },
-  {
-   "title": "Wednesday",
-   "section": "family",
-   "group": "all",
-   "kind": "Film",
-   "source": "yours",
-   "note": "Watched, from your Netflix history.",
-   "watch": "https://www.netflix.com/search?q=Wednesday",
-   "trailer": "https://www.youtube.com/results?search_query=Wednesday+trailer",
-   "service": "Netflix",
-   "rating": "",
-   "year": "",
-   "when": "",
-   "added": "2026-12-04",
-   "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": ""
-  },
-  {
-   "title": "The Thundermans",
-   "section": "family",
-   "group": "all",
-   "kind": "Film",
-   "source": "yours",
-   "note": "Watched, from your Netflix history.",
-   "watch": "https://www.netflix.com/search?q=The%20Thundermans",
-   "trailer": "https://www.youtube.com/results?search_query=The+Thundermans+trailer",
-   "service": "Netflix",
-   "rating": "",
-   "year": "",
-   "when": "",
-   "added": "2026-12-04",
-   "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "Madagascar: Escape 2 Africa",
@@ -3801,7 +3814,7 @@
    "group": "all",
    "kind": "Film",
    "source": "yours",
-   "note": "Watched, from your Netflix history.",
+   "note": "The zoo animals crash-land in Africa and Alex meets his long-lost family.",
    "watch": "https://www.netflix.com/search?q=Madagascar%3A%20Escape%202%20Africa",
    "trailer": "https://www.youtube.com/results?search_query=Madagascar%3A+Escape+2+Africa+trailer",
    "service": "Netflix",
@@ -3812,7 +3825,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "The Addams Family",
@@ -3820,7 +3836,7 @@
    "group": "all",
    "kind": "Film",
    "source": "yours",
-   "note": "Watched, from your Netflix history.",
+   "note": "The animated Addams family faces a home-makeover host who wants their creepy mansion gone.",
    "watch": "https://www.netflix.com/search?q=The%20Addams%20Family",
    "trailer": "https://www.youtube.com/results?search_query=The+Addams+Family+trailer",
    "service": "Netflix",
@@ -3831,7 +3847,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "Space Jam",
@@ -3839,7 +3858,7 @@
    "group": "all",
    "kind": "Film",
    "source": "yours",
-   "note": "Watched, from your Netflix history.",
+   "note": "Michael Jordan joins Bugs Bunny and the Looney Tunes for a basketball game against alien invaders.",
    "watch": "https://www.netflix.com/search?q=Space%20Jam",
    "trailer": "https://www.youtube.com/results?search_query=Space+Jam+trailer",
    "service": "Netflix",
@@ -3850,45 +3869,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
-  },
-  {
-   "title": "Summer Vacation",
-   "section": "family",
-   "group": "all",
-   "kind": "Film",
-   "source": "yours",
-   "note": "Watched, from your Netflix history.",
-   "watch": "https://www.netflix.com/search?q=Summer%20Vacation",
-   "trailer": "https://www.youtube.com/results?search_query=Summer+Vacation+trailer",
-   "service": "Netflix",
-   "rating": "",
-   "year": "",
-   "when": "",
-   "added": "2026-12-04",
-   "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": ""
-  },
-  {
-   "title": "Floor Is Lava",
-   "section": "family",
-   "group": "all",
-   "kind": "Film",
-   "source": "yours",
-   "note": "Watched, from your Netflix history.",
-   "watch": "https://www.netflix.com/search?q=Floor%20Is%20Lava",
-   "trailer": "https://www.youtube.com/results?search_query=Floor+Is+Lava+trailer",
-   "service": "Netflix",
-   "rating": "",
-   "year": "",
-   "when": "",
-   "added": "2026-12-04",
-   "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "The Speed Cubers",
@@ -3896,7 +3880,7 @@
    "group": "all",
    "kind": "Film",
    "source": "yours",
-   "note": "Watched, from your Netflix history.",
+   "note": "A short documentary about the friendship between two Rubik's Cube speed-solving champions.",
    "watch": "https://www.netflix.com/search?q=The%20Speed%20Cubers",
    "trailer": "https://www.youtube.com/results?search_query=The+Speed+Cubers+trailer",
    "service": "Netflix",
@@ -3907,7 +3891,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "The Christmas Chronicles",
@@ -3915,7 +3902,7 @@
    "group": "kids",
    "kind": "Film",
    "source": "yours",
-   "note": "Watched, from your Netflix history.",
+   "note": "Two siblings stow away in Santa's sleigh and must help save Christmas, with Kurt Russell as Santa.",
    "watch": "https://www.netflix.com/search?q=The%20Christmas%20Chronicles",
    "trailer": "https://www.youtube.com/results?search_query=The+Christmas+Chronicles+trailer",
    "service": "Netflix",
@@ -3926,7 +3913,11 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Ghazal",
+    "Ella"
+   ]
   },
   {
    "title": "Best. Christmas. Ever!",
@@ -3934,7 +3925,7 @@
    "group": "kids",
    "kind": "Film",
    "source": "yours",
-   "note": "Watched, from your Netflix history.",
+   "note": "A mom suspects her old friend's 'perfect' family life is too good to be true when they get stuck together at Christmas.",
    "watch": "https://www.netflix.com/search?q=Best.%20Christmas.%20Ever%21",
    "trailer": "https://www.youtube.com/results?search_query=Best.+Christmas.+Ever%21+trailer",
    "service": "Netflix",
@@ -3945,7 +3936,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "The Claus Family",
@@ -3953,7 +3947,7 @@
    "group": "kids",
    "kind": "Film",
    "source": "yours",
-   "note": "Watched, from your Netflix history.",
+   "note": "A boy discovers his family's secret: they're the Clauses, and Christmas depends on him.",
    "watch": "https://www.netflix.com/search?q=The%20Claus%20Family",
    "trailer": "https://www.youtube.com/results?search_query=The+Claus+Family+trailer",
    "service": "Netflix",
@@ -3964,7 +3958,11 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Ghazal",
+    "Ella"
+   ]
   },
   {
    "title": "Disaster Holiday",
@@ -3972,7 +3970,7 @@
    "group": "kids",
    "kind": "Film",
    "source": "yours",
-   "note": "Watched, from your Netflix history.",
+   "note": "A family vacation goes hilariously wrong.",
    "watch": "https://www.netflix.com/search?q=Disaster%20Holiday",
    "trailer": "https://www.youtube.com/results?search_query=Disaster+Holiday+trailer",
    "service": "Netflix",
@@ -3983,26 +3981,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
-  },
-  {
-   "title": "Life in Color with David Attenborough",
-   "section": "nature",
-   "group": "",
-   "kind": "Documentary",
-   "source": "yours",
-   "note": "Watched, from your Netflix history.",
-   "watch": "https://www.netflix.com/search?q=Life%20in%20Color%20with%20David%20Attenborough",
-   "trailer": "https://www.youtube.com/results?search_query=Life+in+Color+with+David+Attenborough+trailer",
-   "service": "Netflix",
-   "rating": "",
-   "year": "",
-   "when": "",
-   "added": "2026-12-04",
-   "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "Kiss the Ground",
@@ -4010,7 +3992,7 @@
    "group": "docs",
    "kind": "Documentary",
    "source": "yours",
-   "note": "Watched, from your Netflix history.",
+   "note": "How regenerating the world's soil could help fight climate change.",
    "watch": "https://www.netflix.com/search?q=Kiss%20the%20Ground",
    "trailer": "https://www.youtube.com/results?search_query=Kiss+the+Ground+trailer",
    "service": "Netflix",
@@ -4021,7 +4003,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "The Game Changers",
@@ -4029,7 +4014,7 @@
    "group": "docs",
    "kind": "Documentary",
    "source": "yours",
-   "note": "Watched, from your Netflix history.",
+   "note": "Elite athletes and scientists make the case for plant-based eating.",
    "watch": "https://www.netflix.com/search?q=The%20Game%20Changers",
    "trailer": "https://www.youtube.com/results?search_query=The+Game+Changers+trailer",
    "service": "Netflix",
@@ -4040,7 +4025,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "Forks Over Knives",
@@ -4048,7 +4036,7 @@
    "group": "docs",
    "kind": "Documentary",
    "source": "yours",
-   "note": "Watched, from your Netflix history.",
+   "note": "Doctors argue that many diseases can be prevented by a whole-foods, plant-based diet.",
    "watch": "https://www.netflix.com/search?q=Forks%20Over%20Knives",
    "trailer": "https://www.youtube.com/results?search_query=Forks+Over+Knives+trailer",
    "service": "Netflix",
@@ -4059,7 +4047,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "The Social Dilemma",
@@ -4067,7 +4058,7 @@
    "group": "docs",
    "kind": "Documentary",
    "source": "yours",
-   "note": "Watched, from your Netflix history.",
+   "note": "Tech insiders explain how social media is designed to hook and manipulate us.",
    "watch": "https://www.netflix.com/search?q=The%20Social%20Dilemma",
    "trailer": "https://www.youtube.com/results?search_query=The+Social+Dilemma+trailer",
    "service": "Netflix",
@@ -4078,7 +4069,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "Becoming Led Zeppelin",
@@ -4086,7 +4080,7 @@
    "group": "docs",
    "kind": "Documentary",
    "source": "yours",
-   "note": "Watched, from your Netflix history.",
+   "note": "The band's own story of how Led Zeppelin came together and rose to fame.",
    "watch": "https://www.netflix.com/search?q=Becoming%20Led%20Zeppelin",
    "trailer": "https://www.youtube.com/results?search_query=Becoming+Led+Zeppelin+trailer",
    "service": "Netflix",
@@ -4097,26 +4091,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
-  },
-  {
-   "title": "Bad Influence: The Dark Side of Kidfluencing",
-   "section": "spirit",
-   "group": "docs",
-   "kind": "Documentary",
-   "source": "yours",
-   "note": "Watched, from your Netflix history.",
-   "watch": "https://www.netflix.com/search?q=Bad%20Influence%3A%20The%20Dark%20Side%20of%20Kidfluencing",
-   "trailer": "https://www.youtube.com/results?search_query=Bad+Influence%3A+The+Dark+Side+of+Kidfluencing+trailer",
-   "service": "Netflix",
-   "rating": "",
-   "year": "",
-   "when": "",
-   "added": "2026-12-04",
-   "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "Miss Americana",
@@ -4124,7 +4102,7 @@
    "group": "docs",
    "kind": "Documentary",
    "source": "yours",
-   "note": "Watched, from your Netflix history.",
+   "note": "Taylor Swift's documentary about her life, songwriting and finding her voice.",
    "watch": "https://www.netflix.com/search?q=Miss%20Americana",
    "trailer": "https://www.youtube.com/results?search_query=Miss+Americana+trailer",
    "service": "Netflix",
@@ -4135,7 +4113,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "HOMECOMING: A film by Beyoncé",
@@ -4143,7 +4124,7 @@
    "group": "docs",
    "kind": "Documentary",
    "source": "yours",
-   "note": "Watched, from your Netflix history.",
+   "note": "Beyoncé's landmark Coachella performance and the work behind it.",
    "watch": "https://www.netflix.com/search?q=HOMECOMING%3A%20A%20film%20by%20Beyonc%C3%A9",
    "trailer": "https://www.youtube.com/results?search_query=HOMECOMING%3A+A+film+by+Beyonc%C3%A9+trailer",
    "service": "Netflix",
@@ -4154,140 +4135,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
-  },
-  {
-   "title": "Human: The World Within",
-   "section": "spirit",
-   "group": "docs",
-   "kind": "Documentary",
-   "source": "yours",
-   "note": "Watched, from your Netflix history.",
-   "watch": "https://www.netflix.com/search?q=Human%3A%20The%20World%20Within",
-   "trailer": "https://www.youtube.com/results?search_query=Human%3A+The+World+Within+trailer",
-   "service": "Netflix",
-   "rating": "",
-   "year": "",
-   "when": "",
-   "added": "2026-12-04",
-   "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": ""
-  },
-  {
-   "title": "Narcos: Mexico",
-   "section": "adult",
-   "group": "",
-   "kind": "Series",
-   "source": "yours",
-   "note": "Watched, from your Netflix history.",
-   "watch": "https://www.netflix.com/search?q=Narcos%3A%20Mexico",
-   "trailer": "https://www.youtube.com/results?search_query=Narcos%3A+Mexico+trailer",
-   "service": "Netflix",
-   "rating": "",
-   "year": "",
-   "when": "",
-   "added": "2026-12-04",
-   "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": ""
-  },
-  {
-   "title": "Mad Men",
-   "section": "adult",
-   "group": "",
-   "kind": "Series",
-   "source": "yours",
-   "note": "Watched, from your Netflix history.",
-   "watch": "https://www.netflix.com/search?q=Mad%20Men",
-   "trailer": "https://www.youtube.com/results?search_query=Mad+Men+trailer",
-   "service": "Netflix",
-   "rating": "",
-   "year": "",
-   "when": "",
-   "added": "2026-12-04",
-   "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": ""
-  },
-  {
-   "title": "Orange Is the New Black",
-   "section": "adult",
-   "group": "",
-   "kind": "Series",
-   "source": "yours",
-   "note": "Watched, from your Netflix history.",
-   "watch": "https://www.netflix.com/search?q=Orange%20Is%20the%20New%20Black",
-   "trailer": "https://www.youtube.com/results?search_query=Orange+Is+the+New+Black+trailer",
-   "service": "Netflix",
-   "rating": "",
-   "year": "",
-   "when": "",
-   "added": "2026-12-04",
-   "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": ""
-  },
-  {
-   "title": "Bridgerton",
-   "section": "adult",
-   "group": "",
-   "kind": "Series",
-   "source": "yours",
-   "note": "Watched, from your Netflix history.",
-   "watch": "https://www.netflix.com/search?q=Bridgerton",
-   "trailer": "https://www.youtube.com/results?search_query=Bridgerton+trailer",
-   "service": "Netflix",
-   "rating": "",
-   "year": "",
-   "when": "",
-   "added": "2026-12-04",
-   "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": ""
-  },
-  {
-   "title": "Gilmore Girls",
-   "section": "adult",
-   "group": "",
-   "kind": "Series",
-   "source": "yours",
-   "note": "Watched, from your Netflix history.",
-   "watch": "https://www.netflix.com/search?q=Gilmore%20Girls",
-   "trailer": "https://www.youtube.com/results?search_query=Gilmore+Girls+trailer",
-   "service": "Netflix",
-   "rating": "",
-   "year": "",
-   "when": "",
-   "added": "2026-12-04",
-   "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": ""
-  },
-  {
-   "title": "Parenthood",
-   "section": "adult",
-   "group": "",
-   "kind": "Series",
-   "source": "yours",
-   "note": "Watched, from your Netflix history.",
-   "watch": "https://www.netflix.com/search?q=Parenthood",
-   "trailer": "https://www.youtube.com/results?search_query=Parenthood+trailer",
-   "service": "Netflix",
-   "rating": "",
-   "year": "",
-   "when": "",
-   "added": "2026-12-04",
-   "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "Silver Linings Playbook",
@@ -4295,7 +4146,7 @@
    "group": "",
    "kind": "Film",
    "source": "yours",
-   "note": "Watched, from your Netflix history.",
+   "note": "Two damaged people find each other through a dance competition. Bradley Cooper and Jennifer Lawrence.",
    "watch": "https://www.netflix.com/search?q=Silver%20Linings%20Playbook",
    "trailer": "https://www.youtube.com/results?search_query=Silver+Linings+Playbook+trailer",
    "service": "Netflix",
@@ -4306,7 +4157,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "Django Unchained",
@@ -4314,7 +4168,7 @@
    "group": "",
    "kind": "Film",
    "source": "yours",
-   "note": "Watched, from your Netflix history.",
+   "note": "A freed slave teams up with a bounty hunter to rescue his wife. Tarantino; graphic violence.",
    "watch": "https://www.netflix.com/search?q=Django%20Unchained",
    "trailer": "https://www.youtube.com/results?search_query=Django+Unchained+trailer",
    "service": "Netflix",
@@ -4325,7 +4179,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "The Irishman",
@@ -4333,7 +4190,7 @@
    "group": "",
    "kind": "Film",
    "source": "yours",
-   "note": "Watched, from your Netflix history.",
+   "note": "Martin Scorsese's epic about a mob hitman and the disappearance of Jimmy Hoffa.",
    "watch": "https://www.netflix.com/search?q=The%20Irishman",
    "trailer": "https://www.youtube.com/results?search_query=The+Irishman+trailer",
    "service": "Netflix",
@@ -4344,7 +4201,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "American Hustle",
@@ -4352,7 +4212,7 @@
    "group": "",
    "kind": "Film",
    "source": "yours",
-   "note": "Watched, from your Netflix history.",
+   "note": "A con man and his partner are forced to work for the FBI in a '70s sting.",
    "watch": "https://www.netflix.com/search?q=American%20Hustle",
    "trailer": "https://www.youtube.com/results?search_query=American+Hustle+trailer",
    "service": "Netflix",
@@ -4363,7 +4223,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "Murder Mystery",
@@ -4371,7 +4234,7 @@
    "group": "",
    "kind": "Film",
    "source": "yours",
-   "note": "Watched, from your Netflix history.",
+   "note": "A New York cop and his wife get caught up in a murder on a billionaire's yacht. Adam Sandler and Jennifer Aniston.",
    "watch": "https://www.netflix.com/search?q=Murder%20Mystery",
    "trailer": "https://www.youtube.com/results?search_query=Murder+Mystery+trailer",
    "service": "Netflix",
@@ -4382,7 +4245,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "Murder Mystery 2",
@@ -4390,7 +4256,7 @@
    "group": "",
    "kind": "Film",
    "source": "yours",
-   "note": "Watched, from your Netflix history.",
+   "note": "The Spitzes, now detectives, investigate a kidnapping at a lavish wedding.",
    "watch": "https://www.netflix.com/search?q=Murder%20Mystery%202",
    "trailer": "https://www.youtube.com/results?search_query=Murder+Mystery+2+trailer",
    "service": "Netflix",
@@ -4401,7 +4267,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "Red Notice",
@@ -4409,7 +4278,7 @@
    "group": "",
    "kind": "Film",
    "source": "yours",
-   "note": "Watched, from your Netflix history.",
+   "note": "An FBI profiler teams up with an art thief to catch an even bigger thief.",
    "watch": "https://www.netflix.com/search?q=Red%20Notice",
    "trailer": "https://www.youtube.com/results?search_query=Red+Notice+trailer",
    "service": "Netflix",
@@ -4420,7 +4289,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "Always Be My Maybe",
@@ -4428,7 +4300,7 @@
    "group": "",
    "kind": "Film",
    "source": "yours",
-   "note": "Watched, from your Netflix history.",
+   "note": "Childhood sweethearts reconnect 15 years later in San Francisco. Ali Wong and Randall Park.",
    "watch": "https://www.netflix.com/search?q=Always%20Be%20My%20Maybe",
    "trailer": "https://www.youtube.com/results?search_query=Always+Be+My+Maybe+trailer",
    "service": "Netflix",
@@ -4439,7 +4311,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "Lee Daniels' The Butler",
@@ -4447,7 +4322,7 @@
    "group": "",
    "kind": "Film",
    "source": "yours",
-   "note": "Watched, from your Netflix history.",
+   "note": "A White House butler serves eight presidents through the civil rights era.",
    "watch": "https://www.netflix.com/search?q=Lee%20Daniels%27%20The%20Butler",
    "trailer": "https://www.youtube.com/results?search_query=Lee+Daniels%27+The+Butler+trailer",
    "service": "Netflix",
@@ -4458,7 +4333,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "Dave Chappelle: Sticks & Stones",
@@ -4580,7 +4458,7 @@
    "group": "solo",
    "kind": "Stand-up special",
    "source": "yours",
-   "note": "You've seen it (you told me).",
+   "note": "Chappelle receives America's top comedy honor, with tributes from comedians and friends.",
    "watch": "https://www.justwatch.com/us/search?q=Dave+Chappelle%3A+The+Kennedy+Center+Mark+Twain+Prize",
    "trailer": "https://www.youtube.com/results?search_query=Dave+Chappelle%3A+The+Kennedy+Center+Mark+Twain+Prize+trailer",
    "service": "Where to watch",
@@ -4591,7 +4469,10 @@
    "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "Ocean's Eleven",
@@ -4599,7 +4480,7 @@
    "group": "heist",
    "kind": "Film",
    "source": "yours",
-   "note": "The kids are into it right now. Clooney, Pitt and a Vegas casino heist: smart and stylish, with very little bad stuff.",
+   "note": "Danny Ocean assembles a crew to rob three Las Vegas casinos in one night.",
    "watch": "https://www.justwatch.com/us/search?q=Ocean%27s+Eleven",
    "trailer": "https://www.youtube.com/results?search_query=Ocean%27s+Eleven+2001+official+trailer",
    "service": "Where to watch",
@@ -4607,10 +4488,13 @@
    "year": "2001",
    "when": "",
    "added": "2026-12-04",
-   "watched": false,
+   "watched": true,
    "rt_url": "https://www.rottentomatoes.com/m/oceans_eleven_2001",
    "tomatometer": "83",
-   "audience": "80"
+   "audience": "80",
+   "watched_by": [
+    "Family"
+   ]
   },
   {
    "title": "Ocean's Twelve",
@@ -4655,7 +4539,7 @@
    "section": "family",
    "group": "heist",
    "kind": "Film",
-   "source": "rec",
+   "source": "yours",
    "note": "A heist caper at heart: Paddington tracks down a stolen pop-up book. One of the best-reviewed family films ever.",
    "watch": "https://www.justwatch.com/us/search?q=Paddington+2",
    "trailer": "https://www.youtube.com/results?search_query=Paddington+2+2017+official+trailer",
@@ -4664,10 +4548,13 @@
    "year": "2017",
    "when": "",
    "added": "2026-12-04",
-   "watched": false,
+   "watched": true,
    "rt_url": "https://www.rottentomatoes.com/m/paddington_2",
    "tomatometer": "99",
-   "audience": "89"
+   "audience": "89",
+   "watched_by": [
+    "Liam"
+   ]
   },
   {
    "title": "The Italian Job",
@@ -5165,6 +5052,1219 @@
    "rt_url": "https://www.rottentomatoes.com/m/gabriel_iglesias_stadium_fluffy",
    "tomatometer": "",
    "audience": "67"
+  },
+  {
+   "title": "Steps",
+   "section": "family",
+   "group": "feelgood",
+   "kind": "Film",
+   "source": "yours",
+   "note": "A short dance-themed family film.",
+   "watch": "https://www.netflix.com/search?q=Steps",
+   "trailer": "https://www.youtube.com/results?search_query=Steps+trailer",
+   "service": "Netflix",
+   "rating": "",
+   "year": "",
+   "when": "",
+   "added": "2026-12-04",
+   "watched": true,
+   "watched_by": [
+    "Ella"
+   ],
+   "rt_url": "",
+   "tomatometer": "",
+   "audience": ""
+  },
+  {
+   "title": "Penguins of Madagascar: The Movie",
+   "section": "family",
+   "group": "all",
+   "kind": "Film",
+   "source": "yours",
+   "note": "Skipper, Kowalski, Rico and Private take on a villainous octopus.",
+   "watch": "https://www.netflix.com/search?q=Penguins%20of%20Madagascar%3A%20The%20Movie",
+   "trailer": "https://www.youtube.com/results?search_query=Penguins+of+Madagascar%3A+The+Movie+trailer",
+   "service": "Netflix",
+   "rating": "",
+   "year": "",
+   "when": "",
+   "added": "2026-12-04",
+   "watched": true,
+   "watched_by": [
+    "Ella",
+    "Liam"
+   ],
+   "rt_url": "",
+   "tomatometer": "",
+   "audience": ""
+  },
+  {
+   "title": "Despicable Me 2",
+   "section": "family",
+   "group": "feelgood",
+   "kind": "Film",
+   "source": "yours",
+   "note": "Gru is recruited by the Anti-Villain League to find a new supervillain.",
+   "watch": "https://www.netflix.com/search?q=Despicable%20Me%202",
+   "trailer": "https://www.youtube.com/results?search_query=Despicable+Me+2+trailer",
+   "service": "Netflix",
+   "rating": "",
+   "year": "",
+   "when": "",
+   "added": "2026-12-04",
+   "watched": true,
+   "watched_by": [
+    "Ella"
+   ],
+   "rt_url": "",
+   "tomatometer": "",
+   "audience": ""
+  },
+  {
+   "title": "Christmas on Mistletoe Farm",
+   "section": "holidays",
+   "group": "kids",
+   "kind": "Film",
+   "source": "yours",
+   "note": "A widowed dad and his kids inherit a farm and find holiday magic.",
+   "watch": "https://www.netflix.com/search?q=Christmas%20on%20Mistletoe%20Farm",
+   "trailer": "https://www.youtube.com/results?search_query=Christmas+on+Mistletoe+Farm+trailer",
+   "service": "Netflix",
+   "rating": "",
+   "year": "",
+   "when": "",
+   "added": "2026-12-04",
+   "watched": true,
+   "watched_by": [
+    "Ella"
+   ],
+   "rt_url": "",
+   "tomatometer": "",
+   "audience": ""
+  },
+  {
+   "title": "The Royal Treatment",
+   "section": "family",
+   "group": "all",
+   "kind": "Film",
+   "source": "yours",
+   "note": "A New York hairdresser ends up styling hair at a prince's royal wedding.",
+   "watch": "https://www.netflix.com/search?q=The%20Royal%20Treatment",
+   "trailer": "https://www.youtube.com/results?search_query=The+Royal+Treatment+trailer",
+   "service": "Netflix",
+   "rating": "",
+   "year": "",
+   "when": "",
+   "added": "2026-12-04",
+   "watched": true,
+   "watched_by": [
+    "Ella",
+    "Liam"
+   ],
+   "rt_url": "",
+   "tomatometer": "",
+   "audience": ""
+  },
+  {
+   "title": "The Garfield Movie",
+   "section": "family",
+   "group": "feelgood",
+   "kind": "Film",
+   "source": "yours",
+   "note": "Garfield's long-lost dad drags him into a heist.",
+   "watch": "https://www.netflix.com/search?q=The%20Garfield%20Movie",
+   "trailer": "https://www.youtube.com/results?search_query=The+Garfield+Movie+trailer",
+   "service": "Netflix",
+   "rating": "",
+   "year": "",
+   "when": "",
+   "added": "2026-12-04",
+   "watched": true,
+   "watched_by": [
+    "Ella"
+   ],
+   "rt_url": "",
+   "tomatometer": "",
+   "audience": ""
+  },
+  {
+   "title": "The Emoji Movie",
+   "section": "family",
+   "group": "feelgood",
+   "kind": "Film",
+   "source": "yours",
+   "note": "A multi-expression emoji sets out to become 'normal' inside a smartphone.",
+   "watch": "https://www.netflix.com/search?q=The%20Emoji%20Movie",
+   "trailer": "https://www.youtube.com/results?search_query=The+Emoji+Movie+trailer",
+   "service": "Netflix",
+   "rating": "",
+   "year": "",
+   "when": "",
+   "added": "2026-12-04",
+   "watched": true,
+   "watched_by": [
+    "Ella"
+   ],
+   "rt_url": "",
+   "tomatometer": "",
+   "audience": ""
+  },
+  {
+   "title": "True Spirit",
+   "section": "family",
+   "group": "feelgood",
+   "kind": "Film",
+   "source": "yours",
+   "note": "The true story of Jessica Watson, who sailed solo around the world at 16.",
+   "watch": "https://www.netflix.com/search?q=True%20Spirit",
+   "trailer": "https://www.youtube.com/results?search_query=True+Spirit+trailer",
+   "service": "Netflix",
+   "rating": "",
+   "year": "",
+   "when": "",
+   "added": "2026-12-04",
+   "watched": true,
+   "watched_by": [
+    "Ella"
+   ],
+   "rt_url": "",
+   "tomatometer": "",
+   "audience": ""
+  },
+  {
+   "title": "The Bad Guys: A Very Bad Holiday",
+   "section": "holidays",
+   "group": "kids",
+   "kind": "Film",
+   "source": "yours",
+   "note": "The Bad Guys try to save Christmas in a holiday special.",
+   "watch": "https://www.netflix.com/search?q=The%20Bad%20Guys%3A%20A%20Very%20Bad%20Holiday",
+   "trailer": "https://www.youtube.com/results?search_query=The+Bad+Guys%3A+A+Very+Bad+Holiday+trailer",
+   "service": "Netflix",
+   "rating": "",
+   "year": "",
+   "when": "",
+   "added": "2026-12-04",
+   "watched": true,
+   "watched_by": [
+    "Ella"
+   ],
+   "rt_url": "",
+   "tomatometer": "",
+   "audience": ""
+  },
+  {
+   "title": "Free Rein: The Twelve Neighs of Christmas",
+   "section": "holidays",
+   "group": "kids",
+   "kind": "Film",
+   "source": "yours",
+   "note": "Zoe and friends find holiday adventure at Bright Fields stables.",
+   "watch": "https://www.netflix.com/search?q=Free%20Rein%3A%20The%20Twelve%20Neighs%20of%20Christmas",
+   "trailer": "https://www.youtube.com/results?search_query=Free+Rein%3A+The+Twelve+Neighs+of+Christmas+trailer",
+   "service": "Netflix",
+   "rating": "",
+   "year": "",
+   "when": "",
+   "added": "2026-12-04",
+   "watched": true,
+   "watched_by": [
+    "Ella"
+   ],
+   "rt_url": "",
+   "tomatometer": "",
+   "audience": ""
+  },
+  {
+   "title": "Free Rein: Valentine's Day",
+   "section": "family",
+   "group": "feelgood",
+   "kind": "Film",
+   "source": "yours",
+   "note": "A Valentine's special from the horse-riding series Free Rein.",
+   "watch": "https://www.netflix.com/search?q=Free%20Rein%3A%20Valentine%27s%20Day",
+   "trailer": "https://www.youtube.com/results?search_query=Free+Rein%3A+Valentine%27s+Day+trailer",
+   "service": "Netflix",
+   "rating": "",
+   "year": "",
+   "when": "",
+   "added": "2026-12-04",
+   "watched": true,
+   "watched_by": [
+    "Ella"
+   ],
+   "rt_url": "",
+   "tomatometer": "",
+   "audience": ""
+  },
+  {
+   "title": "A 2nd Chance",
+   "section": "family",
+   "group": "feelgood",
+   "kind": "Film",
+   "source": "yours",
+   "note": "A young gymnast gets a second shot at her dream.",
+   "watch": "https://www.netflix.com/search?q=A%202nd%20Chance",
+   "trailer": "https://www.youtube.com/results?search_query=A+2nd+Chance+trailer",
+   "service": "Netflix",
+   "rating": "",
+   "year": "",
+   "when": "",
+   "added": "2026-12-04",
+   "watched": true,
+   "watched_by": [
+    "Ella"
+   ],
+   "rt_url": "",
+   "tomatometer": "",
+   "audience": ""
+  },
+  {
+   "title": "Minions",
+   "section": "family",
+   "group": "feelgood",
+   "kind": "Film",
+   "source": "yours",
+   "note": "The Minions search for a new evil master and find Scarlet Overkill.",
+   "watch": "https://www.netflix.com/search?q=Minions",
+   "trailer": "https://www.youtube.com/results?search_query=Minions+trailer",
+   "service": "Netflix",
+   "rating": "",
+   "year": "",
+   "when": "",
+   "added": "2026-12-04",
+   "watched": true,
+   "watched_by": [
+    "Ella"
+   ],
+   "rt_url": "",
+   "tomatometer": "",
+   "audience": ""
+  },
+  {
+   "title": "GO! The Unforgettable Party",
+   "section": "family",
+   "group": "feelgood",
+   "kind": "Film",
+   "source": "yours",
+   "note": "Mia and friends throw a party that becomes unforgettable.",
+   "watch": "https://www.netflix.com/search?q=GO%21%20The%20Unforgettable%20Party",
+   "trailer": "https://www.youtube.com/results?search_query=GO%21+The+Unforgettable+Party+trailer",
+   "service": "Netflix",
+   "rating": "",
+   "year": "",
+   "when": "",
+   "added": "2026-12-04",
+   "watched": true,
+   "watched_by": [
+    "Ella"
+   ],
+   "rt_url": "",
+   "tomatometer": "",
+   "audience": ""
+  },
+  {
+   "title": "Slumberland",
+   "section": "family",
+   "group": "feelgood",
+   "kind": "Film",
+   "source": "yours",
+   "note": "A girl journeys into a dream world with an outlaw (Jason Momoa) to find her father.",
+   "watch": "https://www.netflix.com/search?q=Slumberland",
+   "trailer": "https://www.youtube.com/results?search_query=Slumberland+trailer",
+   "service": "Netflix",
+   "rating": "",
+   "year": "",
+   "when": "",
+   "added": "2026-12-04",
+   "watched": true,
+   "watched_by": [
+    "Ella"
+   ],
+   "rt_url": "",
+   "tomatometer": "",
+   "audience": ""
+  },
+  {
+   "title": "Think Like a Dog",
+   "section": "family",
+   "group": "feelgood",
+   "kind": "Film",
+   "source": "yours",
+   "note": "A young tech genius's experiment lets him read his dog's mind.",
+   "watch": "https://www.netflix.com/search?q=Think%20Like%20a%20Dog",
+   "trailer": "https://www.youtube.com/results?search_query=Think+Like+a+Dog+trailer",
+   "service": "Netflix",
+   "rating": "",
+   "year": "",
+   "when": "",
+   "added": "2026-12-04",
+   "watched": true,
+   "watched_by": [
+    "Ella"
+   ],
+   "rt_url": "",
+   "tomatometer": "",
+   "audience": ""
+  },
+  {
+   "title": "Barbie & Chelsea: The Lost Birthday",
+   "section": "family",
+   "group": "feelgood",
+   "kind": "Film",
+   "source": "yours",
+   "note": "Barbie and Chelsea race to find Chelsea's missing birthday on a tropical island.",
+   "watch": "https://www.netflix.com/search?q=Barbie%20%26%20Chelsea%3A%20The%20Lost%20Birthday",
+   "trailer": "https://www.youtube.com/results?search_query=Barbie+%26+Chelsea%3A+The+Lost+Birthday+trailer",
+   "service": "Netflix",
+   "rating": "",
+   "year": "",
+   "when": "",
+   "added": "2026-12-04",
+   "watched": true,
+   "watched_by": [
+    "Ella"
+   ],
+   "rt_url": "",
+   "tomatometer": "",
+   "audience": ""
+  },
+  {
+   "title": "Barbie: Skipper and the Big Babysitting Adventure",
+   "section": "family",
+   "group": "feelgood",
+   "kind": "Film",
+   "source": "yours",
+   "note": "Skipper's babysitting job turns into a wild adventure.",
+   "watch": "https://www.netflix.com/search?q=Barbie%3A%20Skipper%20and%20the%20Big%20Babysitting%20Adventure",
+   "trailer": "https://www.youtube.com/results?search_query=Barbie%3A+Skipper+and+the+Big+Babysitting+Adventure+trailer",
+   "service": "Netflix",
+   "rating": "",
+   "year": "",
+   "when": "",
+   "added": "2026-12-04",
+   "watched": true,
+   "watched_by": [
+    "Ella"
+   ],
+   "rt_url": "",
+   "tomatometer": "",
+   "audience": ""
+  },
+  {
+   "title": "Barbie Mermaid Power",
+   "section": "family",
+   "group": "feelgood",
+   "kind": "Film",
+   "source": "yours",
+   "note": "Barbie and her sisters dive into an underwater mermaid adventure.",
+   "watch": "https://www.netflix.com/search?q=Barbie%20Mermaid%20Power",
+   "trailer": "https://www.youtube.com/results?search_query=Barbie+Mermaid+Power+trailer",
+   "service": "Netflix",
+   "rating": "",
+   "year": "",
+   "when": "",
+   "added": "2026-12-04",
+   "watched": true,
+   "watched_by": [
+    "Ella"
+   ],
+   "rt_url": "",
+   "tomatometer": "",
+   "audience": ""
+  },
+  {
+   "title": "Barbie Epic Road Trip",
+   "section": "family",
+   "group": "feelgood",
+   "kind": "Film",
+   "source": "yours",
+   "note": "Barbie and friends set off on a road trip full of surprises.",
+   "watch": "https://www.netflix.com/search?q=Barbie%20Epic%20Road%20Trip",
+   "trailer": "https://www.youtube.com/results?search_query=Barbie+Epic+Road+Trip+trailer",
+   "service": "Netflix",
+   "rating": "",
+   "year": "",
+   "when": "",
+   "added": "2026-12-04",
+   "watched": true,
+   "watched_by": [
+    "Ella"
+   ],
+   "rt_url": "",
+   "tomatometer": "",
+   "audience": ""
+  },
+  {
+   "title": "Jessica Darling's It List",
+   "section": "family",
+   "group": "feelgood",
+   "kind": "Film",
+   "source": "yours",
+   "note": "A girl entering high school follows her sister's list to become popular.",
+   "watch": "https://www.netflix.com/search?q=Jessica%20Darling%27s%20It%20List",
+   "trailer": "https://www.youtube.com/results?search_query=Jessica+Darling%27s+It+List+trailer",
+   "service": "Netflix",
+   "rating": "",
+   "year": "",
+   "when": "",
+   "added": "2026-12-04",
+   "watched": true,
+   "watched_by": [
+    "Ella"
+   ],
+   "rt_url": "",
+   "tomatometer": "",
+   "audience": ""
+  },
+  {
+   "title": "The Claus Family 2",
+   "section": "holidays",
+   "group": "kids",
+   "kind": "Film",
+   "source": "yours",
+   "note": "The Claus family returns to save Christmas again.",
+   "watch": "https://www.netflix.com/search?q=The%20Claus%20Family%202",
+   "trailer": "https://www.youtube.com/results?search_query=The+Claus+Family+2+trailer",
+   "service": "Netflix",
+   "rating": "",
+   "year": "",
+   "when": "",
+   "added": "2026-12-04",
+   "watched": true,
+   "watched_by": [
+    "Ella"
+   ],
+   "rt_url": "",
+   "tomatometer": "",
+   "audience": ""
+  },
+  {
+   "title": "The Christmas Chronicles: Part Two",
+   "section": "holidays",
+   "group": "kids",
+   "kind": "Film",
+   "source": "yours",
+   "note": "Kate Pierce teams up with Santa and Mrs. Claus to stop a villain from ruining Christmas.",
+   "watch": "https://www.netflix.com/search?q=The%20Christmas%20Chronicles%3A%20Part%20Two",
+   "trailer": "https://www.youtube.com/results?search_query=The+Christmas+Chronicles%3A+Part+Two+trailer",
+   "service": "Netflix",
+   "rating": "",
+   "year": "",
+   "when": "",
+   "added": "2026-12-04",
+   "watched": true,
+   "watched_by": [
+    "Ella"
+   ],
+   "rt_url": "",
+   "tomatometer": "",
+   "audience": ""
+  },
+  {
+   "title": "Elf Pets: Santa’s St. Bernards Save Christmas",
+   "section": "holidays",
+   "group": "kids",
+   "kind": "Film",
+   "source": "yours",
+   "note": "Santa's St. Bernard pups help save Christmas.",
+   "watch": "https://www.netflix.com/search?q=Elf%20Pets%3A%20Santa%E2%80%99s%20St.%20Bernards%20Save%20Christmas",
+   "trailer": "https://www.youtube.com/results?search_query=Elf+Pets%3A+Santa%E2%80%99s+St.+Bernards+Save+Christmas+trailer",
+   "service": "Netflix",
+   "rating": "",
+   "year": "",
+   "when": "",
+   "added": "2026-12-04",
+   "watched": true,
+   "watched_by": [
+    "Ella"
+   ],
+   "rt_url": "",
+   "tomatometer": "",
+   "audience": ""
+  },
+  {
+   "title": "Dance Dreams: Hot Chocolate Nutcracker",
+   "section": "holidays",
+   "group": "kids",
+   "kind": "Film",
+   "source": "yours",
+   "note": "Behind the scenes of Debbie Allen's annual Hot Chocolate Nutcracker.",
+   "watch": "https://www.netflix.com/search?q=Dance%20Dreams%3A%20Hot%20Chocolate%20Nutcracker",
+   "trailer": "https://www.youtube.com/results?search_query=Dance+Dreams%3A+Hot+Chocolate+Nutcracker+trailer",
+   "service": "Netflix",
+   "rating": "",
+   "year": "",
+   "when": "",
+   "added": "2026-12-04",
+   "watched": true,
+   "watched_by": [
+    "Ella"
+   ],
+   "rt_url": "",
+   "tomatometer": "",
+   "audience": ""
+  },
+  {
+   "title": "Home Team",
+   "section": "family",
+   "group": "all",
+   "kind": "Film",
+   "source": "yours",
+   "note": "Kevin James as the real-life NFL coach who coached his son's sixth-grade football team.",
+   "watch": "https://www.netflix.com/search?q=Home%20Team",
+   "trailer": "https://www.youtube.com/results?search_query=Home+Team+trailer",
+   "service": "Netflix",
+   "rating": "",
+   "year": "",
+   "when": "",
+   "added": "2026-12-04",
+   "watched": true,
+   "watched_by": [
+    "Ella",
+    "Liam"
+   ],
+   "rt_url": "",
+   "tomatometer": "",
+   "audience": ""
+  },
+  {
+   "title": "Project Mc²: Happy Birthday to You!",
+   "section": "family",
+   "group": "feelgood",
+   "kind": "Film",
+   "source": "yours",
+   "note": "The Project Mc² girls throw a science-powered birthday celebration.",
+   "watch": "https://www.netflix.com/search?q=Project%20Mc%C2%B2%3A%20Happy%20Birthday%20to%20You%21",
+   "trailer": "https://www.youtube.com/results?search_query=Project+Mc%C2%B2%3A+Happy+Birthday+to+You%21+trailer",
+   "service": "Netflix",
+   "rating": "",
+   "year": "",
+   "when": "",
+   "added": "2026-12-04",
+   "watched": true,
+   "watched_by": [
+    "Ella"
+   ],
+   "rt_url": "",
+   "tomatometer": "",
+   "audience": ""
+  },
+  {
+   "title": "Jinxed",
+   "section": "family",
+   "group": "feelgood",
+   "kind": "Film",
+   "source": "yours",
+   "note": "A teen with terrible luck finds out it's a family curse.",
+   "watch": "https://www.netflix.com/search?q=Jinxed",
+   "trailer": "https://www.youtube.com/results?search_query=Jinxed+trailer",
+   "service": "Netflix",
+   "rating": "",
+   "year": "",
+   "when": "",
+   "added": "2026-12-04",
+   "watched": true,
+   "watched_by": [
+    "Ella"
+   ],
+   "rt_url": "",
+   "tomatometer": "",
+   "audience": ""
+  },
+  {
+   "title": "Big Time Movie",
+   "section": "family",
+   "group": "feelgood",
+   "kind": "Film",
+   "source": "yours",
+   "note": "The Big Time Rush boys get caught up in a spy mission in London.",
+   "watch": "https://www.netflix.com/search?q=Big%20Time%20Movie",
+   "trailer": "https://www.youtube.com/results?search_query=Big+Time+Movie+trailer",
+   "service": "Netflix",
+   "rating": "",
+   "year": "",
+   "when": "",
+   "added": "2026-12-04",
+   "watched": true,
+   "watched_by": [
+    "Ella"
+   ],
+   "rt_url": "",
+   "tomatometer": "",
+   "audience": ""
+  },
+  {
+   "title": "Dog Gone",
+   "section": "family",
+   "group": "feelgood",
+   "kind": "Film",
+   "source": "yours",
+   "note": "A father and son search the Appalachian Trail for their lost dog.",
+   "watch": "https://www.netflix.com/search?q=Dog%20Gone",
+   "trailer": "https://www.youtube.com/results?search_query=Dog+Gone+trailer",
+   "service": "Netflix",
+   "rating": "",
+   "year": "",
+   "when": "",
+   "added": "2026-12-04",
+   "watched": true,
+   "watched_by": [
+    "Ella"
+   ],
+   "rt_url": "",
+   "tomatometer": "",
+   "audience": ""
+  },
+  {
+   "title": "Airplane Mode",
+   "section": "family",
+   "group": "feelgood",
+   "kind": "Film",
+   "source": "yours",
+   "note": "Social media influencers stuck on a plane try to stay relevant.",
+   "watch": "https://www.netflix.com/search?q=Airplane%20Mode",
+   "trailer": "https://www.youtube.com/results?search_query=Airplane+Mode+trailer",
+   "service": "Netflix",
+   "rating": "",
+   "year": "",
+   "when": "",
+   "added": "2026-12-04",
+   "watched": true,
+   "watched_by": [
+    "Ella"
+   ],
+   "rt_url": "",
+   "tomatometer": "",
+   "audience": ""
+  },
+  {
+   "title": "Back of the Net",
+   "section": "family",
+   "group": "feelgood",
+   "kind": "Film",
+   "source": "yours",
+   "note": "An American teen accidentally ends up at a soccer academy in Australia.",
+   "watch": "https://www.netflix.com/search?q=Back%20of%20the%20Net",
+   "trailer": "https://www.youtube.com/results?search_query=Back+of+the+Net+trailer",
+   "service": "Netflix",
+   "rating": "",
+   "year": "",
+   "when": "",
+   "added": "2026-12-04",
+   "watched": true,
+   "watched_by": [
+    "Ella"
+   ],
+   "rt_url": "",
+   "tomatometer": "",
+   "audience": ""
+  },
+  {
+   "title": "Zookeeper",
+   "section": "family",
+   "group": "feelgood",
+   "kind": "Film",
+   "source": "yours",
+   "note": "A zookeeper's animals reveal they can talk and give him dating advice.",
+   "watch": "https://www.netflix.com/search?q=Zookeeper",
+   "trailer": "https://www.youtube.com/results?search_query=Zookeeper+trailer",
+   "service": "Netflix",
+   "rating": "",
+   "year": "",
+   "when": "",
+   "added": "2026-12-04",
+   "watched": true,
+   "watched_by": [
+    "Ella"
+   ],
+   "rt_url": "",
+   "tomatometer": "",
+   "audience": ""
+  },
+  {
+   "title": "100 Things to do Before High School",
+   "section": "family",
+   "group": "feelgood",
+   "kind": "Film",
+   "source": "yours",
+   "note": "Three friends make a bucket list before starting high school.",
+   "watch": "https://www.netflix.com/search?q=100%20Things%20to%20do%20Before%20High%20School",
+   "trailer": "https://www.youtube.com/results?search_query=100+Things+to+do+Before+High+School+trailer",
+   "service": "Netflix",
+   "rating": "",
+   "year": "",
+   "when": "",
+   "added": "2026-12-04",
+   "watched": true,
+   "watched_by": [
+    "Ella"
+   ],
+   "rt_url": "",
+   "tomatometer": "",
+   "audience": ""
+  },
+  {
+   "title": "Feel the Beat",
+   "section": "family",
+   "group": "feelgood",
+   "kind": "Film",
+   "source": "yours",
+   "note": "A failed Broadway dancer coaches a group of small-town misfit kids.",
+   "watch": "https://www.netflix.com/search?q=Feel%20the%20Beat",
+   "trailer": "https://www.youtube.com/results?search_query=Feel+the+Beat+trailer",
+   "service": "Netflix",
+   "rating": "",
+   "year": "",
+   "when": "",
+   "added": "2026-12-04",
+   "watched": true,
+   "watched_by": [
+    "Ella"
+   ],
+   "rt_url": "",
+   "tomatometer": "",
+   "audience": ""
+  },
+  {
+   "title": "Shark Tale",
+   "section": "family",
+   "group": "feelgood",
+   "kind": "Film",
+   "source": "yours",
+   "note": "A fast-talking fish takes credit for a shark's death and becomes a hero.",
+   "watch": "https://www.netflix.com/search?q=Shark%20Tale",
+   "trailer": "https://www.youtube.com/results?search_query=Shark+Tale+trailer",
+   "service": "Netflix",
+   "rating": "",
+   "year": "",
+   "when": "",
+   "added": "2026-12-04",
+   "watched": true,
+   "watched_by": [
+    "Ella"
+   ],
+   "rt_url": "",
+   "tomatometer": "",
+   "audience": ""
+  },
+  {
+   "title": "Nanny McPhee",
+   "section": "family",
+   "group": "feelgood",
+   "kind": "Film",
+   "source": "yours",
+   "note": "A mysterious nanny tames seven very naughty children.",
+   "watch": "https://www.netflix.com/search?q=Nanny%20McPhee",
+   "trailer": "https://www.youtube.com/results?search_query=Nanny+McPhee+trailer",
+   "service": "Netflix",
+   "rating": "",
+   "year": "",
+   "when": "",
+   "added": "2026-12-04",
+   "watched": true,
+   "watched_by": [
+    "Ella"
+   ],
+   "rt_url": "",
+   "tomatometer": "",
+   "audience": ""
+  },
+  {
+   "title": "Pets United",
+   "section": "family",
+   "group": "feelgood",
+   "kind": "Film",
+   "source": "yours",
+   "note": "Pets team up to save their city from a robot takeover.",
+   "watch": "https://www.netflix.com/search?q=Pets%20United",
+   "trailer": "https://www.youtube.com/results?search_query=Pets+United+trailer",
+   "service": "Netflix",
+   "rating": "",
+   "year": "",
+   "when": "",
+   "added": "2026-12-04",
+   "watched": true,
+   "watched_by": [
+    "Ella"
+   ],
+   "rt_url": "",
+   "tomatometer": "",
+   "audience": ""
+  },
+  {
+   "title": "Ivy + Bean: The Ghost That Had to Go",
+   "section": "family",
+   "group": "feelgood",
+   "kind": "Film",
+   "source": "yours",
+   "note": "Best friends Ivy and Bean investigate a ghost haunting the school bathroom.",
+   "watch": "https://www.netflix.com/search?q=Ivy%20%2B%20Bean%3A%20The%20Ghost%20That%20Had%20to%20Go",
+   "trailer": "https://www.youtube.com/results?search_query=Ivy+%2B+Bean%3A+The+Ghost+That+Had+to+Go+trailer",
+   "service": "Netflix",
+   "rating": "",
+   "year": "",
+   "when": "",
+   "added": "2026-12-04",
+   "watched": true,
+   "watched_by": [
+    "Ella"
+   ],
+   "rt_url": "",
+   "tomatometer": "",
+   "audience": ""
+  },
+  {
+   "title": "The Water Man",
+   "section": "family",
+   "group": "feelgood",
+   "kind": "Film",
+   "source": "yours",
+   "note": "A boy searches for a mythical figure who might save his sick mother.",
+   "watch": "https://www.netflix.com/search?q=The%20Water%20Man",
+   "trailer": "https://www.youtube.com/results?search_query=The+Water+Man+trailer",
+   "service": "Netflix",
+   "rating": "",
+   "year": "",
+   "when": "",
+   "added": "2026-12-04",
+   "watched": true,
+   "watched_by": [
+    "Ella"
+   ],
+   "rt_url": "",
+   "tomatometer": "",
+   "audience": ""
+  },
+  {
+   "title": "The Parent Trap",
+   "section": "family",
+   "group": "feelgood",
+   "kind": "Film",
+   "source": "yours",
+   "note": "Identical twins separated at birth meet at summer camp and swap places to reunite their parents.",
+   "watch": "https://www.disneyplus.com/search?q=The%20Parent%20Trap",
+   "trailer": "https://www.youtube.com/results?search_query=The+Parent+Trap+trailer",
+   "service": "Disney+",
+   "rating": "",
+   "year": "",
+   "when": "",
+   "added": "2026-12-04",
+   "watched": true,
+   "watched_by": [
+    "Ella"
+   ],
+   "rt_url": "",
+   "tomatometer": "",
+   "audience": ""
+  },
+  {
+   "title": "Encanto",
+   "section": "family",
+   "group": "feelgood",
+   "kind": "Film",
+   "source": "yours",
+   "note": "Mirabel, the only member of her magical family without a gift, may be the one to save them.",
+   "watch": "https://www.disneyplus.com/search?q=Encanto",
+   "trailer": "https://www.youtube.com/results?search_query=Encanto+trailer",
+   "service": "Disney+",
+   "rating": "",
+   "year": "",
+   "when": "",
+   "added": "2026-12-04",
+   "watched": true,
+   "watched_by": [
+    "Ella"
+   ],
+   "rt_url": "",
+   "tomatometer": "",
+   "audience": ""
+  },
+  {
+   "title": "Paddington",
+   "section": "family",
+   "group": "son",
+   "kind": "Film",
+   "source": "yours",
+   "note": "A polite bear from Peru arrives in London looking for a home.",
+   "watch": "https://www.netflix.com/search?q=Paddington",
+   "trailer": "https://www.youtube.com/results?search_query=Paddington+trailer",
+   "service": "Netflix",
+   "rating": "",
+   "year": "",
+   "when": "",
+   "added": "2026-12-04",
+   "watched": true,
+   "watched_by": [
+    "Liam"
+   ],
+   "rt_url": "",
+   "tomatometer": "",
+   "audience": ""
+  },
+  {
+   "title": "KPop Demon Hunters",
+   "section": "family",
+   "group": "son",
+   "kind": "Film",
+   "source": "yours",
+   "note": "A K-pop girl group secretly fights demons with their music.",
+   "watch": "https://www.netflix.com/search?q=KPop%20Demon%20Hunters",
+   "trailer": "https://www.youtube.com/results?search_query=KPop+Demon+Hunters+trailer",
+   "service": "Netflix",
+   "rating": "",
+   "year": "",
+   "when": "",
+   "added": "2026-12-04",
+   "watched": true,
+   "watched_by": [
+    "Liam"
+   ],
+   "rt_url": "",
+   "tomatometer": "",
+   "audience": ""
+  },
+  {
+   "title": "The Lego Movie",
+   "section": "family",
+   "group": "son",
+   "kind": "Film",
+   "source": "yours",
+   "note": "An ordinary Lego figure is mistaken for the hero who can save the universe.",
+   "watch": "https://www.netflix.com/search?q=The%20Lego%20Movie",
+   "trailer": "https://www.youtube.com/results?search_query=The+Lego+Movie+trailer",
+   "service": "Netflix",
+   "rating": "",
+   "year": "",
+   "when": "",
+   "added": "2026-12-04",
+   "watched": true,
+   "watched_by": [
+    "Liam"
+   ],
+   "rt_url": "",
+   "tomatometer": "",
+   "audience": ""
+  },
+  {
+   "title": "Annie",
+   "section": "family",
+   "group": "son",
+   "kind": "Film",
+   "source": "yours",
+   "note": "A modern take on the orphan Annie, taken in by a New York mogul.",
+   "watch": "https://www.netflix.com/search?q=Annie",
+   "trailer": "https://www.youtube.com/results?search_query=Annie+trailer",
+   "service": "Netflix",
+   "rating": "",
+   "year": "",
+   "when": "",
+   "added": "2026-12-04",
+   "watched": true,
+   "watched_by": [
+    "Liam"
+   ],
+   "rt_url": "",
+   "tomatometer": "",
+   "audience": ""
+  },
+  {
+   "title": "DJ Cinderella",
+   "section": "family",
+   "group": "son",
+   "kind": "Film",
+   "source": "yours",
+   "note": "A modern Cinderella story with a DJ twist.",
+   "watch": "https://www.netflix.com/search?q=DJ%20Cinderella",
+   "trailer": "https://www.youtube.com/results?search_query=DJ+Cinderella+trailer",
+   "service": "Netflix",
+   "rating": "",
+   "year": "",
+   "when": "",
+   "added": "2026-12-04",
+   "watched": true,
+   "watched_by": [
+    "Liam"
+   ],
+   "rt_url": "",
+   "tomatometer": "",
+   "audience": ""
+  },
+  {
+   "title": "We Can Be Heroes",
+   "section": "family",
+   "group": "son",
+   "kind": "Film",
+   "source": "yours",
+   "note": "Kids of superheroes band together to save their parents.",
+   "watch": "https://www.netflix.com/search?q=We%20Can%20Be%20Heroes",
+   "trailer": "https://www.youtube.com/results?search_query=We+Can+Be+Heroes+trailer",
+   "service": "Netflix",
+   "rating": "",
+   "year": "",
+   "when": "",
+   "added": "2026-12-04",
+   "watched": true,
+   "watched_by": [
+    "Liam"
+   ],
+   "rt_url": "",
+   "tomatometer": "",
+   "audience": ""
+  },
+  {
+   "title": "Kung Fu Panda 4",
+   "section": "family",
+   "group": "son",
+   "kind": "Film",
+   "source": "yours",
+   "note": "Po must train a new Dragon Warrior while facing a shape-shifting sorceress.",
+   "watch": "https://www.netflix.com/search?q=Kung%20Fu%20Panda%204",
+   "trailer": "https://www.youtube.com/results?search_query=Kung+Fu+Panda+4+trailer",
+   "service": "Netflix",
+   "rating": "",
+   "year": "",
+   "when": "",
+   "added": "2026-12-04",
+   "watched": true,
+   "watched_by": [
+    "Liam"
+   ],
+   "rt_url": "",
+   "tomatometer": "",
+   "audience": ""
+  },
+  {
+   "title": "13: The Musical",
+   "section": "family",
+   "group": "son",
+   "kind": "Film",
+   "source": "yours",
+   "note": "A boy moves from New York to small-town Indiana and tries to throw the best bar mitzvah ever.",
+   "watch": "https://www.netflix.com/search?q=13%3A%20The%20Musical",
+   "trailer": "https://www.youtube.com/results?search_query=13%3A+The+Musical+trailer",
+   "service": "Netflix",
+   "rating": "",
+   "year": "",
+   "when": "",
+   "added": "2026-12-04",
+   "watched": true,
+   "watched_by": [
+    "Liam"
+   ],
+   "rt_url": "",
+   "tomatometer": "",
+   "audience": ""
+  },
+  {
+   "title": "Tall Girl 2",
+   "section": "family",
+   "group": "son",
+   "kind": "Film",
+   "source": "yours",
+   "note": "Jodi's newfound popularity brings new challenges.",
+   "watch": "https://www.netflix.com/search?q=Tall%20Girl%202",
+   "trailer": "https://www.youtube.com/results?search_query=Tall+Girl+2+trailer",
+   "service": "Netflix",
+   "rating": "",
+   "year": "",
+   "when": "",
+   "added": "2026-12-04",
+   "watched": true,
+   "watched_by": [
+    "Liam"
+   ],
+   "rt_url": "",
+   "tomatometer": "",
+   "audience": ""
+  },
+  {
+   "title": "Tall Girl",
+   "section": "family",
+   "group": "son",
+   "kind": "Film",
+   "source": "yours",
+   "note": "The tallest girl in her high school learns to stand tall.",
+   "watch": "https://www.netflix.com/search?q=Tall%20Girl",
+   "trailer": "https://www.youtube.com/results?search_query=Tall+Girl+trailer",
+   "service": "Netflix",
+   "rating": "",
+   "year": "",
+   "when": "",
+   "added": "2026-12-04",
+   "watched": true,
+   "watched_by": [
+    "Liam"
+   ],
+   "rt_url": "",
+   "tomatometer": "",
+   "audience": ""
+  },
+  {
+   "title": "The Super Mario Bros. Movie",
+   "section": "family",
+   "group": "son",
+   "kind": "Film",
+   "source": "yours",
+   "note": "Brooklyn plumbers Mario and Luigi are pulled into the Mushroom Kingdom.",
+   "watch": "https://www.netflix.com/search?q=The%20Super%20Mario%20Bros.%20Movie",
+   "trailer": "https://www.youtube.com/results?search_query=The+Super+Mario+Bros.+Movie+trailer",
+   "service": "Netflix",
+   "rating": "",
+   "year": "",
+   "when": "",
+   "added": "2026-12-04",
+   "watched": true,
+   "watched_by": [
+    "Liam"
+   ],
+   "rt_url": "",
+   "tomatometer": "",
+   "audience": ""
+  },
+  {
+   "title": "Horizon",
+   "section": "family",
+   "group": "son",
+   "kind": "Film",
+   "source": "yours",
+   "note": "A film from Liam's Netflix history.",
+   "watch": "https://www.netflix.com/search?q=Horizon",
+   "trailer": "https://www.youtube.com/results?search_query=Horizon+trailer",
+   "service": "Netflix",
+   "rating": "",
+   "year": "",
+   "when": "",
+   "added": "2026-12-04",
+   "watched": true,
+   "watched_by": [
+    "Liam"
+   ],
+   "rt_url": "",
+   "tomatometer": "",
+   "audience": ""
+  },
+  {
+   "title": "Spy Kids: All the Time in the World",
+   "section": "family",
+   "group": "son",
+   "kind": "Film",
+   "source": "yours",
+   "note": "Stepsiblings join their stepmom, a retired spy, to stop a villain who's speeding up time.",
+   "watch": "https://www.netflix.com/search?q=Spy%20Kids%3A%20All%20the%20Time%20in%20the%20World",
+   "trailer": "https://www.youtube.com/results?search_query=Spy+Kids%3A+All+the+Time+in+the+World+trailer",
+   "service": "Netflix",
+   "rating": "",
+   "year": "",
+   "when": "",
+   "added": "2026-12-04",
+   "watched": true,
+   "watched_by": [
+    "Liam"
+   ],
+   "rt_url": "",
+   "tomatometer": "",
+   "audience": ""
   }
  ],
  "queue": []
