@@ -123,6 +123,7 @@
   .navsep{width:1px;background:var(--rule);margin:0 .2rem;flex:none}
   .yours-h{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-text);font-weight:600;margin:.4rem 0 .5rem}
   .ybar{height:4px;background:#eee;border-radius:3px;margin-top:.35rem;overflow:hidden;max-width:260px}.ybar span{display:block;height:100%;background:#c00}
+  .card{position:relative}.star{position:absolute;top:.55rem;right:.6rem;border:0;background:none;font-size:1.35rem;line-height:1;cursor:pointer;color:#b9a26a;padding:.1rem}.star.on{color:#d4a017}.fv{color:#d4a017}.mini.favb{color:#8a6d12}
   .segbar{display:inline-flex;flex-wrap:wrap;gap:0;border:1px solid var(--rule);border-radius:10px;overflow:hidden;margin:.3rem 0 1rem;background:#fff}
   .seg{font:inherit;font-size:.85rem;font-weight:600;padding:.5rem 1rem;border:0;border-right:1px solid var(--rule);background:#fff;color:var(--ink-soft);cursor:pointer}
   .seg:last-child{border-right:0}
@@ -248,7 +249,7 @@
             watch: jw(t.title), trailer: source==='reference' ? '' : t.trailer, service:'Where to watch', rating:'', year:t.year||'', when:'', added:new Date().toISOString().slice(0,10), watched:false, rt_url:'', tomatometer:'', audience:'', from_list:list.name};
   }
   function act(kind, title, listIdx, rowIdx){
-    const verbs = {relist:'put '+title+' back on your list', qadd:'queued '+title, qremove:'removed '+title+' from the queue', qup:'moved '+title+' up', qdown:'moved '+title+' down', promote:'promoted '+title, save:'saved '+title+' for reference', watched:'marked '+title+' watched', unwatched:'marked '+title+' not watched', back:'moved '+title+' back to recommendations'};
+    const verbs = {relist:'put '+title+' back on your list', qadd:'queued '+title, qremove:'removed '+title+' from the queue', qup:'moved '+title+' up', qdown:'moved '+title+' down', promote:'promoted '+title, save:'saved '+title+' for reference', watched:'marked '+title+' watched', unwatched:'marked '+title+' not watched', back:'moved '+title+' back to recommendations', fav:'updated favorite: '+title};
     return save(data => {
       let it = findIt(data, title);
       if (!it && listIdx!=null){ const l=data.lists[listIdx]; it = newItem(l.titles[rowIdx], l, 'promoted'); data.items.push(it); }
@@ -258,6 +259,7 @@
       if (kind==='watched') it.watched=true;
       if (kind==='unwatched') it.watched=false;
       if (kind==='back'){ it.source='rec'; }
+      if (kind==='fav'){ it.fav=!it.fav; }
       const relist = () => { if (isRef(it)){ it.source='yours'; it.section=it.prev_section||it.section; it.group=it.prev_group||''; } else if (!approved(it)) it.source='promoted'; if (it.watched){ it.watched=false; it.seen_by_me=true; } };
       if (kind==='relist') relist();
       if (kind==='qadd') relist();
@@ -289,7 +291,8 @@
         ${it.source==='promoted'?`<button class="mini" data-act="back" data-t="${T}" title="Move back to Recommendations">↩</button>`:''}`;
     else btns = `<button class="mini promote" data-act="promote" data-t="${T}">＋ Add to our list</button>${qb}
         <button class="mini save" data-act="save" data-t="${T}">✓ Already seen</button>`;
-    return `<article class="${cls}">
+    const star = (approved(it)||isRef(it)) ? `<button class="star ${it.fav?'on':''}" data-act="fav" data-t="${T}" title="${it.fav?'Favorite. Tap to unstar':'Star as a favorite'}">${it.fav?'★':'☆'}</button>` : '';
+    return `<article class="${cls}">${star}
       <div class="tags"><span class="tag ${it.source}">${label[it.source]||''}</span>${it.seen_by_me&&!it.watched?'<span class="tag seenme">You\'ve seen it</span>':''}${approved(it)&&it.watched?`<span class="tag seenme">Watched${(it.watched_by||[]).length?' · '+esc(it.watched_by.join(', ')):''}</span>`:''}${it.rating?`<span class="tag rating ${mature(it.rating)?'mature':''}">${esc(it.rating)}</span>`:''}</div>
       <h4>${T}</h4>
       <div class="kind">${esc(it.kind)}${it.year?' · '+esc(it.year):''}${it.service?' · '+esc(it.service):''}</div>
@@ -311,11 +314,11 @@
   const genres = () => D.sections.filter(s => s.id!=='reference' && s.id!=='review');
   function seenRow(it){
     const T=esc(it.title);
-    return `<li><details class="srow"><summary><span class="st">${T}</span><span class="sm">${(it.watched_by||[]).length?'👤 '+esc(it.watched_by.join(', ')):''}${it.year?' · '+esc(it.year):''}${it.rating?' · '+esc(it.rating):''}</span></summary>
+    return `<li><details class="srow"><summary><span class="st">${it.fav?'<span class="fv">★</span> ':''}${T}</span><span class="sm">${(it.watched_by||[]).length?'👤 '+esc(it.watched_by.join(', ')):''}${it.year?' · '+esc(it.year):''}${it.rating?' · '+esc(it.rating):''}</span></summary>
       <div class="sbody"><div class="kind">${esc(it.kind||'')}${it.service?' · '+esc(it.service):''}${(it.watched_by||[]).length?' · Watched on '+esc(it.watched_by.join(', '))+(it.watched_by.length>1?' profiles':' profile'):''}</div>${it.note?`<p class="note">${esc(it.note)}</p>`:''}
       ${(it.tomatometer||it.audience)?`<a class="rt" href="${esc(it.rt_url)}" target="_blank" rel="noopener">${it.tomatometer?`🍅 ${it.tomatometer}%`:''}${it.audience?` <span>🍿 ${it.audience}%</span>`:''}</a>`:''}
       <div class="tbtns">${it.trailer?`<a class="mini" href="${esc(it.trailer)}" target="_blank" rel="noopener">▶ Trailer</a>`:''}<a class="mini" href="${esc(it.watch)}" target="_blank" rel="noopener">${isRef(it)?'Open ↗':'Watch ↗'}</a>
-      <button class="mini promote" data-act="relist" data-t="${T}">＋ Back on our list</button><button class="mini queue" data-act="qadd" data-t="${T}">＋ Queue</button></div></div></details></li>`;
+      <button class="mini promote" data-act="relist" data-t="${T}">＋ Back on our list</button><button class="mini queue" data-act="qadd" data-t="${T}">＋ Queue</button><button class="mini favb" data-act="fav" data-t="${T}">${it.fav?'★ Favorite':'☆ Favorite'}</button></div></div></details></li>`;
   }
   const seenList = items => items.length ? `<ul class="seenlist">${items.map(seenRow).join('')}</ul>` : '<p class="empty">Nothing watched here yet.</p>';
   function grid(items){ return items.length ? `<div class="grid">${items.map(card).join('')}</div>` : ''; }
@@ -350,11 +353,11 @@
   function render(){
     meta();
     const nav = document.getElementById('secnav'), G = genres();
-    if (view!=='all' && view!=='ref' && view!=='queue' && view!=='yt' && !G.some(g=>g.id===view)) view='all';
+    if (view!=='all' && view!=='ref' && view!=='queue' && view!=='yt' && view!=='fav' && !G.some(g=>g.id===view)) view='all';
     const tab = (id, t, n) => `<button role="tab" data-g="${id}" aria-selected="${view===id}">${esc(t)}${n!=null?` <span class="cnt">${n}</span>`:''}</button>`;
     nav.innerHTML = tab('queue','▶ Queue', (D.queue||[]).length) + tab('all','All my picks', D.items.filter(i=>approved(i)&&!i.watched).length) +
       G.map(g => tab(g.id, g.title, D.items.filter(i=>i.section===g.id && approved(i) && !i.watched).length || null)).join('') +
-      tab('ref','All seen', D.items.filter(inSeenTab).length) + (D.youtube?tab('yt','▶ YouTube', (D.youtube.resume||[]).length):'');
+      tab('ref','All seen', D.items.filter(inSeenTab).length) + tab('fav','★ Favorites', D.items.filter(i=>i.fav).length) + (D.youtube?tab('yt','▶ YouTube', (D.youtube.resume||[]).length):'');
     const out = document.getElementById('list'), hint = document.getElementById('viewhint');
     if (q){ // search across everything
       hint.textContent = 'Search results across your list, recommendations and saved links.';
@@ -373,6 +376,12 @@
             <button class="mini" data-act="qup" data-t="${T}" ${i===0?'disabled':''} title="Move up">↑</button><button class="mini" data-act="qdown" data-t="${T}" ${i===Q.length-1?'disabled':''} title="Move down">↓</button>
             <button class="mini save" data-act="watched" data-t="${T}" title="Family watched: moves it to Watched">✓ Watched</button><button class="mini" data-act="qremove" data-t="${T}" title="Remove from queue">✕</button></div></li>`; }).join('')}</ol>`
         : '<p class="empty">Nothing queued yet. Open a genre, then tap ＋ Queue on anything on your list.</p>') + `</section>`;
+      return;
+    }
+    if (view==='fav'){
+      hint.textContent = 'What the family loves most. Tap ☆ on any card, or ☆ Favorite in a watched title, to add it. New recommendations lean on these.';
+      const F = D.items.filter(i=>i.fav && match(i));
+      out.innerHTML = `<section class="sec"><h2>★ Favorites</h2>` + (F.length ? G.map(g=>{ const its=F.filter(i=>i.section===g.id||i.prev_section===g.id); return its.length?`<h3 class="gen-h">${esc(g.title)} <span class="cnt">${its.length}</span></h3>${grid(its)}`:''; }).join('') : '<p class="empty">No favorites yet. Tap ☆ on anything you loved.</p>') + `</section>`;
       return;
     }
     if (view==='yt'){
