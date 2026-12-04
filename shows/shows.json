@@ -6303,6 +6303,94 @@
    "added": "2026-12-04",
    "watched": false,
    "watched_by": []
+  },
+  {
+   "title": "Fed Up",
+   "section": "spirit",
+   "group": "docs",
+   "kind": "Documentary",
+   "source": "yours",
+   "note": "Katie Couric and Laurie David follow how sugar and processed food took over the American diet, and what families can do about it.",
+   "watch": "https://www.youtube.com/results?search_query=Fed+Up+movie",
+   "trailer": "https://www.youtube.com/results?search_query=Fed+Up+2014+official+trailer",
+   "service": "YouTube Movies",
+   "rating": "PG",
+   "year": "2014",
+   "when": "",
+   "added": "2026-12-04",
+   "watched": true,
+   "watched_by": [
+    "Ghazal"
+   ],
+   "rt_url": "https://www.rottentomatoes.com/m/fed_up_2014",
+   "tomatometer": "79",
+   "audience": "84"
+  },
+  {
+   "title": "The Notebook",
+   "section": "adult",
+   "group": "",
+   "kind": "Film · Romance",
+   "source": "yours",
+   "note": "Ryan Gosling and Rachel McAdams in the sweeping love story of a summer romance that lasts a lifetime, told from a nursing home years later.",
+   "watch": "https://www.youtube.com/results?search_query=The+Notebook+movie",
+   "trailer": "https://www.youtube.com/results?search_query=The+Notebook+2004+official+trailer",
+   "service": "YouTube Movies",
+   "rating": "PG-13",
+   "year": "2004",
+   "when": "",
+   "added": "2026-12-04",
+   "watched": true,
+   "watched_by": [
+    "Ghazal"
+   ],
+   "rt_url": "https://www.rottentomatoes.com/m/the_notebook",
+   "tomatometer": "54",
+   "audience": "85"
+  },
+  {
+   "title": "Just Like Heaven",
+   "section": "adult",
+   "group": "",
+   "kind": "Film · Romantic comedy",
+   "source": "yours",
+   "note": "Reese Witherspoon is a spirit haunting her old apartment; Mark Ruffalo is the grieving architect who moves in. Sweet, funny ghost rom-com.",
+   "watch": "https://www.youtube.com/results?search_query=Just+Like+Heaven+movie",
+   "trailer": "https://www.youtube.com/results?search_query=Just+Like+Heaven+2005+official+trailer",
+   "service": "YouTube Movies",
+   "rating": "PG-13",
+   "year": "2005",
+   "when": "",
+   "added": "2026-12-04",
+   "watched": true,
+   "watched_by": [
+    "Ghazal"
+   ],
+   "rt_url": "https://www.rottentomatoes.com/m/just_like_heaven",
+   "tomatometer": "54",
+   "audience": "75"
+  },
+  {
+   "title": "Sleepover",
+   "section": "family",
+   "group": "feelgood",
+   "kind": "Film · Comedy",
+   "source": "yours",
+   "note": "Alexa Vega leads four friends on an all-night scavenger hunt across town to win a spot at the cool lunch table before high school starts.",
+   "watch": "https://www.youtube.com/results?search_query=Sleepover+movie",
+   "trailer": "https://www.youtube.com/results?search_query=Sleepover+2004+official+trailer",
+   "service": "YouTube Movies",
+   "rating": "PG",
+   "year": "2004",
+   "when": "",
+   "added": "2026-12-04",
+   "watched": true,
+   "watched_by": [
+    "Ghazal"
+   ],
+   "rt_url": "https://www.rottentomatoes.com/m/sleepover",
+   "tomatometer": "16",
+   "audience": "54"
   }
  ],
  "queue": [
@@ -7221,7 +7309,7 @@
     "pct": 96,
     "url": "https://www.youtube.com/results?search_query=Fed+Up+movie",
     "src": "YouTube Movies",
-    "when": "Film"
+    "when": "Film · also in Watched"
    },
    {
     "t": "The Notebook",
@@ -7230,7 +7318,7 @@
     "pct": 0,
     "url": "https://www.youtube.com/results?search_query=The+Notebook+movie",
     "src": "YouTube Movies",
-    "when": "Film"
+    "when": "Film · also in Watched"
    },
    {
     "t": "Just Like Heaven",
@@ -7239,7 +7327,7 @@
     "pct": 0,
     "url": "https://www.youtube.com/results?search_query=Just+Like+Heaven+movie",
     "src": "YouTube Movies",
-    "when": "Film"
+    "when": "Film · also in Watched"
    },
    {
     "t": "Sleepover",
@@ -7248,7 +7336,7 @@
     "pct": 0,
     "url": "https://www.youtube.com/results?search_query=Sleepover+movie",
     "src": "YouTube Movies",
-    "when": "Film"
+    "when": "Film · also in Watched"
    }
   ],
   "done": []
