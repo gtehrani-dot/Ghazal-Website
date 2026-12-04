@@ -231,7 +231,7 @@
             watch: jw(t.title), trailer: source==='reference' ? '' : t.trailer, service:'Where to watch', rating:'', year:t.year||'', when:'', added:new Date().toISOString().slice(0,10), watched:false, rt_url:'', tomatometer:'', audience:'', from_list:list.name};
   }
   function act(kind, title, listIdx, rowIdx){
-    const verbs = {qadd:'queued '+title, qremove:'removed '+title+' from the queue', qup:'moved '+title+' up', qdown:'moved '+title+' down', promote:'promoted '+title, save:'saved '+title+' for reference', watched:'marked '+title+' watched', unwatched:'marked '+title+' not watched', back:'moved '+title+' back to recommendations'};
+    const verbs = {relist:'put '+title+' back on your list', qadd:'queued '+title, qremove:'removed '+title+' from the queue', qup:'moved '+title+' up', qdown:'moved '+title+' down', promote:'promoted '+title, save:'saved '+title+' for reference', watched:'marked '+title+' watched', unwatched:'marked '+title+' not watched', back:'moved '+title+' back to recommendations'};
     return save(data => {
       let it = findIt(data, title);
       if (!it && listIdx!=null){ const l=data.lists[listIdx]; it = newItem(l.titles[rowIdx], l, 'promoted'); data.items.push(it); }
@@ -241,9 +241,12 @@
       if (kind==='watched') it.watched=true;
       if (kind==='unwatched') it.watched=false;
       if (kind==='back'){ it.source='rec'; }
+      const relist = () => { if (isRef(it)){ it.source='yours'; it.section=it.prev_section||it.section; it.group=it.prev_group||''; } else if (!approved(it)) it.source='promoted'; if (it.watched){ it.watched=false; it.seen_by_me=true; } };
+      if (kind==='relist') relist();
+      if (kind==='qadd') relist();
       data.queue = data.queue || [];
       const qi = data.queue.findIndex(x => x.toLowerCase()===it.title.toLowerCase());
-      if (kind==='qadd' && qi<0){ if (!approved(it)) it.source='promoted'; data.queue.push(it.title); }
+      if (kind==='qadd' && qi<0) data.queue.push(it.title);
       if (kind==='qremove' && qi>=0) data.queue.splice(qi,1);
       if (kind==='qup' && qi>0) data.queue.splice(qi-1,0,data.queue.splice(qi,1)[0]);
       if (kind==='qdown' && qi>=0 && qi<data.queue.length-1) data.queue.splice(qi+1,0,data.queue.splice(qi,1)[0]);
@@ -251,6 +254,7 @@
     }, verbs[kind]);
   }
 
+  const isSeenItem = it => isRef(it) || (approved(it) && it.watched);
   const qpos = t => { const i=(D.queue||[]).findIndex(x=>x.toLowerCase()===t.toLowerCase()); return i<0?0:i+1; };
   function meta(){
     document.getElementById('meta').textContent = 'Updated ' + new Date(D.updated+'T12:00:00').toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'}) + ' · ' + D.items.filter(i=>approved(i)&&!i.watched).length + ' on your list · ' + D.items.filter(i=>!approved(i)&&!isRef(i)&&!i.watched).length + ' to review · ' + D.items.filter(inSeenTab).length + ' seen';
@@ -260,11 +264,13 @@
     const w = !!it.watched, T = esc(it.title);
     const cls = ['card', approved(it)?'mine':'', it.source==='email'?'email':'', ''].join(' ');
     let btns;
-    if (isRef(it)) btns = '';
-    else if (approved(it)) btns = `${!w ? (qpos(it.title) ? `<span class="inq">In queue #${qpos(it.title)}</span>` : `<button class="mini queue" data-act="qadd" data-t="${T}">＋ Queue</button>`) : ''}<label class="seen"><input type="checkbox" data-act="${w?'unwatched':'watched'}" data-t="${T}" ${w?'checked':''}> Family watched</label>
-        
+    const qb = `<button class="mini queue" data-act="qadd" data-t="${T}">＋ Queue</button>`;
+    const inq = qpos(it.title) ? `<span class="inq">In queue #${qpos(it.title)}</span>` : '';
+    if (isSeenItem(it)) btns = `<button class="mini promote" data-act="relist" data-t="${T}" title="Put it back on your list, e.g. the kids haven't seen it">＋ Back on our list</button>${qb}
+        ${approved(it)?`<label class="seen"><input type="checkbox" data-act="unwatched" data-t="${T}" checked> Watched</label>`:''}`;
+    else if (approved(it)) btns = `${inq || qb}<label class="seen"><input type="checkbox" data-act="watched" data-t="${T}"> Family watched</label>
         ${it.source==='promoted'?`<button class="mini" data-act="back" data-t="${T}" title="Move back to Recommendations">↩</button>`:''}`;
-    else btns = `<button class="mini promote" data-act="promote" data-t="${T}">＋ Add to Shows to Watch</button>
+    else btns = `<button class="mini promote" data-act="promote" data-t="${T}">＋ Add to our list</button>${qb}
         <button class="mini save" data-act="save" data-t="${T}">✓ Already seen</button>`;
     return `<article class="${cls}">
       <div class="tags"><span class="tag ${it.source}">${label[it.source]||''}</span>${it.seen_by_me&&!it.watched?'<span class="tag seenme">You\'ve seen it</span>':''}${approved(it)&&it.watched?'<span class="tag seenme">Watched</span>':''}${it.rating?`<span class="tag rating ${mature(it.rating)?'mature':''}">${esc(it.rating)}</span>`:''}</div>
@@ -309,7 +315,7 @@
           return `<div class="tcard"><div class="tt">${T}${t.year?` <span class="kind">${esc(t.year)}</span>`:''}</div>
             <div class="tbtns"><a class="mini" href="${esc(t.trailer)}" target="_blank" rel="noopener">▶ Trailer</a>
             <a class="mini" href="${esc(t.rt)}" target="_blank" rel="noopener" title="Rotten Tomatoes">🍅</a>
-            ${state || `<button class="mini promote" data-act="promote" data-t="${T}" data-l="${li}" data-r="${ti}">＋ Add</button><button class="mini save" data-act="save" data-t="${T}" data-l="${li}" data-r="${ti}" title="Already watched: save for reference">✓ Seen</button>`}</div></div>`;
+            ${state || `<button class="mini promote" data-act="promote" data-t="${T}" data-l="${li}" data-r="${ti}">＋ Add</button><button class="mini queue" data-act="qadd" data-t="${T}" data-l="${li}" data-r="${ti}">＋ Queue</button><button class="mini save" data-act="save" data-t="${T}" data-l="${li}" data-r="${ti}" title="Already watched: save for reference">✓ Seen</button>`}</div></div>`;
         }).join('')}</div>`:`<p class="empty">An ideas list rather than movie titles. Open the source for the full list.</p>`}
       </details>`; }).join('');
   }
