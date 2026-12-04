@@ -122,6 +122,12 @@
   .drawer-body{padding:.4rem 1rem 1rem}
   .navsep{width:1px;background:var(--rule);margin:0 .2rem;flex:none}
   .yours-h{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-text);font-weight:600;margin:.4rem 0 .5rem}
+  .segbar{display:inline-flex;flex-wrap:wrap;gap:0;border:1px solid var(--rule);border-radius:10px;overflow:hidden;margin:.3rem 0 1rem;background:#fff}
+  .seg{font:inherit;font-size:.85rem;font-weight:600;padding:.5rem 1rem;border:0;border-right:1px solid var(--rule);background:#fff;color:var(--ink-soft);cursor:pointer}
+  .seg:last-child{border-right:0}
+  .seg[aria-pressed="true"]{background:var(--ink);color:#fff}
+  .seg .cnt{opacity:.7;font-weight:500;font-size:.75rem}
+  .gen-h{font-family:var(--serif);font-size:1.35rem;font-weight:600;margin:1.2rem 0 .5rem}
   footer{border-top:1px solid var(--rule);margin-top:2.5rem;padding:1.4rem 0 2.4rem;font-size:.75rem;color:var(--muted)}
   @media (max-width:600px){h1{font-size:2rem}.grid{grid-template-columns:1fr}}
 </style>
@@ -145,7 +151,7 @@
   <div class="hero">
     <div class="eyebrow">Personal Fun</div>
     <h1>Shows to Watch</h1>
-    <p class="lede">Your approved list for when there's finally time. Each genre shows what's on your list, then drawers for my recommendations, curated lists and what you've already seen. Nothing joins your list until you add it.</p>
+    <p class="lede">Your approved list for when there's finally time. On every page, switch between On your list, New recommendations and Watched. Nothing joins your list until you add it.</p>
     <p class="meta" id="meta"></p>
   </div>
   <div class="controls">
@@ -161,7 +167,7 @@
 (function(){
   const REPO = 'gtehrani-dot/Ghazal-Website', PATH = 'shows/shows.json';
   let D = JSON.parse(document.getElementById('data').textContent), sha = null;
-  let view = 'all', q = '', busy = false; const openLists = new Set(), openD = new Set();
+  let view = 'all', pane = 'list', q = '', busy = false; const openLists = new Set(), openD = new Set();
   const ls = { get(k){ try{ return localStorage.getItem(k); }catch(e){ return null; } }, set(k,v){ try{ v==null?localStorage.removeItem(k):localStorage.setItem(k,v); }catch(e){} } };
   const token = () => ls.get('shows-gh-token');
   const approved = it => it.source==='yours' || it.source==='promoted';
@@ -304,30 +310,35 @@
       const hits = D.items.filter(match);
       out.innerHTML = `<section class="sec"><h2>Results for “${esc(q)}”</h2>${grid(hits) || '<p class="empty">No matches.</p>'}</section>`; return;
     }
-    if (view==='all'){
-      hint.textContent = 'Everything on your list that nobody has watched yet, by genre. Open a genre for recommendations, lists and what you have seen.';
-      out.innerHTML = G.map(g => { const its = D.items.filter(i => i.section===g.id && approved(i) && !i.watched && match(i)); return its.length ? `<section class="sec"><h2>${esc(g.title)}</h2>${grid(its)}</section>` : ''; }).join('') || '<p class="empty">Nothing on your list yet. Open a genre and add something.</p>';
-      return;
+    const G2 = G;
+    const secsFor = v => v==='all' ? G2 : G2.filter(g=>g.id===v);
+    const inSec = (i, g) => i.section===g.id || (isRef(i) && i.prev_section===g.id);
+    const P = {
+      list: i => approved(i) && !i.watched,
+      recs: i => !approved(i) && !isRef(i) && !i.watched,
+      seen: i => (approved(i) && i.watched) || isRef(i),
+    };
+    if (view==='ref'){ pane='seen'; }
+    const scope = view==='ref' ? [...G2, D.sections.find(s=>s.id==='reference')].filter(Boolean) : secsFor(view);
+    const cnt = k => D.items.filter(i => match(i) && P[k](i) && scope.some(g => inSec(i,g))).length;
+    const listsHere = (D.lists||[]).filter(l => scope.some(g=>g.id===l.section));
+    if (pane==='lists' && !listsHere.length) pane='list';
+    const seg = (k, label, n) => `<button class="seg" data-p="${k}" aria-pressed="${pane===k}">${label}${n!=null?` <span class="cnt">${n}</span>`:''}</button>`;
+    const segbar = view==='ref' ? '' : `<div class="segbar" role="tablist">${seg('list','On your list',cnt('list'))}${seg('recs','New recommendations',cnt('recs'))}${seg('seen','Watched',cnt('seen'))}${listsHere.length?seg('lists','Curated lists',listsHere.length):''}</div>`;
+    const title = view==='all' ? 'All genres' : view==='ref' ? 'All seen' : G2.find(g=>g.id===view).title;
+    hint.textContent = view==='all' ? 'Pick a genre above, or browse everything here.' : view==='ref' ? 'Everything watched, plus links you keep for reference.' : (G2.find(g=>g.id===view)||{}).sub || '';
+    const empties = {list:'Nothing on your list here yet.', recs:'No new recommendations here right now.', seen:'Nothing marked watched here yet. Tick "Family watched" on a card and it moves here.'};
+    let body = '';
+    if (pane==='lists'){ body = listCards(listsHere); }
+    else {
+      body = scope.map(g => {
+        const its = D.items.filter(i => match(i) && P[pane](i) && inSec(i,g));
+        if (!its.length) return '';
+        const inner = (view==='all' || view==='ref') ? grid(its) : grouped(g, its);
+        return (view==='all' || view==='ref') ? `<h3 class="gen-h">${esc(g.title)}</h3>${inner}` : inner;
+      }).join('') || `<p class="empty">${empties[pane]}</p>`;
     }
-    if (view==='ref'){
-      hint.textContent = 'Everything watched, plus links you keep for reference. Titles marked "You\'ve seen it" are still on the family list.';
-      const homeOf = i => isRef(i) ? (i.prev_section || 'reference') : i.section;
-      const secs = [...G, D.sections.find(s=>s.id==='reference')].filter(Boolean);
-      out.innerHTML = secs.map(g => { const its = D.items.filter(i => inSeenTab(i) && homeOf(i)===g.id && match(i)); return its.length ? `<section class="sec"><h2>${esc(g.title)}</h2>${grid(its)}</section>` : ''; }).join('') || '<p class="empty">Nothing seen yet.</p>';
-      return;
-    }
-    const sec = G.find(g=>g.id===view);
-    const mine = D.items.filter(i => i.section===sec.id && approved(i) && !i.watched && match(i));
-    const recs = D.items.filter(i => i.section===sec.id && !approved(i) && !isRef(i) && !i.watched && match(i));
-    const seen = D.items.filter(i => match(i) && ((i.section===sec.id && approved(i) && i.watched) || (isRef(i) && i.prev_section===sec.id)));
-    const lists = (D.lists||[]).filter(l => l.section===sec.id);
-    hint.textContent = sec.sub;
-    out.innerHTML = `<section class="sec"><h2>${esc(sec.title)}</h2>
-      <div class="yours-h">On your list</div>${grouped(sec, mine, 'Nothing here yet. Add something from the recommendations below.')}
-      ${recs.length ? drawer(sec.id+':recs', 'Recommendations to review', recs.length+' titles', grouped(sec, recs)) : ''}
-      ${lists.length ? drawer(sec.id+':lists', 'Curated lists', lists.length+' lists', listCards(lists)) : ''}
-      ${drawer(sec.id+':seen', 'Seen (family watched)', seen.length+' titles', seen.length ? grouped(sec, seen) : '<p class="empty">Nothing marked watched in this genre yet. Tick "Family watched" on a card and it moves here.</p>')}
-    </section>`;
+    out.innerHTML = `<section class="sec"><h2>${esc(title)}</h2>${segbar}${body}</section>`;
   }
   async function onAct(el){
     const kind = el.dataset.act, t = el.dataset.t, l = el.dataset.l, r = el.dataset.r;
@@ -336,10 +347,10 @@
     }
     return act(kind, t, l!=null?+l:null, r!=null?+r:null);
   }
-  document.getElementById('list').addEventListener('click', e => { const b = e.target.closest('button[data-act]'); if (b){ b.disabled=true; onAct(b).finally(()=>{ b.disabled=false; }); } });
+  document.getElementById('list').addEventListener('click', e => { const sg=e.target.closest('button.seg'); if(sg){ pane=sg.dataset.p; render(); return; } const b = e.target.closest('button[data-act]'); if (b){ b.disabled=true; onAct(b).finally(()=>{ b.disabled=false; }); } });
   document.getElementById('list').addEventListener('toggle', e => { const d=e.target; if (!d.matches) return; if (d.matches('details[data-li]')){ const i=+d.dataset.li; d.open?openLists.add(i):openLists.delete(i); } if (d.matches('details[data-d]')){ d.open?openD.add(d.dataset.d):openD.delete(d.dataset.d); } }, true);
   document.getElementById('list').addEventListener('change', e => { const c = e.target.closest('input[data-act]'); if (c) onAct(c); });
-  document.getElementById('secnav').addEventListener('click', e => { const b=e.target.closest('button[data-g]'); if(!b) return; view=b.dataset.g; q=''; document.getElementById('q').value=''; render(); window.scrollTo({top:0,behavior:'smooth'}); });
+  document.getElementById('secnav').addEventListener('click', e => { const b=e.target.closest('button[data-g]'); if(!b) return; const wasRef = view==='ref'; view=b.dataset.g; if(view==='ref') pane='seen'; else if(wasRef) pane='list'; q=''; document.getElementById('q').value=''; render(); window.scrollTo({top:0,behavior:'smooth'}); });
   document.getElementById('q').addEventListener('input', e => { q = e.target.value.trim().toLowerCase(); render(); });
   // GitHub key panel
   const panel = document.getElementById('keypanel');
