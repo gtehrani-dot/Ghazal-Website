@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-08",
  "lists": [
   {
    "name": "50+ Mother-Daughter Date Ideas",
@@ -6391,6 +6391,46 @@
    "rt_url": "https://www.rottentomatoes.com/m/sleepover",
    "tomatometer": "16",
    "audience": "54"
+  },
+  {
+   "title": "My Cousin Vinny",
+   "section": "comedy",
+   "group": "solo",
+   "kind": "Film · Comedy",
+   "source": "yours",
+   "note": "Joe Pesci is a brash Brooklyn lawyer defending his cousin on a murder charge in small-town Alabama, with Marisa Tomei's Oscar-winning turn as Mona Lisa Vito. A courtroom comedy classic.",
+   "watch": "https://www.justwatch.com/us/search?q=My%20Cousin%20Vinny",
+   "trailer": "https://www.youtube.com/results?search_query=My+Cousin+Vinny+1992+official+trailer",
+   "service": "Where to watch",
+   "rating": "R",
+   "year": "1992",
+   "when": "",
+   "added": "2026-12-08",
+   "watched": false,
+   "watched_by": [],
+   "rt_url": "https://www.rottentomatoes.com/m/my_cousin_vinny",
+   "tomatometer": "84",
+   "audience": "87"
+  },
+  {
+   "title": "Hitch",
+   "section": "adult",
+   "group": "",
+   "kind": "Film · Romantic comedy",
+   "source": "yours",
+   "note": "Will Smith is a New York \"date doctor\" who coaches hopeless men to win the women they love, until he falls for a gossip columnist (Eva Mendes). Kevin James steals scenes as his clumsiest client.",
+   "watch": "https://www.justwatch.com/us/search?q=Hitch",
+   "trailer": "https://www.youtube.com/results?search_query=Hitch+2005+official+trailer",
+   "service": "Where to watch",
+   "rating": "PG-13",
+   "year": "2005",
+   "when": "",
+   "added": "2026-12-08",
+   "watched": false,
+   "watched_by": [],
+   "rt_url": "https://www.rottentomatoes.com/m/hitch",
+   "tomatometer": "68",
+   "audience": "62"
   }
  ],
  "queue": [
