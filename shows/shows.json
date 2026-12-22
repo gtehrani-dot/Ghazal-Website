@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-22",
  "lists": [
   {
    "name": "50+ Mother-Daughter Date Ideas",
@@ -6431,11 +6431,32 @@
    "rt_url": "https://www.rottentomatoes.com/m/hitch",
    "tomatometer": "68",
    "audience": "62"
+  },
+  {
+   "title": "Don't Tell Mom the Babysitter's Dead",
+   "section": "family",
+   "group": "brat",
+   "kind": "Film · Comedy",
+   "source": "yours",
+   "note": "Christina Applegate is 17-year-old Sue Ellen, left in charge of her siblings for the summer when their elderly babysitter dies; she fakes a résumé, lands a fashion-office job and keeps the house running. A '90s teen comedy favorite.",
+   "watch": "https://www.justwatch.com/us/search?q=Don%27t%20Tell%20Mom%20the%20Babysitter%27s%20Dead",
+   "trailer": "https://www.youtube.com/results?search_query=Don%27t+Tell+Mom+the+Babysitter%27s+Dead+1991+official+trailer",
+   "service": "Where to watch",
+   "rating": "PG-13",
+   "year": "1991",
+   "when": "",
+   "added": "2026-12-22",
+   "watched": false,
+   "watched_by": [],
+   "rt_url": "https://www.rottentomatoes.com/m/dont_tell_mom_the_babysitters_dead",
+   "tomatometer": "32",
+   "audience": "57"
   }
  ],
  "queue": [
   "Ocean's Twelve",
-  "Jiro Dreams of Sushi"
+  "Jiro Dreams of Sushi",
+  "Don't Tell Mom the Babysitter's Dead"
  ],
  "youtube": {
   "updated": "2026-12-04",
