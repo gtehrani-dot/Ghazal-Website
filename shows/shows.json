@@ -3029,7 +3029,7 @@
    ]
   },
   {
-   "title": "Dave Chappelle",
+   "title": "Dave Chappelle: The Age of Spin & Deep in the Heart of Texas",
    "section": "comedy",
    "group": "solo",
    "kind": "Stand-up special",
@@ -3039,7 +3039,7 @@
    "trailer": "https://www.youtube.com/results?search_query=Dave+Chappelle+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2017",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
@@ -4396,10 +4396,10 @@
    "group": "solo",
    "kind": "Stand-up special",
    "source": "yours",
-   "note": "Chappelle stand-up you haven't seen yet (checked against your full Netflix history).",
-   "watch": "https://www.youtube.com/results?search_query=Dave+Chappelle+8%3A46",
+   "note": "Chappelle stand-up you haven't seen yet (checked against your full Netflix history). Not in the Netflix app: Netflix posted it free on its Netflix Is A Joke YouTube channel.",
+   "watch": "https://www.youtube.com/watch?v=3tR6mKcBbT4",
    "trailer": "https://www.youtube.com/results?search_query=Dave+Chappelle%3A+8%3A46+trailer",
-   "service": "YouTube (free)",
+   "service": "YouTube (free, Netflix Is A Joke channel)",
    "rating": "TV-MA",
    "year": "2020",
    "when": "",
@@ -6454,6 +6454,23 @@
    "rt_url": "https://www.rottentomatoes.com/m/dont_tell_mom_the_babysitters_dead",
    "tomatometer": "32",
    "audience": "57"
+  },
+  {
+   "title": "Dave Chappelle: Unforgiven",
+   "section": "comedy",
+   "group": "solo",
+   "kind": "Stand-up (short, 18 min)",
+   "source": "yours",
+   "note": "An 18-minute set from 2020 about the fight over who owns Chappelle's Show. He released it on his own Instagram, not on Netflix, so it isn't in any streaming app.",
+   "watch": "https://www.youtube.com/results?search_query=Dave+Chappelle+Unforgiven+2020",
+   "trailer": "",
+   "service": "Instagram / YouTube (not on Netflix)",
+   "rating": "TV-MA",
+   "year": "2020",
+   "when": "",
+   "added": "2026-12-27",
+   "watched": false,
+   "watched_by": []
   }
  ],
  "queue": [
