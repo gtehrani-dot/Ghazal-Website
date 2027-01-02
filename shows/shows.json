@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2027-01-01",
  "lists": [
   {
    "name": "50+ Mother-Daughter Date Ideas",
@@ -292,6 +292,77 @@
      "rt": "https://www.rottentomatoes.com/search?search=Spellbound"
     }
    ]
+  },
+  {
+   "name": "Spy Movies for Kids",
+   "site": "Common Sense Media",
+   "url": "https://www.commonsensemedia.org/lists/spy-movies-for-kids",
+   "kind": "Movie list",
+   "section": "family",
+   "source": "rec",
+   "note": "Common Sense Media's spy picks for kids, from Spy Kids to Hitchcock. Found for the kids' spies-and-heists phase.",
+   "titles": [
+    {
+     "title": "Spy Kids",
+     "year": "2001",
+     "trailer": "https://www.youtube.com/results?search_query=Spy+Kids+2001+official+trailer",
+     "rt": "https://www.rottentomatoes.com/search?search=Spy+Kids"
+    },
+    {
+     "title": "Spy Kids 2: The Island of Lost Dreams",
+     "year": "2002",
+     "trailer": "https://www.youtube.com/results?search_query=Spy+Kids+2%3A+The+Island+of+Lost+Dreams+2002+official+trailer",
+     "rt": "https://www.rottentomatoes.com/search?search=Spy+Kids+2%3A+The+Island+of+Lost+Dreams"
+    },
+    {
+     "title": "Spies in Disguise",
+     "year": "2019",
+     "trailer": "https://www.youtube.com/results?search_query=Spies+in+Disguise+2019+official+trailer",
+     "rt": "https://www.rottentomatoes.com/search?search=Spies+in+Disguise"
+    },
+    {
+     "title": "Agent Cody Banks",
+     "year": "2003",
+     "trailer": "https://www.youtube.com/results?search_query=Agent+Cody+Banks+2003+official+trailer",
+     "rt": "https://www.rottentomatoes.com/search?search=Agent+Cody+Banks"
+    },
+    {
+     "title": "Harriet the Spy",
+     "year": "1996",
+     "trailer": "https://www.youtube.com/results?search_query=Harriet+the+Spy+1996+official+trailer",
+     "rt": "https://www.rottentomatoes.com/search?search=Harriet+the+Spy"
+    },
+    {
+     "title": "Alex Rider: Operation Stormbreaker",
+     "year": "2006",
+     "trailer": "https://www.youtube.com/results?search_query=Alex+Rider%3A+Operation+Stormbreaker+2006+official+trailer",
+     "rt": "https://www.rottentomatoes.com/search?search=Alex+Rider%3A+Operation+Stormbreaker"
+    },
+    {
+     "title": "North by Northwest",
+     "year": "1959",
+     "trailer": "https://www.youtube.com/results?search_query=North+by+Northwest+1959+official+trailer",
+     "rt": "https://www.rottentomatoes.com/search?search=North+by+Northwest"
+    },
+    {
+     "title": "The 39 Steps",
+     "year": "1935",
+     "trailer": "https://www.youtube.com/results?search_query=The+39+Steps+1935+official+trailer",
+     "rt": "https://www.rottentomatoes.com/search?search=The+39+Steps"
+    },
+    {
+     "title": "Get Smart",
+     "year": "2008",
+     "trailer": "https://www.youtube.com/results?search_query=Get+Smart+2008+official+trailer",
+     "rt": "https://www.rottentomatoes.com/search?search=Get+Smart"
+    },
+    {
+     "title": "Top Secret!",
+     "year": "1984",
+     "trailer": "https://www.youtube.com/results?search_query=Top+Secret%21+1984+official+trailer",
+     "rt": "https://www.rottentomatoes.com/search?search=Top+Secret%21"
+    }
+   ]
   }
  ],
  "sections": [
@@ -478,7 +549,7 @@
    "service": "PBS",
    "rating": "",
    "year": "2026",
-   "when": "Wed Dec 16, 2026 · 9 pm ET",
+   "when": "",
    "added": "2026-12-03",
    "watched": false,
    "rt_url": "",
@@ -2063,7 +2134,7 @@
    "when": "",
    "added": "2026-12-03",
    "watched": false,
-   "rt_url": "",
+   "rt_url": "https://www.rottentomatoes.com/tv/ages_of_ice",
    "tomatometer": "",
    "audience": ""
   },
@@ -2120,9 +2191,9 @@
    "when": "",
    "added": "2026-12-03",
    "watched": false,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": ""
+   "rt_url": "https://www.rottentomatoes.com/m/1208882-cove",
+   "tomatometer": "95%",
+   "audience": "94%"
   },
   {
    "title": "American Factory",
@@ -2371,7 +2442,7 @@
    "when": "",
    "added": "2026-12-03",
    "watched": false,
-   "rt_url": "",
+   "rt_url": "https://www.rottentomatoes.com/m/albatross_2016",
    "tomatometer": "",
    "audience": ""
   },
@@ -2390,9 +2461,9 @@
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/wicked_2024",
+   "tomatometer": "88%",
+   "audience": "95%",
    "watched_by": [
     "Family"
    ]
@@ -2412,9 +2483,9 @@
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/inside_out_2",
+   "tomatometer": "91%",
+   "audience": "94%",
    "watched_by": [
     "Family"
    ]
@@ -2434,9 +2505,9 @@
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/my_spy",
+   "tomatometer": "48%",
+   "audience": "40%",
    "watched_by": [
     "Family"
    ]
@@ -2456,9 +2527,9 @@
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/my_spy_the_eternal_city",
+   "tomatometer": "24%",
+   "audience": "34%",
    "watched_by": [
     "Family"
    ]
@@ -2478,9 +2549,9 @@
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/madagascar",
+   "tomatometer": "56%",
+   "audience": "67%",
    "watched_by": [
     "Family"
    ]
@@ -2500,9 +2571,9 @@
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/because_of_winndixie",
+   "tomatometer": "55%",
+   "audience": "63%",
    "watched_by": [
     "Family"
    ]
@@ -2522,9 +2593,9 @@
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/pink_panther",
+   "tomatometer": "21%",
+   "audience": "51%",
    "seen_by_me": false,
    "watched_by": [
     "Family"
@@ -2545,9 +2616,9 @@
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/ferris_buellers_day_off",
+   "tomatometer": "85%",
+   "audience": "92%",
    "watched_by": [
     "Family"
    ]
@@ -2567,9 +2638,9 @@
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/grease",
+   "tomatometer": "65%",
+   "audience": "87%",
    "watched_by": [
     "Family"
    ]
@@ -2589,9 +2660,9 @@
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/uncle_buck",
+   "tomatometer": "61%",
+   "audience": "77%",
    "seen_by_me": false,
    "watched_by": [
     "Ghazal"
@@ -2612,9 +2683,9 @@
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/the_twilight_saga_breaking_dawn_part_1",
+   "tomatometer": "25%",
+   "audience": "60%",
    "watched_by": [
     "Family"
    ]
@@ -2634,9 +2705,9 @@
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/the_twilight_saga_breaking_dawn_part_2",
+   "tomatometer": "49%",
+   "audience": "70%",
    "watched_by": [
     "Family"
    ]
@@ -2656,9 +2727,9 @@
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/beetlejuice",
+   "tomatometer": "83%",
+   "audience": "82%",
    "watched_by": [
     "Family"
    ]
@@ -2678,9 +2749,9 @@
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/beetlejuice_beetlejuice",
+   "tomatometer": "76%",
+   "audience": "78%",
    "watched_by": [
     "Family"
    ]
@@ -2700,9 +2771,9 @@
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/father_of_the_bride_part_ii",
+   "tomatometer": "52%",
+   "audience": "60%",
    "watched_by": [
     "Family"
    ]
@@ -2722,9 +2793,9 @@
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/bride_wars",
+   "tomatometer": "11%",
+   "audience": "51%",
    "watched_by": [
     "Family"
    ]
@@ -2744,9 +2815,9 @@
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
+   "rt_url": "https://www.rottentomatoes.com/m/roast_of_tom_brady",
    "tomatometer": "",
-   "audience": "",
+   "audience": "67%",
    "seen_by_me": false,
    "watched_by": [
     "Ghazal"
@@ -2767,9 +2838,9 @@
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/top_gun_maverick",
+   "tomatometer": "96%",
+   "audience": "99%",
    "watched_by": [
     "Family"
    ]
@@ -2789,9 +2860,9 @@
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/beautiful_girls",
+   "tomatometer": "77%",
+   "audience": "80%",
    "watched_by": [
     "Family"
    ]
@@ -2811,9 +2882,9 @@
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/food_inc",
+   "tomatometer": "95%",
+   "audience": "86%",
    "watched_by": [
     "Family"
    ]
@@ -2833,9 +2904,9 @@
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/fast_food_nation",
+   "tomatometer": "50%",
+   "audience": "42%",
    "watched_by": [
     "Family"
    ]
@@ -2855,8 +2926,8 @@
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
+   "rt_url": "https://www.rottentomatoes.com/tv/leonardo_da_vinci_2024",
+   "tomatometer": "83%",
    "audience": "",
    "watched_by": [
     "Family"
@@ -2995,13 +3066,13 @@
    "trailer": "https://www.youtube.com/results?search_query=Dave+Chappelle%3A+The+Dreamer+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2023",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/dave_chappelle_the_dreamer",
+   "tomatometer": "20%",
+   "audience": "82%",
    "watched_by": [
     "Ghazal"
    ]
@@ -3017,13 +3088,13 @@
    "trailer": "https://www.youtube.com/results?search_query=Dave+Chappelle%3A+The+Closer+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2021",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/dave_chappelle_the_closer",
+   "tomatometer": "40%",
+   "audience": "95%",
    "watched_by": [
     "Ghazal"
    ]
@@ -3061,13 +3132,13 @@
    "trailer": "https://www.youtube.com/results?search_query=Louis+C.K.%3A+Hilarious+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2010",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
+   "rt_url": "https://www.rottentomatoes.com/m/louis-ck-hilarious",
    "tomatometer": "",
-   "audience": "",
+   "audience": "93%",
    "watched_by": [
     "Ghazal"
    ]
@@ -3083,13 +3154,13 @@
    "trailer": "https://www.youtube.com/results?search_query=Shane+Gillis%3A+Beautiful+Dogs+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2023",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
+   "rt_url": "https://www.rottentomatoes.com/m/shane_gillis_beautiful_dogs",
    "tomatometer": "",
-   "audience": "",
+   "audience": "92%",
    "watched_by": [
     "Ghazal"
    ]
@@ -3105,13 +3176,13 @@
    "trailer": "https://www.youtube.com/results?search_query=Kevin+Hart%3A+Zero+F%2A%2Aks+Given+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2020",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
+   "rt_url": "https://www.rottentomatoes.com/m/kevin_hart_zero_fks_given",
    "tomatometer": "",
-   "audience": "",
+   "audience": "31%",
    "watched_by": [
     "Ghazal"
    ]
@@ -3127,13 +3198,13 @@
    "trailer": "https://www.youtube.com/results?search_query=Kevin+Hart%3A+Irresponsible+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2019",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/kevin_hart_irresponsible",
+   "tomatometer": "100%",
+   "audience": "38%",
    "watched_by": [
     "Ghazal"
    ]
@@ -3149,13 +3220,13 @@
    "trailer": "https://www.youtube.com/results?search_query=Mike+Birbiglia%3A+The+New+One+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2019",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/mike_birbiglia_the_new_one",
+   "tomatometer": "100%",
+   "audience": "89%",
    "watched_by": [
     "Ghazal"
    ]
@@ -3171,13 +3242,13 @@
    "trailer": "https://www.youtube.com/results?search_query=Matt+Rife%3A+Natural+Selection+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2023",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
+   "rt_url": "https://www.rottentomatoes.com/m/matt_rife_natural_selection",
    "tomatometer": "",
-   "audience": "",
+   "audience": "19%",
    "watched_by": [
     "Ghazal"
    ]
@@ -3193,13 +3264,13 @@
    "trailer": "https://www.youtube.com/results?search_query=Tom+Segura%3A+Sledgehammer+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2023",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
+   "rt_url": "https://www.rottentomatoes.com/m/tom_segura_sledgehammer",
    "tomatometer": "",
-   "audience": "",
+   "audience": "58%",
    "watched_by": [
     "Ghazal"
    ]
@@ -3215,13 +3286,13 @@
    "trailer": "https://www.youtube.com/results?search_query=Hannah+Gadsby%3A+Nanette+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2018",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/hannah_gadsby_nanette",
+   "tomatometer": "100%",
+   "audience": "26%",
    "watched_by": [
     "Ghazal"
    ]
@@ -3237,13 +3308,13 @@
    "trailer": "https://www.youtube.com/results?search_query=Ali+Wong%3A+Baby+Cobra+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2016",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/ali_wong_baby_cobra",
+   "tomatometer": "100%",
+   "audience": "75%",
    "watched_by": [
     "Ghazal"
    ]
@@ -3259,13 +3330,13 @@
    "trailer": "https://www.youtube.com/results?search_query=Ali+Wong%3A+Hard+Knock+Wife+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2018",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/ali_wong_hard_knock_wife",
+   "tomatometer": "100%",
+   "audience": "67%",
    "watched_by": [
     "Ghazal"
    ]
@@ -3281,13 +3352,13 @@
    "trailer": "https://www.youtube.com/results?search_query=Chris+Rock%3A+Tamborine+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2018",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/chris_rock_tamborine",
+   "tomatometer": "100%",
+   "audience": "41%",
    "watched_by": [
     "Ghazal"
    ]
@@ -3303,13 +3374,13 @@
    "trailer": "https://www.youtube.com/results?search_query=Nate+Bargatze%3A+The+Tennessee+Kid+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2019",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
+   "rt_url": "https://www.rottentomatoes.com/m/nate_bargatze_the_tennessee_kid",
    "tomatometer": "",
-   "audience": "",
+   "audience": "92%",
    "watched_by": [
     "Ghazal"
    ]
@@ -3325,13 +3396,13 @@
    "trailer": "https://www.youtube.com/results?search_query=Nate+Bargatze%3A+The+Greatest+Average+American+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2021",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/nate_bargatze_the_greatest_average_american",
+   "tomatometer": "100%",
+   "audience": "79%",
    "watched_by": [
     "Ghazal"
    ]
@@ -3347,13 +3418,13 @@
    "trailer": "https://www.youtube.com/results?search_query=Jo+Koy%3A+Live+from+Brooklyn+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2024",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
+   "rt_url": "https://www.rottentomatoes.com/m/jo_koy_live_from_brooklyn",
    "tomatometer": "",
-   "audience": "",
+   "audience": "77%",
    "watched_by": [
     "Ghazal"
    ]
@@ -3369,13 +3440,13 @@
    "trailer": "https://www.youtube.com/results?search_query=Jo+Koy%3A+Live+from+the+Los+Angeles+Forum+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2022",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
+   "rt_url": "https://www.rottentomatoes.com/m/jo_koy_live_from_the_la_forum",
    "tomatometer": "",
-   "audience": "",
+   "audience": "77%",
    "watched_by": [
     "Ghazal"
    ]
@@ -3391,13 +3462,13 @@
    "trailer": "https://www.youtube.com/results?search_query=The+Sleepover+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2020",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/the_sleepover",
+   "tomatometer": "67%",
+   "audience": "69%",
    "watched_by": [
     "Ghazal"
    ]
@@ -3413,13 +3484,13 @@
    "trailer": "https://www.youtube.com/results?search_query=Spy+Kids+2%3A+The+Island+of+Lost+Dreams+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2002",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/spy_kids_2_island_of_lost_dreams",
+   "tomatometer": "75%",
+   "audience": "40%",
    "watched_by": [
     "Ghazal"
    ]
@@ -3435,13 +3506,13 @@
    "trailer": "https://www.youtube.com/results?search_query=Spy+Kids+3%3A+Game+Over+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2003",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/spy_kids_3d_game_over",
+   "tomatometer": "44%",
+   "audience": "25%",
    "watched_by": [
     "Ghazal"
    ]
@@ -3457,13 +3528,13 @@
    "trailer": "https://www.youtube.com/results?search_query=Spy+Kids%3A+Armageddon+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2023",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/spy_kids_armageddon",
+   "tomatometer": "55%",
+   "audience": "40%",
    "watched_by": [
     "Ghazal",
     "Liam"
@@ -3480,13 +3551,13 @@
    "trailer": "https://www.youtube.com/results?search_query=Captain+Underpants%3A+The+First+Epic+Movie+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2017",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/captain_underpants_the_first_epic_movie",
+   "tomatometer": "87%",
+   "audience": "63%",
    "watched_by": [
     "Ghazal"
    ]
@@ -3502,13 +3573,13 @@
    "trailer": "https://www.youtube.com/results?search_query=Puss+in+Boots%3A+The+Last+Wish+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2022",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/puss_in_boots_the_last_wish",
+   "tomatometer": "95%",
+   "audience": "94%",
    "watched_by": [
     "Ghazal"
    ]
@@ -3524,13 +3595,13 @@
    "trailer": "https://www.youtube.com/results?search_query=Space+Jam%3A+A+New+Legacy+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2021",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/space_jam_a_new_legacy",
+   "tomatometer": "25%",
+   "audience": "79%",
    "watched_by": [
     "Ghazal"
    ]
@@ -3546,13 +3617,13 @@
    "trailer": "https://www.youtube.com/results?search_query=The+Angry+Birds+Movie+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2016",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/the_angry_birds_movie",
+   "tomatometer": "44%",
+   "audience": "48%",
    "watched_by": [
     "Ghazal"
    ]
@@ -3568,13 +3639,13 @@
    "trailer": "https://www.youtube.com/results?search_query=The+Boss+Baby+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2017",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/the_boss_baby",
+   "tomatometer": "53%",
+   "audience": "51%",
    "watched_by": [
     "Ghazal"
    ]
@@ -3590,13 +3661,13 @@
    "trailer": "https://www.youtube.com/results?search_query=Dumb+and+Dumber+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "1994",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/dumb_and_dumber",
+   "tomatometer": "69%",
+   "audience": "84%",
    "watched_by": [
     "Ghazal"
    ]
@@ -3612,13 +3683,13 @@
    "trailer": "https://www.youtube.com/results?search_query=Casper+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "1995",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/casper",
+   "tomatometer": "59%",
+   "audience": "51%",
    "watched_by": [
     "Ghazal"
    ]
@@ -3634,13 +3705,13 @@
    "trailer": "https://www.youtube.com/results?search_query=Benji+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2018",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/benji_2018",
+   "tomatometer": "56%",
+   "audience": "70%",
    "watched_by": [
     "Ghazal"
    ]
@@ -3656,13 +3727,13 @@
    "trailer": "https://www.youtube.com/results?search_query=Matilda+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "1996",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/1072107-matilda",
+   "tomatometer": "90%",
+   "audience": "73%",
    "watched_by": [
     "Ghazal"
    ]
@@ -3678,13 +3749,13 @@
    "trailer": "https://www.youtube.com/results?search_query=Roald+Dahl%27s+Matilda+The+Musical+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2022",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/roald_dahls_matilda_the_musical",
+   "tomatometer": "93%",
+   "audience": "71%",
    "watched_by": [
     "Ghazal"
    ]
@@ -3700,13 +3771,13 @@
    "trailer": "https://www.youtube.com/results?search_query=The+Karate+Kid+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "1984",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/karate_kid",
+   "tomatometer": "81%",
+   "audience": "83%",
    "watched_by": [
     "Ghazal"
    ]
@@ -3722,13 +3793,13 @@
    "trailer": "https://www.youtube.com/results?search_query=My+Girl+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "1991",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/1037649-my_girl",
+   "tomatometer": "57%",
+   "audience": "77%",
    "watched_by": [
     "Ghazal"
    ]
@@ -3744,13 +3815,13 @@
    "trailer": "https://www.youtube.com/results?search_query=Free+Willy+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "1993",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/free_willy",
+   "tomatometer": "71%",
+   "audience": "50%",
    "watched_by": [
     "Ghazal"
    ]
@@ -3766,13 +3837,13 @@
    "trailer": "https://www.youtube.com/results?search_query=YES+DAY+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2021",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/yes_day",
+   "tomatometer": "52%",
+   "audience": "55%",
    "watched_by": [
     "Ghazal"
    ]
@@ -3788,13 +3859,13 @@
    "trailer": "https://www.youtube.com/results?search_query=Family+Switch+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2023",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/family_switch",
+   "tomatometer": "47%",
+   "audience": "43%",
    "watched_by": [
     "Ghazal",
     "Ella"
@@ -3811,13 +3882,13 @@
    "trailer": "https://www.youtube.com/results?search_query=You+Are+So+Not+Invited+to+My+Bat+Mitzvah+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2023",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/you_are_so_not_invited_to_my_bat_mitzvah",
+   "tomatometer": "91%",
+   "audience": "60%",
    "watched_by": [
     "Ghazal"
    ]
@@ -3833,13 +3904,13 @@
    "trailer": "https://www.youtube.com/results?search_query=Madagascar%3A+Escape+2+Africa+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2008",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/madagascar_escape_2_africa",
+   "tomatometer": "64%",
+   "audience": "66%",
    "watched_by": [
     "Ghazal"
    ]
@@ -3855,13 +3926,13 @@
    "trailer": "https://www.youtube.com/results?search_query=The+Addams+Family+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2019",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/the_addams_family_2019",
+   "tomatometer": "46%",
+   "audience": "70%",
    "watched_by": [
     "Ghazal"
    ]
@@ -3877,13 +3948,13 @@
    "trailer": "https://www.youtube.com/results?search_query=Space+Jam+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "1996",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/space_jam",
+   "tomatometer": "52%",
+   "audience": "63%",
    "watched_by": [
     "Ghazal"
    ]
@@ -3899,13 +3970,13 @@
    "trailer": "https://www.youtube.com/results?search_query=The+Speed+Cubers+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2020",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/the_speed_cubers",
+   "tomatometer": "100%",
+   "audience": "86%",
    "watched_by": [
     "Ghazal"
    ]
@@ -3921,13 +3992,13 @@
    "trailer": "https://www.youtube.com/results?search_query=The+Christmas+Chronicles+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2018",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/the_christmas_chronicles",
+   "tomatometer": "67%",
+   "audience": "76%",
    "watched_by": [
     "Ghazal",
     "Ella"
@@ -3944,13 +4015,13 @@
    "trailer": "https://www.youtube.com/results?search_query=Best.+Christmas.+Ever%21+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2023",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/best_christmas_ever",
+   "tomatometer": "40%",
+   "audience": "20%",
    "watched_by": [
     "Ghazal"
    ]
@@ -3966,13 +4037,13 @@
    "trailer": "https://www.youtube.com/results?search_query=The+Claus+Family+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2020",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
+   "rt_url": "https://www.rottentomatoes.com/m/the_claus_family",
    "tomatometer": "",
-   "audience": "",
+   "audience": "34%",
    "watched_by": [
     "Ghazal",
     "Ella"
@@ -3989,11 +4060,11 @@
    "trailer": "https://www.youtube.com/results?search_query=Disaster+Holiday+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2024",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
+   "rt_url": "https://www.rottentomatoes.com/m/disaster_holiday",
    "tomatometer": "",
    "audience": "",
    "watched_by": [
@@ -4011,13 +4082,13 @@
    "trailer": "https://www.youtube.com/results?search_query=Kiss+the+Ground+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2020",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/kiss_the_ground",
+   "tomatometer": "88%",
+   "audience": "99%",
    "watched_by": [
     "Ghazal"
    ]
@@ -4033,13 +4104,13 @@
    "trailer": "https://www.youtube.com/results?search_query=The+Game+Changers+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2018",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/the_game_changers",
+   "tomatometer": "67%",
+   "audience": "99%",
    "watched_by": [
     "Ghazal"
    ]
@@ -4055,13 +4126,13 @@
    "trailer": "https://www.youtube.com/results?search_query=Forks+Over+Knives+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2011",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/forks_over_knives",
+   "tomatometer": "61%",
+   "audience": "79%",
    "watched_by": [
     "Ghazal"
    ]
@@ -4077,13 +4148,13 @@
    "trailer": "https://www.youtube.com/results?search_query=The+Social+Dilemma+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2020",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/the_social_dilemma",
+   "tomatometer": "84%",
+   "audience": "83%",
    "watched_by": [
     "Ghazal"
    ]
@@ -4099,13 +4170,13 @@
    "trailer": "https://www.youtube.com/results?search_query=Becoming+Led+Zeppelin+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2025",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/becoming_led_zeppelin",
+   "tomatometer": "85%",
+   "audience": "95%",
    "watched_by": [
     "Ghazal"
    ]
@@ -4121,13 +4192,13 @@
    "trailer": "https://www.youtube.com/results?search_query=Miss+Americana+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2020",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/miss_americana",
+   "tomatometer": "91%",
+   "audience": "91%",
    "watched_by": [
     "Ghazal"
    ]
@@ -4143,13 +4214,13 @@
    "trailer": "https://www.youtube.com/results?search_query=HOMECOMING%3A+A+film+by+Beyonc%C3%A9+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2019",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/homecoming_a_film_by_beyonce",
+   "tomatometer": "98%",
+   "audience": "87%",
    "watched_by": [
     "Ghazal"
    ]
@@ -4165,13 +4236,13 @@
    "trailer": "https://www.youtube.com/results?search_query=Silver+Linings+Playbook+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2012",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/silver_linings_playbook",
+   "tomatometer": "92%",
+   "audience": "86%",
    "watched_by": [
     "Ghazal"
    ]
@@ -4187,13 +4258,13 @@
    "trailer": "https://www.youtube.com/results?search_query=Django+Unchained+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2012",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/django_unchained_2012",
+   "tomatometer": "87%",
+   "audience": "92%",
    "watched_by": [
     "Ghazal"
    ]
@@ -4209,13 +4280,13 @@
    "trailer": "https://www.youtube.com/results?search_query=The+Irishman+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2019",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/the_irishman",
+   "tomatometer": "95%",
+   "audience": "86%",
    "watched_by": [
     "Ghazal"
    ]
@@ -4231,13 +4302,13 @@
    "trailer": "https://www.youtube.com/results?search_query=American+Hustle+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2013",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/american_hustle",
+   "tomatometer": "92%",
+   "audience": "74%",
    "watched_by": [
     "Ghazal"
    ]
@@ -4253,13 +4324,13 @@
    "trailer": "https://www.youtube.com/results?search_query=Murder+Mystery+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2019",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/murder_mystery",
+   "tomatometer": "43%",
+   "audience": "47%",
    "watched_by": [
     "Ghazal"
    ]
@@ -4275,13 +4346,13 @@
    "trailer": "https://www.youtube.com/results?search_query=Murder+Mystery+2+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2023",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/murder_mystery_2",
+   "tomatometer": "45%",
+   "audience": "45%",
    "watched_by": [
     "Ghazal"
    ]
@@ -4297,13 +4368,13 @@
    "trailer": "https://www.youtube.com/results?search_query=Red+Notice+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2021",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/red_notice",
+   "tomatometer": "36%",
+   "audience": "92%",
    "watched_by": [
     "Ghazal"
    ]
@@ -4319,13 +4390,13 @@
    "trailer": "https://www.youtube.com/results?search_query=Always+Be+My+Maybe+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2019",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/always_be_my_maybe_2019",
+   "tomatometer": "89%",
+   "audience": "80%",
    "watched_by": [
     "Ghazal"
    ]
@@ -4341,13 +4412,13 @@
    "trailer": "https://www.youtube.com/results?search_query=Lee+Daniels%27+The+Butler+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2013",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/lee_daniels_the_butler",
+   "tomatometer": "72%",
+   "audience": "78%",
    "watched_by": [
     "Ghazal"
    ]
@@ -4366,10 +4437,13 @@
    "year": "2019",
    "when": "",
    "added": "2026-12-04",
-   "watched": false,
+   "watched": true,
    "rt_url": "https://www.rottentomatoes.com/m/dave_chappelle_sticks_and_stones",
    "tomatometer": "42",
-   "audience": "98"
+   "audience": "98",
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "Dave Chappelle: What's in a Name?",
@@ -4385,10 +4459,13 @@
    "year": "2022",
    "when": "",
    "added": "2026-12-04",
-   "watched": false,
+   "watched": true,
    "rt_url": "",
    "tomatometer": "",
-   "audience": ""
+   "audience": "",
+   "watched_by": [
+    "Ghazal"
+   ]
   },
   {
    "title": "Dave Chappelle: 8:46",
@@ -4462,9 +4539,9 @@
    "when": "",
    "added": "2026-12-04",
    "watched": false,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": ""
+   "rt_url": "https://www.rottentomatoes.com/m/block_party",
+   "tomatometer": "93%",
+   "audience": "74%"
   },
   {
    "title": "Dave Chappelle: The Kennedy Center Mark Twain Prize",
@@ -4537,7 +4614,7 @@
    "section": "family",
    "group": "heist",
    "kind": "Film",
-   "source": "rec",
+   "source": "yours",
    "note": "Rounds out the trilogy. The crew gets revenge on Al Pacino's casino boss.",
    "watch": "https://www.justwatch.com/us/search?q=Ocean%27s+Thirteen",
    "trailer": "https://www.youtube.com/results?search_query=Ocean%27s+Thirteen+2007+official+trailer",
@@ -4669,9 +4746,9 @@
    "when": "",
    "added": "2026-12-04",
    "watched": false,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": ""
+   "rt_url": "https://www.rottentomatoes.com/m/1020130-sting",
+   "tomatometer": "93%",
+   "audience": "95%"
   },
   {
    "title": "Mission: Impossible – Ghost Protocol",
@@ -4767,9 +4844,9 @@
    "when": "",
    "added": "2026-12-04",
    "watched": false,
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": "",
+   "rt_url": "https://www.rottentomatoes.com/m/1021312-three_amigos",
+   "tomatometer": "44%",
+   "audience": "67%",
    "rt_exempt": "Steve Martin"
   },
   {
@@ -5111,7 +5188,7 @@
    "trailer": "https://www.youtube.com/results?search_query=Penguins+of+Madagascar%3A+The+Movie+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2014",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
@@ -5119,9 +5196,9 @@
     "Ella",
     "Liam"
    ],
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": ""
+   "rt_url": "https://www.rottentomatoes.com/m/penguins_of_madagascar",
+   "tomatometer": "74%",
+   "audience": "63%"
   },
   {
    "title": "Despicable Me 2",
@@ -5134,16 +5211,16 @@
    "trailer": "https://www.youtube.com/results?search_query=Despicable+Me+2+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2013",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
    "watched_by": [
     "Ella"
    ],
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": ""
+   "rt_url": "https://www.rottentomatoes.com/m/despicable_me_2",
+   "tomatometer": "75%",
+   "audience": "85%"
   },
   {
    "title": "Christmas on Mistletoe Farm",
@@ -5156,16 +5233,16 @@
    "trailer": "https://www.youtube.com/results?search_query=Christmas+on+Mistletoe+Farm+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2022",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
    "watched_by": [
     "Ella"
    ],
-   "rt_url": "",
+   "rt_url": "https://www.rottentomatoes.com/m/christmas_on_mistletoe_farm",
    "tomatometer": "",
-   "audience": ""
+   "audience": "35%"
   },
   {
    "title": "The Royal Treatment",
@@ -5178,7 +5255,7 @@
    "trailer": "https://www.youtube.com/results?search_query=The+Royal+Treatment+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2022",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
@@ -5186,9 +5263,9 @@
     "Ella",
     "Liam"
    ],
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": ""
+   "rt_url": "https://www.rottentomatoes.com/m/the_royal_treatment",
+   "tomatometer": "35%",
+   "audience": "38%"
   },
   {
    "title": "The Garfield Movie",
@@ -5201,16 +5278,16 @@
    "trailer": "https://www.youtube.com/results?search_query=The+Garfield+Movie+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2024",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
    "watched_by": [
     "Ella"
    ],
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": ""
+   "rt_url": "https://www.rottentomatoes.com/m/the_garfield_movie",
+   "tomatometer": "36%",
+   "audience": "79%"
   },
   {
    "title": "The Emoji Movie",
@@ -5223,16 +5300,16 @@
    "trailer": "https://www.youtube.com/results?search_query=The+Emoji+Movie+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2017",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
    "watched_by": [
     "Ella"
    ],
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": ""
+   "rt_url": "https://www.rottentomatoes.com/m/the_emoji_movie",
+   "tomatometer": "6%",
+   "audience": "36%"
   },
   {
    "title": "True Spirit",
@@ -5245,16 +5322,16 @@
    "trailer": "https://www.youtube.com/results?search_query=True+Spirit+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2023",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
    "watched_by": [
     "Ella"
    ],
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": ""
+   "rt_url": "https://www.rottentomatoes.com/m/true_spirit",
+   "tomatometer": "74%",
+   "audience": "72%"
   },
   {
    "title": "The Bad Guys: A Very Bad Holiday",
@@ -5267,16 +5344,16 @@
    "trailer": "https://www.youtube.com/results?search_query=The+Bad+Guys%3A+A+Very+Bad+Holiday+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2023",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
    "watched_by": [
     "Ella"
    ],
-   "rt_url": "",
+   "rt_url": "https://www.rottentomatoes.com/m/the_bad_guys_a_very_bad_holiday",
    "tomatometer": "",
-   "audience": ""
+   "audience": "45%"
   },
   {
    "title": "Free Rein: The Twelve Neighs of Christmas",
@@ -5333,16 +5410,16 @@
    "trailer": "https://www.youtube.com/results?search_query=A+2nd+Chance+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2011",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
    "watched_by": [
     "Ella"
    ],
-   "rt_url": "",
+   "rt_url": "https://www.rottentomatoes.com/m/a_2nd_chance",
    "tomatometer": "",
-   "audience": ""
+   "audience": "66%"
   },
   {
    "title": "Minions",
@@ -5355,16 +5432,16 @@
    "trailer": "https://www.youtube.com/results?search_query=Minions+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2015",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
    "watched_by": [
     "Ella"
    ],
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": ""
+   "rt_url": "https://www.rottentomatoes.com/m/minions",
+   "tomatometer": "55%",
+   "audience": "49%"
   },
   {
    "title": "GO! The Unforgettable Party",
@@ -5399,16 +5476,16 @@
    "trailer": "https://www.youtube.com/results?search_query=Slumberland+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2022",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
    "watched_by": [
     "Ella"
    ],
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": ""
+   "rt_url": "https://www.rottentomatoes.com/m/slumberland",
+   "tomatometer": "42%",
+   "audience": "85%"
   },
   {
    "title": "Think Like a Dog",
@@ -5421,16 +5498,16 @@
    "trailer": "https://www.youtube.com/results?search_query=Think+Like+a+Dog+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2020",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
    "watched_by": [
     "Ella"
    ],
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": ""
+   "rt_url": "https://www.rottentomatoes.com/m/think_like_a_dog",
+   "tomatometer": "70%",
+   "audience": "49%"
   },
   {
    "title": "Barbie & Chelsea: The Lost Birthday",
@@ -5487,16 +5564,16 @@
    "trailer": "https://www.youtube.com/results?search_query=Barbie+Mermaid+Power+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2021",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
    "watched_by": [
     "Ella"
    ],
-   "rt_url": "",
+   "rt_url": "https://www.rottentomatoes.com/m/barbie_mermaid_power",
    "tomatometer": "",
-   "audience": ""
+   "audience": "42%"
   },
   {
    "title": "Barbie Epic Road Trip",
@@ -5531,16 +5608,16 @@
    "trailer": "https://www.youtube.com/results?search_query=Jessica+Darling%27s+It+List+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2016",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
    "watched_by": [
     "Ella"
    ],
-   "rt_url": "",
+   "rt_url": "https://www.rottentomatoes.com/m/jessica_darlings_it_list",
    "tomatometer": "",
-   "audience": ""
+   "audience": "71%"
   },
   {
    "title": "The Claus Family 2",
@@ -5553,16 +5630,16 @@
    "trailer": "https://www.youtube.com/results?search_query=The+Claus+Family+2+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2021",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
    "watched_by": [
     "Ella"
    ],
-   "rt_url": "",
+   "rt_url": "https://www.rottentomatoes.com/m/the_claus_family_2",
    "tomatometer": "",
-   "audience": ""
+   "audience": "40%"
   },
   {
    "title": "The Christmas Chronicles: Part Two",
@@ -5575,16 +5652,16 @@
    "trailer": "https://www.youtube.com/results?search_query=The+Christmas+Chronicles%3A+Part+Two+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2020",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
    "watched_by": [
     "Ella"
    ],
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": ""
+   "rt_url": "https://www.rottentomatoes.com/m/the_christmas_chronicles_2",
+   "tomatometer": "66%",
+   "audience": "46%"
   },
   {
    "title": "Elf Pets: Santa’s St. Bernards Save Christmas",
@@ -5597,14 +5674,14 @@
    "trailer": "https://www.youtube.com/results?search_query=Elf+Pets%3A+Santa%E2%80%99s+St.+Bernards+Save+Christmas+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2018",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
    "watched_by": [
     "Ella"
    ],
-   "rt_url": "",
+   "rt_url": "https://www.rottentomatoes.com/m/elf_pets_santas_st_bernards_save_christmas",
    "tomatometer": "",
    "audience": ""
   },
@@ -5619,16 +5696,16 @@
    "trailer": "https://www.youtube.com/results?search_query=Dance+Dreams%3A+Hot+Chocolate+Nutcracker+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2020",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
    "watched_by": [
     "Ella"
    ],
-   "rt_url": "",
+   "rt_url": "https://www.rottentomatoes.com/m/dance_dreams_hot_chocolate_nutcracker",
    "tomatometer": "",
-   "audience": ""
+   "audience": "100%"
   },
   {
    "title": "Home Team",
@@ -5641,7 +5718,7 @@
    "trailer": "https://www.youtube.com/results?search_query=Home+Team+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2022",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
@@ -5649,9 +5726,9 @@
     "Ella",
     "Liam"
    ],
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": ""
+   "rt_url": "https://www.rottentomatoes.com/m/home_team_2022",
+   "tomatometer": "22%",
+   "audience": "63%"
   },
   {
    "title": "Project Mc²: Happy Birthday to You!",
@@ -5686,16 +5763,16 @@
    "trailer": "https://www.youtube.com/results?search_query=Jinxed+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2013",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
    "watched_by": [
     "Ella"
    ],
-   "rt_url": "",
+   "rt_url": "https://www.rottentomatoes.com/m/jinxed_2013",
    "tomatometer": "",
-   "audience": ""
+   "audience": "73%"
   },
   {
    "title": "Big Time Movie",
@@ -5708,16 +5785,16 @@
    "trailer": "https://www.youtube.com/results?search_query=Big+Time+Movie+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2012",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
    "watched_by": [
     "Ella"
    ],
-   "rt_url": "",
+   "rt_url": "https://www.rottentomatoes.com/m/big_time_movie",
    "tomatometer": "",
-   "audience": ""
+   "audience": "75%"
   },
   {
    "title": "Dog Gone",
@@ -5730,16 +5807,16 @@
    "trailer": "https://www.youtube.com/results?search_query=Dog+Gone+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2023",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
    "watched_by": [
     "Ella"
    ],
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": ""
+   "rt_url": "https://www.rottentomatoes.com/m/dog_gone",
+   "tomatometer": "43%",
+   "audience": "67%"
   },
   {
    "title": "Airplane Mode",
@@ -5752,16 +5829,16 @@
    "trailer": "https://www.youtube.com/results?search_query=Airplane+Mode+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2019",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
    "watched_by": [
     "Ella"
    ],
-   "rt_url": "",
+   "rt_url": "https://www.rottentomatoes.com/m/airplane_mode_2019",
    "tomatometer": "",
-   "audience": ""
+   "audience": "21%"
   },
   {
    "title": "Back of the Net",
@@ -5774,16 +5851,16 @@
    "trailer": "https://www.youtube.com/results?search_query=Back+of+the+Net+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2019",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
    "watched_by": [
     "Ella"
    ],
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": ""
+   "rt_url": "https://www.rottentomatoes.com/m/back_of_the_net",
+   "tomatometer": "50%",
+   "audience": "33%"
   },
   {
    "title": "Zookeeper",
@@ -5796,16 +5873,16 @@
    "trailer": "https://www.youtube.com/results?search_query=Zookeeper+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2011",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
    "watched_by": [
     "Ella"
    ],
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": ""
+   "rt_url": "https://www.rottentomatoes.com/m/zookeeper",
+   "tomatometer": "12%",
+   "audience": "41%"
   },
   {
    "title": "100 Things to do Before High School",
@@ -5825,7 +5902,7 @@
    "watched_by": [
     "Ella"
    ],
-   "rt_url": "",
+   "rt_url": "https://www.rottentomatoes.com/tv/100_things_to_do_before_high_school",
    "tomatometer": "",
    "audience": ""
   },
@@ -5840,16 +5917,16 @@
    "trailer": "https://www.youtube.com/results?search_query=Feel+the+Beat+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2020",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
    "watched_by": [
     "Ella"
    ],
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": ""
+   "rt_url": "https://www.rottentomatoes.com/m/feel_the_beat",
+   "tomatometer": "53%",
+   "audience": "55%"
   },
   {
    "title": "Shark Tale",
@@ -5862,16 +5939,16 @@
    "trailer": "https://www.youtube.com/results?search_query=Shark+Tale+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2004",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
    "watched_by": [
     "Ella"
    ],
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": ""
+   "rt_url": "https://www.rottentomatoes.com/m/shark_tale",
+   "tomatometer": "34%",
+   "audience": "47%"
   },
   {
    "title": "Nanny McPhee",
@@ -5884,16 +5961,16 @@
    "trailer": "https://www.youtube.com/results?search_query=Nanny+McPhee+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2005",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
    "watched_by": [
     "Ella"
    ],
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": ""
+   "rt_url": "https://www.rottentomatoes.com/m/nanny_mcphee",
+   "tomatometer": "74%",
+   "audience": "64%"
   },
   {
    "title": "Pets United",
@@ -5906,16 +5983,16 @@
    "trailer": "https://www.youtube.com/results?search_query=Pets+United+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2020",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
    "watched_by": [
     "Ella"
    ],
-   "rt_url": "",
+   "rt_url": "https://www.rottentomatoes.com/m/pets_united",
    "tomatometer": "",
-   "audience": ""
+   "audience": "10%"
   },
   {
    "title": "Ivy + Bean: The Ghost That Had to Go",
@@ -5928,16 +6005,16 @@
    "trailer": "https://www.youtube.com/results?search_query=Ivy+%2B+Bean%3A+The+Ghost+That+Had+to+Go+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2022",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
    "watched_by": [
     "Ella"
    ],
-   "rt_url": "",
+   "rt_url": "https://www.rottentomatoes.com/m/ivy_and_bean_the_ghost_that_had_to_go",
    "tomatometer": "",
-   "audience": ""
+   "audience": "78%"
   },
   {
    "title": "The Water Man",
@@ -5950,16 +6027,16 @@
    "trailer": "https://www.youtube.com/results?search_query=The+Water+Man+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2020",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
    "watched_by": [
     "Ella"
    ],
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": ""
+   "rt_url": "https://www.rottentomatoes.com/m/the_water_man",
+   "tomatometer": "78%",
+   "audience": "69%"
   },
   {
    "title": "The Parent Trap",
@@ -5972,16 +6049,16 @@
    "trailer": "https://www.youtube.com/results?search_query=The+Parent+Trap+trailer",
    "service": "Disney+",
    "rating": "",
-   "year": "",
+   "year": "1998",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
    "watched_by": [
     "Ella"
    ],
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": ""
+   "rt_url": "https://www.rottentomatoes.com/m/1083414-parent_trap",
+   "tomatometer": "90%",
+   "audience": "71%"
   },
   {
    "title": "Encanto",
@@ -5994,16 +6071,16 @@
    "trailer": "https://www.youtube.com/results?search_query=Encanto+trailer",
    "service": "Disney+",
    "rating": "",
-   "year": "",
+   "year": "2021",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
    "watched_by": [
     "Ella"
    ],
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": ""
+   "rt_url": "https://www.rottentomatoes.com/m/encanto_2021",
+   "tomatometer": "92%",
+   "audience": "93%"
   },
   {
    "title": "Paddington",
@@ -6016,16 +6093,16 @@
    "trailer": "https://www.youtube.com/results?search_query=Paddington+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2014",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
    "watched_by": [
     "Liam"
    ],
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": ""
+   "rt_url": "https://www.rottentomatoes.com/m/paddington",
+   "tomatometer": "96%",
+   "audience": "81%"
   },
   {
    "title": "KPop Demon Hunters",
@@ -6038,16 +6115,16 @@
    "trailer": "https://www.youtube.com/results?search_query=KPop+Demon+Hunters+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2025",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
    "watched_by": [
     "Liam"
    ],
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": ""
+   "rt_url": "https://www.rottentomatoes.com/m/kpop_demon_hunters",
+   "tomatometer": "92%",
+   "audience": "99%"
   },
   {
    "title": "The Lego Movie",
@@ -6060,16 +6137,16 @@
    "trailer": "https://www.youtube.com/results?search_query=The+Lego+Movie+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2014",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
    "watched_by": [
     "Liam"
    ],
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": ""
+   "rt_url": "https://www.rottentomatoes.com/m/the_lego_movie",
+   "tomatometer": "96%",
+   "audience": "87%"
   },
   {
    "title": "Annie",
@@ -6082,16 +6159,16 @@
    "trailer": "https://www.youtube.com/results?search_query=Annie+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2014",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
    "watched_by": [
     "Liam"
    ],
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": ""
+   "rt_url": "https://www.rottentomatoes.com/m/annie_2012",
+   "tomatometer": "28%",
+   "audience": "59%"
   },
   {
    "title": "DJ Cinderella",
@@ -6104,16 +6181,16 @@
    "trailer": "https://www.youtube.com/results?search_query=DJ+Cinderella+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2019",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
    "watched_by": [
     "Liam"
    ],
-   "rt_url": "",
+   "rt_url": "https://www.rottentomatoes.com/m/dj_cinderella",
    "tomatometer": "",
-   "audience": ""
+   "audience": "50%"
   },
   {
    "title": "We Can Be Heroes",
@@ -6126,16 +6203,16 @@
    "trailer": "https://www.youtube.com/results?search_query=We+Can+Be+Heroes+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2020",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
    "watched_by": [
     "Liam"
    ],
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": ""
+   "rt_url": "https://www.rottentomatoes.com/m/we_can_be_heroes_2021",
+   "tomatometer": "76%",
+   "audience": "40%"
   },
   {
    "title": "Kung Fu Panda 4",
@@ -6148,16 +6225,16 @@
    "trailer": "https://www.youtube.com/results?search_query=Kung+Fu+Panda+4+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2024",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
    "watched_by": [
     "Liam"
    ],
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": ""
+   "rt_url": "https://www.rottentomatoes.com/m/kung_fu_panda_4",
+   "tomatometer": "71%",
+   "audience": "84%"
   },
   {
    "title": "13: The Musical",
@@ -6170,16 +6247,16 @@
    "trailer": "https://www.youtube.com/results?search_query=13%3A+The+Musical+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2022",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
    "watched_by": [
     "Liam"
    ],
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": ""
+   "rt_url": "https://www.rottentomatoes.com/m/13_the_musical",
+   "tomatometer": "60%",
+   "audience": "34%"
   },
   {
    "title": "Tall Girl 2",
@@ -6192,16 +6269,16 @@
    "trailer": "https://www.youtube.com/results?search_query=Tall+Girl+2+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2022",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
    "watched_by": [
     "Liam"
    ],
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": ""
+   "rt_url": "https://www.rottentomatoes.com/m/tall_girl_2",
+   "tomatometer": "71%",
+   "audience": "30%"
   },
   {
    "title": "Tall Girl",
@@ -6214,16 +6291,16 @@
    "trailer": "https://www.youtube.com/results?search_query=Tall+Girl+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2019",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
    "watched_by": [
     "Liam"
    ],
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": ""
+   "rt_url": "https://www.rottentomatoes.com/m/tall_girl",
+   "tomatometer": "42%",
+   "audience": "24%"
   },
   {
    "title": "The Super Mario Bros. Movie",
@@ -6236,16 +6313,16 @@
    "trailer": "https://www.youtube.com/results?search_query=The+Super+Mario+Bros.+Movie+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2023",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
    "watched_by": [
     "Liam"
    ],
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": ""
+   "rt_url": "https://www.rottentomatoes.com/m/the_super_mario_bros_movie",
+   "tomatometer": "58%",
+   "audience": "95%"
   },
   {
    "title": "Horizon",
@@ -6280,16 +6357,16 @@
    "trailer": "https://www.youtube.com/results?search_query=Spy+Kids%3A+All+the+Time+in+the+World+trailer",
    "service": "Netflix",
    "rating": "",
-   "year": "",
+   "year": "2011",
    "when": "",
    "added": "2026-12-04",
    "watched": true,
    "watched_by": [
     "Liam"
    ],
-   "rt_url": "",
-   "tomatometer": "",
-   "audience": ""
+   "rt_url": "https://www.rottentomatoes.com/m/spy_kids_all_the_time_in_the_world_in_4d",
+   "tomatometer": "24%",
+   "audience": "36%"
   },
   {
    "title": "Your Brain: Who's in Control? (NOVA)",
@@ -6471,6 +6548,589 @@
    "added": "2026-12-27",
    "watched": false,
    "watched_by": []
+  },
+  {
+   "title": "Home Alone 2: Lost in New York",
+   "section": "family",
+   "group": "all",
+   "kind": "Film",
+   "source": "yours",
+   "note": "Kevin ends up alone in New York City with his dad's credit card, and runs into the Wet Bandits again.",
+   "watch": "https://www.justwatch.com/us/search?q=Home+Alone+2%3A+Lost+in+New+York",
+   "trailer": "https://www.youtube.com/results?search_query=Home+Alone+2%3A+Lost+in+New+York+1992+official+trailer",
+   "service": "Disney+",
+   "rating": "PG",
+   "year": "1992",
+   "when": "",
+   "added": "2027-01-01",
+   "watched": true,
+   "watched_by": [
+    "Ella"
+   ],
+   "rt_url": "https://www.rottentomatoes.com/m/home_alone_2_lost_in_new_york",
+   "tomatometer": "35%",
+   "audience": "63%"
+  },
+  {
+   "title": "Path of the Panther",
+   "section": "nature",
+   "group": "",
+   "kind": "Documentary",
+   "source": "yours",
+   "note": "Nat Geo's film on the last wild Florida panthers, shot over years with camera traps by photographer Carlton Ward Jr.",
+   "watch": "https://www.justwatch.com/us/search?q=Path+of+the+Panther",
+   "trailer": "https://www.youtube.com/results?search_query=Path+of+the+Panther+2023+official+trailer",
+   "service": "Disney+",
+   "rating": "PG",
+   "year": "2023",
+   "when": "",
+   "added": "2027-01-01",
+   "watched": true,
+   "watched_by": [
+    "Family"
+   ],
+   "rt_url": "https://www.rottentomatoes.com/m/path_of_the_panther",
+   "tomatometer": "",
+   "audience": "96%"
+  },
+  {
+   "title": "The Bourne Identity",
+   "section": "adult",
+   "group": "",
+   "kind": "Film",
+   "source": "yours",
+   "note": "Matt Damon as an amnesiac who discovers he's a trained assassin being hunted by the CIA. It's on your Netflix My List and you started it Dec 4.",
+   "watch": "https://www.justwatch.com/us/search?q=The+Bourne+Identity",
+   "trailer": "https://www.youtube.com/results?search_query=The+Bourne+Identity+2002+official+trailer",
+   "service": "Netflix",
+   "rating": "PG-13",
+   "year": "2002",
+   "when": "",
+   "added": "2027-01-01",
+   "watched": false,
+   "watched_by": [],
+   "rt_url": "https://www.rottentomatoes.com/m/bourne_identity",
+   "tomatometer": "84%",
+   "audience": "93%"
+  },
+  {
+   "title": "Operation Varsity Blues: The College Admissions Scandal",
+   "section": "adult",
+   "group": "",
+   "kind": "Documentary",
+   "source": "yours",
+   "note": "How fixer Rick Singer got wealthy families' kids into elite colleges, told with re-enacted wiretap calls. From your Netflix My List.",
+   "watch": "https://www.justwatch.com/us/search?q=Operation+Varsity+Blues%3A+The+College+Admissions+Scandal",
+   "trailer": "https://www.youtube.com/results?search_query=Operation+Varsity+Blues%3A+The+College+Admissions+Scandal+2021+official+trailer",
+   "service": "Netflix",
+   "rating": "R",
+   "year": "2021",
+   "when": "",
+   "added": "2027-01-01",
+   "watched": false,
+   "watched_by": [],
+   "rt_url": "https://www.rottentomatoes.com/m/operation_varsity_blues_the_college_admissions_scandal",
+   "tomatometer": "88%",
+   "audience": "73%"
+  },
+  {
+   "title": "Champions",
+   "section": "family",
+   "group": "all",
+   "kind": "Film",
+   "source": "yours",
+   "note": "Woody Harrelson as a disgraced minor-league coach sentenced to coach a basketball team of players with intellectual disabilities. Big-hearted and funny. From your Netflix My List.",
+   "watch": "https://www.justwatch.com/us/search?q=Champions",
+   "trailer": "https://www.youtube.com/results?search_query=Champions+2023+official+trailer",
+   "service": "Netflix",
+   "rating": "PG-13",
+   "year": "2023",
+   "when": "",
+   "added": "2027-01-01",
+   "watched": false,
+   "watched_by": [],
+   "rt_url": "https://www.rottentomatoes.com/m/champions_2022",
+   "tomatometer": "59%",
+   "audience": "94%"
+  },
+  {
+   "title": "Jo Koy: Blue in the Face",
+   "section": "comedy",
+   "group": "solo",
+   "kind": "Stand-up special",
+   "source": "yours",
+   "note": "Jo Koy's September 2026 Netflix hour, more family and Filipino-mom stories. From your Netflix My List.",
+   "watch": "https://www.justwatch.com/us/search?q=Jo+Koy%3A+Blue+in+the+Face",
+   "trailer": "https://www.youtube.com/results?search_query=Jo+Koy%3A+Blue+in+the+Face+2026+official+trailer",
+   "service": "Netflix",
+   "rating": "TV-MA",
+   "year": "2026",
+   "when": "",
+   "added": "2027-01-01",
+   "watched": false,
+   "watched_by": [],
+   "rt_url": "https://www.rottentomatoes.com/m/jo_koy_blue_in_the_face",
+   "tomatometer": "",
+   "audience": ""
+  },
+  {
+   "title": "Marty, Life Is Short",
+   "section": "comedy",
+   "group": "solo",
+   "kind": "Documentary",
+   "source": "yours",
+   "note": "Lawrence Kasdan's documentary on Martin Short, with Steve Martin and the Three Amigos-era friends. From your Netflix My List.",
+   "watch": "https://www.justwatch.com/us/search?q=Marty%2C+Life+Is+Short",
+   "trailer": "https://www.youtube.com/results?search_query=Marty%2C+Life+Is+Short+2026+official+trailer",
+   "service": "Netflix",
+   "rating": "TV-MA",
+   "year": "2026",
+   "when": "",
+   "added": "2027-01-01",
+   "watched": false,
+   "watched_by": [],
+   "rt_url": "https://www.rottentomatoes.com/m/marty_life_is_short",
+   "tomatometer": "97%",
+   "audience": "91%"
+  },
+  {
+   "title": "Norm: The Tale of Norm Macdonald",
+   "section": "comedy",
+   "group": "solo",
+   "kind": "Documentary",
+   "source": "yours",
+   "note": "A documentary on Norm Macdonald, the deadpan SNL 'Weekend Update' anchor. From your Netflix My List.",
+   "watch": "https://www.justwatch.com/us/search?q=Norm%3A+The+Tale+of+Norm+Macdonald",
+   "trailer": "https://www.youtube.com/results?search_query=Norm%3A+The+Tale+of+Norm+Macdonald+2026+official+trailer",
+   "service": "Netflix",
+   "rating": "R",
+   "year": "2026",
+   "when": "",
+   "added": "2027-01-01",
+   "watched": false,
+   "watched_by": [],
+   "rt_url": "https://www.rottentomatoes.com/m/norm_the_tale_of_norm_macdonald",
+   "tomatometer": "87%",
+   "audience": "84%"
+  },
+  {
+   "title": "Healing Kitchen: Let Food Be Thy Medicine",
+   "section": "spirit",
+   "group": "spirit",
+   "kind": "Docuseries · 9 parts",
+   "source": "email",
+   "note": "The Sacred Science's 9-part series on medicinal foods and ancient recipes, with an episode for gut, immunity, brain, heart, sleep and skin. The free holiday screening ended Dec 30; sign up on the site for the next one. Found in your Sacred Science folder (Dec 26 email).",
+   "watch": "https://healingkitchen.thesacredscience.com/",
+   "trailer": "https://www.youtube.com/results?search_query=Healing+Kitchen%3A+Let+Food+Be+Thy+Medicine++official+trailer",
+   "service": "The Sacred Science (free screenings)",
+   "rating": "Unrated",
+   "year": "",
+   "when": "",
+   "added": "2027-01-01",
+   "watched": false,
+   "watched_by": [],
+   "rt_url": "",
+   "tomatometer": "",
+   "audience": ""
+  },
+  {
+   "title": "The Biggest Little Farm",
+   "section": "spirit",
+   "group": "docs",
+   "kind": "Documentary",
+   "source": "rec",
+   "note": "A couple leaves LA to build a regenerative farm from dead soil, one season at a time. Warm, beautiful and very watchable with the kids.",
+   "watch": "https://www.justwatch.com/us/search?q=The+Biggest+Little+Farm",
+   "trailer": "https://www.youtube.com/results?search_query=The+Biggest+Little+Farm+2018+official+trailer",
+   "service": "",
+   "rating": "PG",
+   "year": "2018",
+   "when": "",
+   "added": "2027-01-01",
+   "watched": false,
+   "watched_by": [],
+   "rt_url": "https://www.rottentomatoes.com/m/the_biggest_little_farm",
+   "tomatometer": "91%",
+   "audience": "95%",
+   "because": "you saved Kiss the Ground and Food, Inc."
+  },
+  {
+   "title": "Benjamin Franklin — Ken Burns",
+   "section": "spirit",
+   "group": "docs",
+   "kind": "Docuseries · 2 parts",
+   "source": "rec",
+   "note": "Ken Burns's two-part portrait of Franklin: printer, scientist, diplomat and the founder who changed his mind about slavery.",
+   "watch": "https://www.pbs.org/kenburns/benjamin-franklin/",
+   "trailer": "https://www.youtube.com/results?search_query=Benjamin+Franklin+2022+official+trailer",
+   "service": "PBS",
+   "rating": "TV-PG",
+   "year": "2022",
+   "when": "",
+   "added": "2027-01-01",
+   "watched": false,
+   "watched_by": [],
+   "rt_url": "https://www.rottentomatoes.com/tv/benjamin_franklin",
+   "tomatometer": "80%",
+   "audience": "87%",
+   "because": "you just watched The American Revolution on PBS"
+  },
+  {
+   "title": "Chef's Table",
+   "section": "spirit",
+   "group": "docs",
+   "kind": "Docuseries",
+   "source": "rec",
+   "note": "Each episode profiles one chef's life and food, filmed like a feature. Start with Massimo Bottura or Francis Mallmann.",
+   "watch": "https://www.justwatch.com/us/search?q=Chef%27s+Table",
+   "trailer": "https://www.youtube.com/results?search_query=Chef%27s+Table+2015+official+trailer",
+   "service": "Netflix",
+   "rating": "TV-PG",
+   "year": "2015",
+   "when": "",
+   "added": "2027-01-01",
+   "watched": false,
+   "watched_by": [],
+   "rt_url": "https://www.rottentomatoes.com/tv/chef_s_table",
+   "tomatometer": "",
+   "audience": "81%",
+   "because": "you queued Jiro Dreams of Sushi"
+  },
+  {
+   "title": "Cookie Queens",
+   "section": "spirit",
+   "group": "docs",
+   "kind": "Documentary",
+   "source": "rec",
+   "note": "Follows four Girl Scouts through one high-stakes cookie season. A fun, well-reviewed 2026 doc to watch with Ella.",
+   "watch": "https://www.justwatch.com/us/search?q=Cookie+Queens",
+   "trailer": "https://www.youtube.com/results?search_query=Cookie+Queens+2026+official+trailer",
+   "service": "",
+   "rating": "G",
+   "year": "2026",
+   "when": "",
+   "added": "2027-01-01",
+   "watched": false,
+   "watched_by": [],
+   "rt_url": "https://www.rottentomatoes.com/m/cookie_queens",
+   "tomatometer": "90%",
+   "audience": "64%",
+   "because": "Ella's into Salish & Jordan Matter-style real-kid stories"
+  },
+  {
+   "title": "Polar Bear",
+   "section": "nature",
+   "group": "",
+   "kind": "Documentary",
+   "source": "rec",
+   "note": "Disneynature follows a young mother polar bear raising her cubs as the Arctic ice changes. Narrated by Catherine Keener.",
+   "watch": "https://www.justwatch.com/us/search?q=Polar+Bear",
+   "trailer": "https://www.youtube.com/results?search_query=Polar+Bear+2022+official+trailer",
+   "service": "Disney+",
+   "rating": "PG",
+   "year": "2022",
+   "when": "",
+   "added": "2027-01-01",
+   "watched": false,
+   "watched_by": [],
+   "rt_url": "https://www.rottentomatoes.com/m/polar_bear",
+   "tomatometer": "72%",
+   "audience": "65%",
+   "because": "the family watched Path of the Panther"
+  },
+  {
+   "title": "Chimp Empire",
+   "section": "nature",
+   "group": "",
+   "kind": "Docuseries · 4 parts",
+   "source": "rec",
+   "note": "The largest chimpanzee community ever studied, in Uganda's Ngogo forest: rivalries, alliances and politics. Narrated by Mahershala Ali.",
+   "watch": "https://www.justwatch.com/us/search?q=Chimp+Empire",
+   "trailer": "https://www.youtube.com/results?search_query=Chimp+Empire+2023+official+trailer",
+   "service": "Netflix",
+   "rating": "TV-14",
+   "year": "2023",
+   "when": "",
+   "added": "2027-01-01",
+   "watched": false,
+   "watched_by": [],
+   "rt_url": "https://www.rottentomatoes.com/tv/chimp_empire",
+   "tomatometer": "100%",
+   "audience": "96%",
+   "because": "the family has Meet the Chimps going on Disney+"
+  },
+  {
+   "title": "Zootopia 2",
+   "section": "family",
+   "group": "all",
+   "kind": "Film",
+   "source": "rec",
+   "note": "Judy Hopps and Nick Wilde go undercover to chase a mysterious reptile who turns the city upside down.",
+   "watch": "https://www.justwatch.com/us/search?q=Zootopia+2",
+   "trailer": "https://www.youtube.com/results?search_query=Zootopia+2+2025+official+trailer",
+   "service": "Disney+",
+   "rating": "PG",
+   "year": "2025",
+   "when": "",
+   "added": "2027-01-01",
+   "watched": false,
+   "watched_by": [],
+   "rt_url": "https://www.rottentomatoes.com/m/zootopia_2",
+   "tomatometer": "91%",
+   "audience": "95%",
+   "because": "Ella has Zootopia going on Disney+"
+  },
+  {
+   "title": "Elio",
+   "section": "family",
+   "group": "all",
+   "kind": "Film",
+   "source": "rec",
+   "note": "Pixar's story of a lonely 11-year-old who gets beamed into space and mistaken for Earth's ambassador. Sweet and funny, right at Liam's age.",
+   "watch": "https://www.justwatch.com/us/search?q=Elio",
+   "trailer": "https://www.youtube.com/results?search_query=Elio+2025+official+trailer",
+   "service": "Disney+",
+   "rating": "PG",
+   "year": "2025",
+   "when": "",
+   "added": "2027-01-01",
+   "watched": false,
+   "watched_by": [],
+   "rt_url": "https://www.rottentomatoes.com/m/elio",
+   "tomatometer": "83%",
+   "audience": "89%",
+   "because": "you all loved Inside Out 2"
+  },
+  {
+   "title": "Enchanted",
+   "section": "family",
+   "group": "feelgood",
+   "kind": "Film",
+   "source": "rec",
+   "note": "Amy Adams as a fairy-tale princess dropped into real-life New York. A feel-good musical comedy Ella and you can both enjoy.",
+   "watch": "https://www.justwatch.com/us/search?q=Enchanted",
+   "trailer": "https://www.youtube.com/results?search_query=Enchanted+2007+official+trailer",
+   "service": "Disney+",
+   "rating": "PG",
+   "year": "2007",
+   "when": "",
+   "added": "2027-01-01",
+   "watched": false,
+   "watched_by": [],
+   "rt_url": "https://www.rottentomatoes.com/m/enchanted",
+   "tomatometer": "93%",
+   "audience": "80%",
+   "because": "Ella rewatched The Parent Trap and started The Princess Diaries"
+  },
+  {
+   "title": "Chicken Run: Dawn of the Nugget",
+   "section": "family",
+   "group": "son",
+   "kind": "Film",
+   "source": "rec",
+   "note": "Aardman's sequel: Ginger and Rocky's daughter sneaks into a sinister chicken factory and the flock plans a break-in. Slapstick and a heist in one.",
+   "watch": "https://www.justwatch.com/us/search?q=Chicken+Run%3A+Dawn+of+the+Nugget",
+   "trailer": "https://www.youtube.com/results?search_query=Chicken+Run%3A+Dawn+of+the+Nugget+2023+official+trailer",
+   "service": "Netflix",
+   "rating": "PG",
+   "year": "2023",
+   "when": "",
+   "added": "2027-01-01",
+   "watched": false,
+   "watched_by": [],
+   "rt_url": "https://www.rottentomatoes.com/m/chicken_run_dawn_of_the_nugget",
+   "tomatometer": "83%",
+   "audience": "69%",
+   "because": "Liam's slapstick picks and the kids' love of heists"
+  },
+  {
+   "title": "Glass Onion: A Knives Out Mystery",
+   "section": "family",
+   "group": "heist",
+   "kind": "Film",
+   "source": "rec",
+   "note": "Detective Benoit Blanc (Daniel Craig) solves a murder-mystery weekend on a tech billionaire's Greek island. Clever, twisty, PG-13.",
+   "watch": "https://www.justwatch.com/us/search?q=Glass+Onion%3A+A+Knives+Out+Mystery",
+   "trailer": "https://www.youtube.com/results?search_query=Glass+Onion%3A+A+Knives+Out+Mystery+2022+official+trailer",
+   "service": "Netflix",
+   "rating": "PG-13",
+   "year": "2022",
+   "when": "",
+   "added": "2027-01-01",
+   "watched": false,
+   "watched_by": [],
+   "rt_url": "https://www.rottentomatoes.com/m/glass_onion_a_knives_out_mystery",
+   "tomatometer": "91%",
+   "audience": "92%",
+   "because": "the kids are into Ocean's Eleven and Twelve"
+  },
+  {
+   "title": "Wonder",
+   "section": "introspective",
+   "group": "teen",
+   "kind": "Film",
+   "source": "rec",
+   "note": "A boy born with a facial difference starts fifth grade at a regular school for the first time. Kind, funny and a great talker afterwards.",
+   "watch": "https://www.justwatch.com/us/search?q=Wonder",
+   "trailer": "https://www.youtube.com/results?search_query=Wonder+2017+official+trailer",
+   "service": "",
+   "rating": "PG",
+   "year": "2017",
+   "when": "",
+   "added": "2027-01-01",
+   "watched": false,
+   "watched_by": [],
+   "rt_url": "https://www.rottentomatoes.com/m/wonder",
+   "tomatometer": "86%",
+   "audience": "88%",
+   "because": "Liam's age and the family's feel-good picks"
+  },
+  {
+   "title": "CODA",
+   "section": "introspective",
+   "group": "teen",
+   "kind": "Film",
+   "source": "rec",
+   "note": "The only hearing member of a Deaf fishing family wants to sing, and has to choose between her family and her dream. Best Picture winner.",
+   "watch": "https://www.justwatch.com/us/search?q=CODA",
+   "trailer": "https://www.youtube.com/results?search_query=CODA+2021+official+trailer",
+   "service": "Apple TV+ (not one of your services)",
+   "rating": "PG-13",
+   "year": "2021",
+   "when": "",
+   "added": "2027-01-01",
+   "watched": false,
+   "watched_by": [],
+   "rt_url": "https://www.rottentomatoes.com/m/coda_2021",
+   "tomatometer": "94%",
+   "audience": "91%",
+   "because": "Ella's love of music movies like ZOMBIES and 13: The Musical"
+  },
+  {
+   "title": "Stutz",
+   "section": "introspective",
+   "group": "solo",
+   "kind": "Documentary",
+   "source": "rec",
+   "note": "Jonah Hill's intimate, funny conversation film with his therapist Phil Stutz about the tools he uses to move forward in life.",
+   "watch": "https://www.justwatch.com/us/search?q=Stutz",
+   "trailer": "https://www.youtube.com/results?search_query=Stutz+2022+official+trailer",
+   "service": "Netflix",
+   "rating": "R",
+   "year": "2022",
+   "when": "",
+   "added": "2027-01-01",
+   "watched": false,
+   "watched_by": [],
+   "rt_url": "https://www.rottentomatoes.com/m/stutz",
+   "tomatometer": "96%",
+   "audience": "96%",
+   "because": "your healing and consciousness docs"
+  },
+  {
+   "title": "The Holdovers",
+   "section": "introspective",
+   "group": "solo",
+   "kind": "Film",
+   "source": "rec",
+   "note": "A cranky prep-school teacher, a grieving cook and a stranded student spend Christmas break together in 1970. Paul Giamatti, Da'Vine Joy Randolph.",
+   "watch": "https://www.justwatch.com/us/search?q=The+Holdovers",
+   "trailer": "https://www.youtube.com/results?search_query=The+Holdovers+2023+official+trailer",
+   "service": "",
+   "rating": "R",
+   "year": "2023",
+   "when": "",
+   "added": "2027-01-01",
+   "watched": false,
+   "watched_by": [],
+   "rt_url": "https://www.rottentomatoes.com/m/the_holdovers",
+   "tomatometer": "97%",
+   "audience": "92%",
+   "because": "you loved About Time-style warm, bittersweet films"
+  },
+  {
+   "title": "The Bourne Supremacy",
+   "section": "adult",
+   "group": "",
+   "kind": "Film",
+   "source": "rec",
+   "note": "Jason Bourne is pulled back in after a CIA operation is pinned on him. The series' best chase-and-spy sequel.",
+   "watch": "https://www.justwatch.com/us/search?q=The+Bourne+Supremacy",
+   "trailer": "https://www.youtube.com/results?search_query=The+Bourne+Supremacy+2004+official+trailer",
+   "service": "",
+   "rating": "PG-13",
+   "year": "2004",
+   "when": "",
+   "added": "2027-01-01",
+   "watched": false,
+   "watched_by": [],
+   "rt_url": "https://www.rottentomatoes.com/m/bourne_supremacy",
+   "tomatometer": "81%",
+   "audience": "90%",
+   "because": "you started The Bourne Identity"
+  },
+  {
+   "title": "The Thursday Murder Club",
+   "section": "adult",
+   "group": "",
+   "kind": "Film",
+   "source": "rec",
+   "note": "Four retirees (Helen Mirren, Pierce Brosnan, Ben Kingsley, Celia Imrie) who solve cold cases get a real murder. Light and cozy.",
+   "watch": "https://www.justwatch.com/us/search?q=The+Thursday+Murder+Club",
+   "trailer": "https://www.youtube.com/results?search_query=The+Thursday+Murder+Club+2025+official+trailer",
+   "service": "Netflix",
+   "rating": "PG-13",
+   "year": "2025",
+   "when": "",
+   "added": "2027-01-01",
+   "watched": false,
+   "watched_by": [],
+   "rt_url": "https://www.rottentomatoes.com/m/the_thursday_murder_club",
+   "tomatometer": "77%",
+   "audience": "54%",
+   "because": "your lighter adult picks"
+  },
+  {
+   "title": "Nonnas",
+   "section": "adult",
+   "group": "",
+   "kind": "Film",
+   "source": "rec",
+   "note": "Vince Vaughn opens a Staten Island restaurant staffed by real Italian grandmothers. Based on a true story; feel-good food movie.",
+   "watch": "https://www.justwatch.com/us/search?q=Nonnas",
+   "trailer": "https://www.youtube.com/results?search_query=Nonnas+2025+official+trailer",
+   "service": "Netflix",
+   "rating": "PG",
+   "year": "2025",
+   "when": "",
+   "added": "2027-01-01",
+   "watched": false,
+   "watched_by": [],
+   "rt_url": "https://www.rottentomatoes.com/m/nonnas",
+   "tomatometer": "82%",
+   "audience": "73%",
+   "because": "you queued Jiro Dreams of Sushi and love food docs"
+  },
+  {
+   "title": "John Mulaney: Baby J",
+   "section": "comedy",
+   "group": "solo",
+   "kind": "Stand-up special",
+   "source": "rec",
+   "note": "Mulaney's return special about his intervention and rehab, told with his precise storytelling. One of the best-reviewed specials of the decade.",
+   "watch": "https://www.justwatch.com/us/search?q=John+Mulaney%3A+Baby+J",
+   "trailer": "https://www.youtube.com/results?search_query=John+Mulaney%3A+Baby+J+2023+official+trailer",
+   "service": "Netflix",
+   "rating": "TV-MA",
+   "year": "2023",
+   "when": "",
+   "added": "2027-01-01",
+   "watched": false,
+   "watched_by": [],
+   "rt_url": "https://www.rottentomatoes.com/m/john_mulaney_baby_j",
+   "tomatometer": "86%",
+   "audience": "74%",
+   "because": "you've watched every Chappelle special"
   }
  ],
  "queue": [
